@@ -1,0 +1,70 @@
+{
+  "slug": "tabule-de-quinua-con-arandanos",
+  "title": "Tabulé de Quinua con Arándanos y Hierbabuena",
+  "excerpt": "Una versión fresca y refrescante del clásico tabulé, donde la quinua esponjosa se combina con hierbabuena, pepino y el toque dulce y jugoso de los arándanos Fresh Pick.",
+  "imageAlt": "Tazón de tabulé de quinua con arándanos frescos, hierbabuena, tomate y pepino picado",
+  "category": "ensaladas-platos-frescos",
+  "extraCategories": [
+    "snacks-meriendas"
+  ],
+  "prepMinutes": 15,
+  "cookMinutes": 15,
+  "restMinutes": 15,
+  "difficulty": "Fácil",
+  "servings": 4,
+  "ingredients": [
+    {
+      "text": "1 taza de quinua blanca lavada"
+    },
+    {
+      "text": "2 tazas de agua"
+    },
+    {
+      "text": "1 taza de arándanos Fresh Pick",
+      "freshPick": true
+    },
+    {
+      "text": "1 pepino cohombro pequeño, sin semillas y en cubitos"
+    },
+    {
+      "text": "1 taza de tomates cherry cortados en cuartos"
+    },
+    {
+      "text": "1/2 taza de hierbabuena fresca finamente picada"
+    },
+    {
+      "text": "1/2 taza de perejil liso finamente picado"
+    },
+    {
+      "text": "1/4 de taza de cebolla morada picada muy fina"
+    },
+    {
+      "text": "3 cucharadas de aceite de oliva extra virgen"
+    },
+    {
+      "text": "Jugo de 1 limón fresco"
+    },
+    {
+      "text": "Sal y pimienta negra recién molida al gusto"
+    }
+  ],
+  "steps": [
+    "Cocina la quinua con las 2 tazas de agua y una pizca de sal a fuego medio. Cuando empiece a hervir, tapa el recipiente, baja el fuego al mínimo y deja cocinar durante 15 minutos hasta que el agua se absorba por completo. Retira del fuego y deja enfriar.",
+    "En una ensaladera amplia, combina la quinua ya fría con el pepino cohombro, los tomates cherry, la cebolla morada, la hierbabuena y el perejil picado.",
+    "En un tazón pequeño, prepara el aderezo batiendo el aceite de oliva con el jugo de limón, sal y pimienta al gusto hasta obtener una mezcla homogénea.",
+    "Vierte el aderezo sobre la ensalada y mezcla suavemente para que la quinua absorba todos los aromas de las hierbas.",
+    "Incorpora los arándanos Fresh Pick al final con movimientos envolventes. Estos arándanos de alta montaña cultivados en Guasca aportan un contraste crujiente y jugoso insuperable.",
+    "Lleva la ensaladera a la nevera durante 15 minutos antes de servir para que los sabores se concentren y se sirva bien fresca."
+  ],
+  "tips": [
+    "El dulzor natural de 13° a 15° Brix de los arándanos Fresh Pick equilibra perfectamente la acidez del limón en el aderezo sin necesidad de agregar miel ni azúcar.",
+    "Conserva los arándanos refrigerados en su empaque original sin lavar y agrégalos enteros a la ensalada al momento de servir para mantener su pruina intacta."
+  ],
+  "date": "2026-11-28",
+  "publicadoEn": "2026-11-28T21:28:52.431Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/tabule-de-quinua-con-arandanos.jpg"
+}

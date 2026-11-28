@@ -62,7 +62,8 @@
     "https://pubmed.ncbi.nlm.nih.gov/43094297/",
     "https://pubmed.ncbi.nlm.nih.gov/43089131/",
     "https://pubmed.ncbi.nlm.nih.gov/43093531/",
-    "https://pubmed.ncbi.nlm.nih.gov/43089332/"
+    "https://pubmed.ncbi.nlm.nih.gov/43089332/",
+    "https://pubmed.ncbi.nlm.nih.gov/43103281/"
   ],
   "historial": [
     {
@@ -633,6 +634,24 @@
       "fecha": "2026-11-27",
       "tipo": "video",
       "slug": "0mtEJo1lS3U",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-11-28",
+      "tipo": "receta",
+      "slug": "tabule-de-quinua-con-arandanos",
+      "modo": "automatico"
+    },
+    {
+      "fecha": "2026-11-28",
+      "tipo": "noticia",
+      "slug": "los-compuestos-fenolicos-de-los-arandanos-y-su-interaccion-con-la-digestion",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-11-28",
+      "tipo": "video",
+      "slug": "cn7nqloPDqY",
       "modo": "revision"
     }
   ]

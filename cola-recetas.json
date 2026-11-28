@@ -507,7 +507,8 @@
     "titulo": "Kéfir de Agua con Arándanos",
     "categoria": "bebidas-refrescos",
     "modo": "automatico",
-    "estado": "pendiente"
+    "estado": "publicado",
+    "fechaPublicacion": "2026-11-27"
   },
   {
     "orden": 57,

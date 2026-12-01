@@ -516,7 +516,8 @@
     "titulo": "Tabulé de Quinua con Arándanos y Hierbabuena",
     "categoria": "ensaladas-platos-frescos",
     "modo": "automatico",
-    "estado": "pendiente"
+    "estado": "publicado",
+    "fechaPublicacion": "2026-11-28"
   },
   {
     "orden": 58,
@@ -524,7 +525,8 @@
     "titulo": "Coulis de Arándanos para Postres",
     "categoria": "preparaciones-conservas",
     "modo": "automatico",
-    "estado": "pendiente"
+    "estado": "publicado",
+    "fechaPublicacion": "2026-11-29"
   },
   {
     "orden": 59,

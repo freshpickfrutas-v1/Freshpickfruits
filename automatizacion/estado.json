@@ -63,7 +63,8 @@
     "https://pubmed.ncbi.nlm.nih.gov/43089131/",
     "https://pubmed.ncbi.nlm.nih.gov/43093531/",
     "https://pubmed.ncbi.nlm.nih.gov/43089332/",
-    "https://pubmed.ncbi.nlm.nih.gov/43103281/"
+    "https://pubmed.ncbi.nlm.nih.gov/43103281/",
+    "https://pubmed.ncbi.nlm.nih.gov/43110624/"
   ],
   "historial": [
     {
@@ -664,6 +665,24 @@
       "fecha": "2026-11-29",
       "tipo": "video",
       "slug": "roLiZyc6GEc",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-11-30",
+      "tipo": "receta",
+      "slug": "smoothie-de-arandanos-jengibre-y-miel",
+      "modo": "automatico"
+    },
+    {
+      "fecha": "2026-11-30",
+      "tipo": "noticia",
+      "slug": "peliculas-biodegradables-con-plantago-asiatica-para-la-conservacion-de-arandanos",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-11-30",
+      "tipo": "video",
+      "slug": "IN_ydVh4pEw",
       "modo": "revision"
     }
   ]

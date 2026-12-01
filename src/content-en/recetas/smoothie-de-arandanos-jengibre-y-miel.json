@@ -1,0 +1,39 @@
+{
+  "title": "Blueberry, Ginger, and Honey Smoothie",
+  "excerpt": "A refreshing and balanced smoothie where the natural sweetness of our high-altitude blueberries merges with the spicy kick of fresh ginger.",
+  "imageAlt": "Glasses of purple blueberry ginger smoothie garnished with whole blueberries and ginger slices.",
+  "ingredients": [
+    {
+      "text": "1 cup Fresh Pick blueberries",
+      "freshPick": true
+    },
+    {
+      "text": "1/2 teaspoon grated fresh ginger"
+    },
+    {
+      "text": "1 tablespoon honey"
+    },
+    {
+      "text": "1 cup coconut water or pure water"
+    },
+    {
+      "text": "1/2 teaspoon lemon juice"
+    },
+    {
+      "text": "1/2 cup ice cubes"
+    }
+  ],
+  "steps": [
+    "Gently wash the Fresh Pick blueberries with cold water, taking care not to remove their natural bloom.",
+    "Grate the fresh ginger with a fine grater until you obtain the specified amount.",
+    "Place the coconut water, grated ginger, lemon juice, ice cubes, and honey in the blender.",
+    "Add the Fresh Pick blueberries to the blender. We use half the usual sweetener because Fresh Pick blueberries have more natural sugar.",
+    "Blend on high speed for 1 minute until a silky, smooth smoothie is achieved.",
+    "Serve immediately in tall glasses and enjoy this beverage made with high-altitude fruit grown in Guasca."
+  ],
+  "tips": [
+    "Thanks to Fresh Pick blueberries reaching 13° to 15° Brix of natural sweetness, it only requires one tablespoon of honey to perfectly contrast with the spicy note of the ginger.",
+    "For an even creamier, ice-cream-like texture, you can freeze the Fresh Pick blueberries an hour before blending and skip the ice."
+  ],
+  "imagenCredit": "Illustrative AI-generated image"
+}

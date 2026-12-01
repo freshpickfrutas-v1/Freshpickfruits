@@ -1,0 +1,55 @@
+{
+  "slug": "smoothie-de-arandanos-jengibre-y-miel",
+  "title": "Smoothie de Arándanos, Jengibre y Miel",
+  "excerpt": "Un batido refrescante y equilibrado donde el dulzor natural de nuestros arándanos de alta montaña se fusiona con el toque especiado del jengibre fresco.",
+  "imageAlt": "Vasos de smoothie morado de arándanos y jengibre decorados con arándanos enteros y rodajas de jengibre.",
+  "category": "smoothies-batidos",
+  "extraCategories": [
+    "desayunos",
+    "bebidas-refrescos"
+  ],
+  "prepMinutes": 5,
+  "cookMinutes": 0,
+  "difficulty": "Fácil",
+  "servings": 2,
+  "ingredients": [
+    {
+      "text": "1 taza de arándanos Fresh Pick",
+      "freshPick": true
+    },
+    {
+      "text": "1/2 cucharadita de jengibre fresco rallado"
+    },
+    {
+      "text": "1 cucharada de miel de abejas"
+    },
+    {
+      "text": "1 taza de agua de coco o agua pura"
+    },
+    {
+      "text": "1/2 cucharadita de jugo de limón"
+    },
+    {
+      "text": "1/2 taza de cubos de hielo"
+    }
+  ],
+  "steps": [
+    "Lavar los arándanos Fresh Pick suavemente con agua fría, cuidando de no retirar su pruina natural.",
+    "Rallar el jengibre fresco con un rallador fino hasta obtener la cantidad indicada.",
+    "Poner en la licuadora el agua de coco, el jengibre rallado, el jugo de limón, los cubos de hielo y la miel.",
+    "Agregar los arándanos Fresh Pick a la licuadora. Usamos la mitad del endulzante habitual porque los arándanos Fresh Pick tienen más azúcar natural.",
+    "Licuar a velocidad alta durante 1 minuto hasta lograr un smoothie sedoso y uniforme.",
+    "Servir de inmediato en vasos altos y disfrutar de esta bebida preparada con fruta de alta montaña cultivada en Guasca."
+  ],
+  "tips": [
+    "Gracias a que los arándanos Fresh Pick alcanzan de 13° a 15° Brix de dulzor natural, solo requiere una cucharada de miel para contrastar a la perfección con la nota picante del jengibre.",
+    "Para una textura aún más cremosa tipo helado, puedes congelar los arándanos Fresh Pick una hora antes de licuar y omitir el hielo."
+  ],
+  "date": "2026-11-30",
+  "publicadoEn": "2026-12-01T04:21:47.544Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/smoothie-de-arandanos-jengibre-y-miel.jpg"
+}

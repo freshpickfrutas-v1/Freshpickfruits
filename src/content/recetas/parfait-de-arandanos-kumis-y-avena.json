@@ -1,0 +1,54 @@
+{
+  "slug": "parfait-de-arandanos-kumis-y-avena",
+  "title": "Parfait de Arándanos, Kumis y Avena",
+  "excerpt": "Un desayuno fresco, cremoso y lleno de textura. Capas de kumis tradicional, avena tostada crocante y el intenso dulzor natural de nuestros arándanos de Guasca.",
+  "imageAlt": "Vaso transparente con capas de kumis, avena tostada y arándanos frescos de alta montaña.",
+  "category": "desayunos",
+  "extraCategories": [
+    "postres-saludables",
+    "snacks-meriendas"
+  ],
+  "prepMinutes": 10,
+  "cookMinutes": 5,
+  "difficulty": "Fácil",
+  "servings": 2,
+  "ingredients": [
+    {
+      "text": "1 y 1/2 tazas de arándanos Fresh Pick",
+      "freshPick": true
+    },
+    {
+      "text": "2 tazas de kumis tradicional"
+    },
+    {
+      "text": "1 taza de hojuelas de avena"
+    },
+    {
+      "text": "1 cucharada de miel de abejas"
+    },
+    {
+      "text": "1/2 cucharadita de canela en polvo"
+    },
+    {
+      "text": "2 cucharadas de almendras fileteadas"
+    }
+  ],
+  "steps": [
+    "En una sartén a fuego medio, tuesta las hojuelas de avena con la canela y las almendras durante 5 minutos, moviendo constantemente hasta que estén doraditas. Retira del fuego y deja enfriar.",
+    "En un tazón pequeño, machaca suavemente la mitad de los arándanos Fresh Pick con la miel usando un tenedor. Usamos la mitad del endulzante habitual porque los arándanos Fresh Pick tienen más azúcar natural.",
+    "Toma dos vasos de vidrio y sirve una base de kumis en el fondo de cada uno.",
+    "Añade una capa del puré rústico de arándanos y luego una capa abundante de avena tostada.",
+    "Repite el armado de capas terminando con el resto del kumis y decora la corona con los arándanos Fresh Pick enteros restantes, cultivados con amor en la alta montaña de Guasca."
+  ],
+  "tips": [
+    "Como los arándanos Fresh Pick se cosechan a más de 2.800 m.s.n.m. con un dulzor de 13° a 15° Brix, no hace falta añadir azúcares adicionales al kumis; el contraste natural es espectacular.",
+    "Para mantener la pruina intacta y la máxima frescura de tus arándanos en casa, guárdalos en la nevera dentro de su recipiente y lávalos únicamente justo antes de armar tu parfait."
+  ],
+  "date": "2026-12-02",
+  "publicadoEn": "2026-12-02T12:05:26.512Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/parfait-de-arandanos-kumis-y-avena.jpg"
+}

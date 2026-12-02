@@ -534,7 +534,8 @@
     "titulo": "Smoothie de Arándanos, Jengibre y Miel",
     "categoria": "smoothies-batidos",
     "modo": "automatico",
-    "estado": "pendiente"
+    "estado": "publicado",
+    "fechaPublicacion": "2026-11-30"
   },
   {
     "orden": 60,

@@ -1,0 +1,38 @@
+{
+  "title": "Blueberry, Kumis, and Oat Parfait",
+  "excerpt": "A fresh, creamy breakfast full of texture. Layers of traditional kumis (fermented milk drink), crunchy toasted oats, and the intense natural sweetness of our Guasca blueberries.",
+  "imageAlt": "Clear glass with layers of kumis, toasted oats, and fresh high-mountain blueberries.",
+  "ingredients": [
+    {
+      "text": "1 1/2 cups Fresh Pick blueberries",
+      "freshPick": true
+    },
+    {
+      "text": "2 cups traditional kumis"
+    },
+    {
+      "text": "1 cup rolled oats"
+    },
+    {
+      "text": "1 tablespoon honey"
+    },
+    {
+      "text": "1/2 teaspoon ground cinnamon"
+    },
+    {
+      "text": "2 tablespoons sliced almonds"
+    }
+  ],
+  "steps": [
+    "In a skillet over medium heat, toast the rolled oats with the cinnamon and almonds for 5 minutes, stirring constantly until golden brown. Remove from heat and let cool.",
+    "In a small bowl, gently mash half of the Fresh Pick blueberries with the honey using a fork. We use half the usual sweetener because Fresh Pick blueberries have more natural sugar.",
+    "Take two glass cups and serve a base of kumis at the bottom of each.",
+    "Add a layer of the rustic blueberry puree and then a generous layer of toasted oats.",
+    "Repeat the layering, finishing with the rest of the kumis, and decorate the top with the remaining whole Fresh Pick blueberries, grown with love in the high mountains of Guasca."
+  ],
+  "tips": [
+    "Since Fresh Pick blueberries are harvested at over 2,800 m.a.s.l. with a sweetness of 13° to 15° Brix, there is no need to add extra sugars to the kumis; the natural contrast is spectacular.",
+    "To keep the bloom intact and ensure maximum freshness of your blueberries at home, store them in the refrigerator inside their container and wash them only right before assembling your parfait."
+  ],
+  "imagenCredit": "Illustrative AI-generated image"
+}

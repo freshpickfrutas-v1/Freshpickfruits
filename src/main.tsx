@@ -15,7 +15,8 @@ async function start() {
   const app = (
     <StrictMode>
       <App />
-      <Analytics beforeSend={e => (/^\/(admin|panel)(\/|$)|^\/en\/panel/.test(new URL(e.url).pathname) ? null : e)} />
+      {/* Solo se carga cuando Web Analytics está activo en Vercel (VITE_VERCEL_ANALYTICS=true); si no, pediría un script que no existe. */}
+      {import.meta.env.VITE_VERCEL_ANALYTICS === 'true' && <Analytics beforeSend={e => (/^\/(admin|panel)(\/|$)|^\/en\/panel/.test(new URL(e.url).pathname) ? null : e)} />}
       <SpeedInsights />
     </StrictMode>
   );

@@ -191,7 +191,7 @@ Se asignan desde `/admin` → **Equipo**. Cada persona debe iniciar sesión una 
 ### Reglas de pedido
 - Mínimo 500 g en total.
 - Estuches de 125 g y 250 g: de a 2 unidades. Estuche de 500 g: desde 1.
-- Entregas martes y miércoles, de 8:00 a.m. a 3:00 p.m., solo en **Bogotá D.C.**
+- Entregas miércoles y jueves, de 8:00 a.m. a 3:00 p.m., solo en **Bogotá D.C.**
 - Pago en línea con Wompi (tarjeta, PSE, Nequi), o por transferencia bancaria / Bre-B `@9010401617`. Ver la sección 8 (Pagos con Wompi).
 - **No se despacha un pedido sin pago verificado**: el botón "Despachar" se bloquea y la acción también se rechaza en `applyOrderAction`.
 

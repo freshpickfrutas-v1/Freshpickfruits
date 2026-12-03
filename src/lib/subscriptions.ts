@@ -73,10 +73,10 @@ export const SUB_STATUS: Record<SubscriptionStatus, { label: string; tone: strin
 /** Roles that can change a subscription (admin always). Accounting can only look. */
 export const SUB_MANAGERS: UserRole[] = ['admin', 'finanzas', 'asistente'];
 
-/** The next Tuesday after today, as YYYY-MM-DD (deliveries are Tuesdays and Wednesdays). */
-export function nextTuesday(from = new Date()): string {
+/** The next Wednesday after today, as YYYY-MM-DD (deliveries are Wednesdays and Thursdays). */
+export function nextWednesday(from = new Date()): string {
   const d = new Date(from);
-  d.setDate(d.getDate() + ((9 - d.getDay()) % 7 || 7));
+  d.setDate(d.getDate() + ((10 - d.getDay()) % 7 || 7));
   return d.toISOString().slice(0, 10);
 }
 

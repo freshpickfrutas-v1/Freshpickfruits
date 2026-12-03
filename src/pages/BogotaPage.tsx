@@ -19,7 +19,7 @@ const grams = (id: string) => Number(id.match(/(\d+)g$/)?.[1] ?? 0);
  * Página que responde la búsqueda "arándanos a domicilio en Bogotá": qué se vende, de dónde viene, cuánto cuesta,
  * cuándo y dónde se entrega y cómo se pide. Los datos de precio salen del mismo catálogo que la tienda.
  * Regla de entrega única (la misma de los Términos, el FAQ, el esquema y llms.txt): solo Bogotá D.C.,
- * martes y miércoles de 8:00 a.m. a 3:00 p.m., primera fecha 8 días después del pedido, domicilio $7.000.
+ * miércoles y jueves de 8:00 a.m. a 3:00 p.m., primera fecha 8 días después del pedido, domicilio $7.000.
  */
 export default function BogotaPage() {
   const t = useT();
@@ -29,8 +29,8 @@ export default function BogotaPage() {
   usePageMeta({
     title: t('Arándanos frescos a domicilio en Bogotá, directo de la finca | Fresh Pick', 'Fresh blueberries delivered in Bogotá, straight from the farm | Fresh Pick'),
     description: t(
-      'Pide arándanos premium de alta montaña cosechados en Guasca y entregados en Bogotá. Estuches de 125 g, 250 g y 500 g desde $8.000, domicilio $7.000, entregas martes y miércoles. Pedidos por WhatsApp.',
-      'Order premium high-mountain blueberries picked in Guasca and delivered in Bogotá. 125 g, 250 g and 500 g boxes from COP 8,000, delivery COP 7,000, Tuesdays and Wednesdays. Orders on WhatsApp.'
+      'Pide arándanos premium de alta montaña cosechados en Guasca y entregados en Bogotá. Estuches de 125 g, 250 g y 500 g desde $8.000, domicilio $7.000, entregas miércoles y jueves. Pedidos por WhatsApp.',
+      'Order premium high-mountain blueberries picked in Guasca and delivered in Bogotá. 125 g, 250 g and 500 g boxes from COP 8,000, delivery COP 7,000, Wednesdays and Thursdays. Orders on WhatsApp.'
     ),
     path: BOGOTA_PATH
   });
@@ -64,7 +64,7 @@ export default function BogotaPage() {
     {
       icon: <CalendarDays className="w-5 h-5" />,
       label: t('Cuándo llega', 'When it arrives'),
-      value: t('Entregamos martes y miércoles de 8:00 a.m. a 3:00 p.m. La primera fecha disponible es 8 días después de hacer el pedido, según tu dirección y la ruta del domiciliario.', 'We deliver on Tuesdays and Wednesdays from 8:00 a.m. to 3:00 p.m. The first available date is 8 days after placing the order, depending on your address and the courier route.')
+      value: t('Entregamos miércoles y jueves de 8:00 a.m. a 3:00 p.m. La primera fecha disponible es 8 días después de hacer el pedido, según tu dirección y la ruta del domiciliario.', 'We deliver on Wednesdays and Thursdays from 8:00 a.m. to 3:00 p.m. The first available date is 8 days after placing the order, depending on your address and the courier route.')
     },
     {
       icon: <MapPin className="w-5 h-5" />,
@@ -76,11 +76,11 @@ export default function BogotaPage() {
   const faqs = [
     {
       q: t('¿Entregan arándanos a domicilio en Bogotá?', 'Do you deliver blueberries in Bogotá?'),
-      a: t('Sí. Entregamos en Bogotá D.C. los martes y miércoles de 8:00 a.m. a 3:00 p.m. El domicilio cuesta $7.000.', 'Yes. We deliver in Bogotá D.C. on Tuesdays and Wednesdays from 8:00 a.m. to 3:00 p.m. Delivery costs COP 7,000.')
+      a: t('Sí. Entregamos en Bogotá D.C. los miércoles y jueves de 8:00 a.m. a 3:00 p.m. El domicilio cuesta $7.000.', 'Yes. We deliver in Bogotá D.C. on Wednesdays and Thursdays from 8:00 a.m. to 3:00 p.m. Delivery costs COP 7,000.')
     },
     {
       q: t('¿Cuánto tardan en llegar?', 'How long does delivery take?'),
-      a: t('La primera fecha disponible es 8 días después de hacer el pedido; llega el martes o miércoles que corresponda a tu dirección. No hacemos entregas el mismo día.', 'The first available date is 8 days after you place the order; it arrives on the Tuesday or Wednesday that fits your address. We do not offer same-day delivery.')
+      a: t('La primera fecha disponible es 8 días después de hacer el pedido; llega el miércoles o jueves que corresponda a tu dirección. No hacemos entregas el mismo día.', 'The first available date is 8 days after you place the order; it arrives on the Wednesday or Thursday that fits your address. We do not offer same-day delivery.')
     },
     {
       q: t('¿Cuánto cuesta el kilo de arándanos?', 'How much is a kilo of blueberries?'),
@@ -128,6 +128,15 @@ export default function BogotaPage() {
                 {t('Armar pedido en línea', 'Build your order online')}
               </a>
             </div>
+            {new Date() < new Date('2027-01-02T00:00:00-05:00') && (
+              <p className="mt-5 rounded-xl border border-[#EADBEE] bg-white/80 px-4 py-3 text-sm text-stone-700 leading-relaxed">
+                <strong className="text-[#2F183C]">{t('Horario de Navidad:', 'Christmas schedule:')}</strong>{' '}
+                {t(
+                  'estaremos cerrados el 24, 25 y 31 de diciembre y el 1 de enero. Las entregas siguen los demás miércoles y jueves, de 8:00 a.m. a 3:00 p.m.',
+                  'we will be closed on December 24, 25 and 31 and on January 1. Deliveries continue on the other Wednesdays and Thursdays, from 8:00 a.m. to 3:00 p.m.'
+                )}
+              </p>
+            )}
           </div>
         </div>
       </section>
@@ -191,7 +200,7 @@ export default function BogotaPage() {
                 <li>{t('Elige tus estuches en la tienda o escríbenos por WhatsApp al', 'Choose your boxes in the shop or message us on WhatsApp at')} {WHATSAPP_DISPLAY}.</li>
                 <li>{t('Dinos tu dirección en Bogotá para confirmar la ruta y la fecha.', 'Tell us your Bogotá address so we can confirm the route and date.')}</li>
                 <li>{t('Paga por transferencia bancaria o Bre-B.', 'Pay by bank transfer or Bre-B.')}</li>
-                <li>{t('Recibe tus arándanos el martes o miércoles acordado, entre 8:00 a.m. y 3:00 p.m.', 'Receive your blueberries on the agreed Tuesday or Wednesday, between 8:00 a.m. and 3:00 p.m.')}</li>
+                <li>{t('Recibe tus arándanos el miércoles o jueves acordado, entre 8:00 a.m. y 3:00 p.m.', 'Receive your blueberries on the agreed Wednesday or Thursday, between 8:00 a.m. and 3:00 p.m.')}</li>
               </ol>
             </div>
             <div className="rounded-2xl bg-white border border-[#EADBEE] p-6">

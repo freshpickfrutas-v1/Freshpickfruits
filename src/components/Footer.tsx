@@ -175,7 +175,7 @@ export const Footer: React.FC = () => {
                 <Truck className="w-4 h-4 text-[#DDA83A] shrink-0 mt-0.5" />
                 <div>
                   <span className="block text-white font-medium">{t('Entregas en Bogotá:', 'Delivery in Bogotá:')}</span>
-                  <span>{t('Martes y miércoles · 8:00 a.m. – 3:00 p.m.', 'Tuesdays and Wednesdays · 8:00 a.m. – 3:00 p.m.')}</span>
+                  <span>{t('Miércoles y jueves · 8:00 a.m. – 3:00 p.m.', 'Wednesdays and Thursdays · 8:00 a.m. – 3:00 p.m.')}</span>
                 </div>
               </div>
 

@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { X, Loader2, AlertCircle, MessageCircle, Phone, MapPin, Lock, CalendarClock, TrendingUp, Users, PauseCircle, Inbox } from 'lucide-react';
 import { SubscriptionDoc, SubscriptionStatus, UserRole, ROLE_LABELS } from '../types';
-import { SUB_STATUS, SUB_MANAGERS, applySubscriptionAction, nextTuesday, SubscriptionActionKey } from '../lib/subscriptions';
+import { SUB_STATUS, SUB_MANAGERS, applySubscriptionAction, nextWednesday, SubscriptionActionKey } from '../lib/subscriptions';
 import { whatsappLink } from '../lib/orderFlow';
 
 const money = (n: number) => `$${(n || 0).toLocaleString('es-CO')}`;
@@ -20,7 +20,7 @@ const RequestBadge: React.FC<{ sub: SubscriptionDoc }> = ({ sub }) =>
 
 const SubModal: React.FC<{ sub: SubscriptionDoc; role: UserRole | null; by: string; onClose: () => void }> = ({ sub, role, by, onClose }) => {
   const canManage = role !== null && SUB_MANAGERS.includes(role);
-  const [date, setDate] = useState(sub.nextDelivery || nextTuesday());
+  const [date, setDate] = useState(sub.nextDelivery || nextWednesday());
   const [notes, setNotes] = useState(sub.notes ?? '');
   const [busy, setBusy] = useState<string | null>(null);
   const [error, setError] = useState('');

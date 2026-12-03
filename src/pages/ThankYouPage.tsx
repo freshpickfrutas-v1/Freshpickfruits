@@ -11,7 +11,7 @@ export default function ThankYouPage() {
   const t = useT();
   usePageMeta({
     title: t('Gracias por tu compra | Fresh Pick', 'Thank you for your purchase | Fresh Pick'),
-    description: t('Gracias por tu compra en Fresh Pick. Despachamos los martes y miércoles.', 'Thank you for your purchase at Fresh Pick. We dispatch on Tuesdays and Wednesdays.'),
+    description: t('Gracias por tu compra en Fresh Pick. Despachamos los miércoles y jueves.', 'Thank you for your purchase at Fresh Pick. We dispatch on Wednesdays and Thursdays.'),
     path: '/gracias',
     noindex: true,
   });
@@ -34,7 +34,7 @@ export default function ThankYouPage() {
           <CheckCircle2 className="w-14 h-14 text-[#7B4382] mx-auto mb-4" />
           <h1 className="text-3xl font-black text-[#2F183C] font-display">{t('¡Gracias por tu compra!', 'Thank you for your purchase!')}</h1>
           <p className="mt-3 text-stone-700">
-            {t(<>Recibimos tu pedido de arándanos Fresh Pick. Los pedidos salen los <strong>martes y miércoles</strong> (8:00 a.m. – 3:00 p.m.), mínimo 8 días después de hacer el pedido. Te escribiremos por WhatsApp para confirmar tu entrega.</>, <>We received your Fresh Pick blueberry order. Orders go out on <strong>Tuesdays and Wednesdays</strong> (8:00 a.m. – 3:00 p.m.), at least 8 days after placing the order. We will message you on WhatsApp to confirm your delivery.</>)}
+            {t(<>Recibimos tu pedido de arándanos Fresh Pick. Los pedidos salen los <strong>miércoles y jueves</strong> (8:00 a.m. – 3:00 p.m.), mínimo 8 días después de hacer el pedido. Te escribiremos por WhatsApp para confirmar tu entrega.</>, <>We received your Fresh Pick blueberry order. Orders go out on <strong>Wednesdays and Thursdays</strong> (8:00 a.m. – 3:00 p.m.), at least 8 days after placing the order. We will message you on WhatsApp to confirm your delivery.</>)}
           </p>
           <div className="mt-6 flex flex-col sm:flex-row gap-3 justify-center">
             <a href="/panel" className="px-6 py-3 rounded-xl bg-[#2F183C] text-white font-bold hover:bg-[#432356] transition-colors">{t('Ver mis pedidos', 'View my orders')}</a>

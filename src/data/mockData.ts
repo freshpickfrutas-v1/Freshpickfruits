@@ -262,7 +262,7 @@ export const FAQ_DATA: FaqItem[] = [
     id: 'faq-3',
     category: 'entregas',
     question: '¿Qué días y en qué horario entregan?',
-    answer: 'Entregamos solo en Bogotá D.C., los martes y miércoles de 8:00 a.m. a 3:00 p.m. La primera fecha disponible es 8 días después de hacer el pedido, según tu dirección y la ruta del domiciliario. Para eventos o pedidos especiales coordinamos la fecha directamente contigo.'
+    answer: 'Entregamos solo en Bogotá D.C., los miércoles y jueves de 8:00 a.m. a 3:00 p.m. La primera fecha disponible es 8 días después de hacer el pedido, según tu dirección y la ruta del domiciliario. Para eventos o pedidos especiales coordinamos la fecha directamente contigo.'
   },
   {
     id: 'faq-4',

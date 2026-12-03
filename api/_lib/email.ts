@@ -15,7 +15,7 @@ export async function sendPaymentConfirmed(order: Record<string, any>, amount: n
       <h2>¡Recibimos tu pago, ${esc(order.customerName)}!</h2>
       <p>Tu pedido <strong>${esc(order.orderNumber)}</strong> está confirmado por ${esc(cop(amount))}.</p>
       <ul>${items}</ul>
-      <p><strong>Entrega:</strong> ${esc(order.deliveryDate || 'martes o miércoles, 8:00 a.m. a 3:00 p.m.')}<br>
+      <p><strong>Entrega:</strong> ${esc(order.deliveryDate || 'miércoles o jueves, 8:00 a.m. a 3:00 p.m.')}<br>
       <strong>Dirección:</strong> ${esc(order.shippingAddress)}</p>
       <p>Cualquier duda, escríbenos por WhatsApp al +57 317 893 1026.</p>
       <p>Fresh Pick · Arándanos de alta montaña</p>
@@ -46,7 +46,7 @@ export async function sendOrderReceived(order: Record<string, any>): Promise<'se
       <p>Tu pedido <strong>${esc(order.orderNumber)}</strong> quedó registrado por <strong>${esc(cop(Number(order.total)))}</strong> (envío incluido).</p>
       <ul>${items}</ul>
       <p><strong>Dirección:</strong> ${esc(order.shippingAddress)}</p>
-      <p>Despachamos los <strong>martes y miércoles</strong> (8:00 a.m. a 3:00 p.m.), según tu dirección y la ruta del domiciliario. Te avisaremos por WhatsApp cuando salga a ruta.</p>
+      <p>Despachamos los <strong>miércoles y jueves</strong> (8:00 a.m. a 3:00 p.m.), según tu dirección y la ruta del domiciliario. Te avisaremos por WhatsApp cuando salga a ruta.</p>
       <p>${online
         ? 'Si aún no completaste el pago en línea, puedes hacerlo desde <strong>Mi cuenta</strong> en freshpickfruits.com.'
         : 'Te escribiremos por WhatsApp para confirmar el pago por transferencia.'}</p>

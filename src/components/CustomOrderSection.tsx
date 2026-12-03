@@ -196,7 +196,7 @@ export const CustomOrderSection: React.FC<CustomOrderSectionProps> = ({
   const [deliveryComplement, setDeliveryComplement] = useState('');
   const [deliveryPlace, setDeliveryPlace] = useState<PlacePick | null>(null);
   const [billingAddress, setBillingAddress] = useState('');
-  // El cliente no elige el día: la entrega es martes o miércoles, desde 8 días después, según su dirección y la ruta del domiciliario.
+  // El cliente no elige el día: la entrega es miércoles o jueves, desde 8 días después, según su dirección y la ruta del domiciliario.
   const deliveryDate = earliestDeliveryDate();
   const [payChoice, setPayChoice] = useState<PayChoice>('transferencia');
   const [acceptTerms, setAcceptTerms] = useState(false);
@@ -510,7 +510,7 @@ export const CustomOrderSection: React.FC<CustomOrderSectionProps> = ({
             )}
             <div className="mt-4 text-left text-xs bg-[#F5ECF9] border border-[#DFCEE6] rounded-xl px-4 py-3 text-[#2F183C] space-y-1">
               <p className="font-bold">{t('¡Gracias por tu compra en Fresh Pick!', 'Thank you for your purchase at Fresh Pick!')}</p>
-              <p>{t(<>Despachamos los <strong>martes y miércoles</strong> (8:00 a.m. – 3:00 p.m.). La primera fecha disponible para tu pedido es el <strong className="capitalize">{formatDeliveryDay(completedOrder.deliveryDate, lang)}</strong>, de acuerdo a tu dirección y a la ruta del domiciliario.</>, <>We dispatch on <strong>Tuesdays and Wednesdays</strong> (8:00 a.m. – 3:00 p.m.). The first available date for your order is <strong className="capitalize">{formatDeliveryDay(completedOrder.deliveryDate, lang)}</strong>, depending on your address and the courier's route.</>)}</p>
+              <p>{t(<>Despachamos los <strong>miércoles y jueves</strong> (8:00 a.m. – 3:00 p.m.). La primera fecha disponible para tu pedido es el <strong className="capitalize">{formatDeliveryDay(completedOrder.deliveryDate, lang)}</strong>, de acuerdo a tu dirección y a la ruta del domiciliario.</>, <>We dispatch on <strong>Wednesdays and Thursdays</strong> (8:00 a.m. – 3:00 p.m.). The first available date for your order is <strong className="capitalize">{formatDeliveryDay(completedOrder.deliveryDate, lang)}</strong>, depending on your address and the courier's route.</>)}</p>
               <p>{t('Te escribiremos por WhatsApp cuando tu pedido salga a ruta.', 'We will message you on WhatsApp when your order is on its way.')}</p>
             </div>
             {savedOrderDocId && completedOrder.paymentMethod === 'card' && (
@@ -563,7 +563,7 @@ export const CustomOrderSection: React.FC<CustomOrderSectionProps> = ({
             {t('Arma tu Pedido de Arándanos en Línea', 'Build Your Blueberry Order Online')}
           </h2>
           <p className="mt-3 text-stone-700">
-            {t(`Elige 125g, 250g o 500g. Mínimo 500g. Entregas martes y miércoles (8:00 a.m. – 3:00 p.m.), mínimo 8 días después de hacer el pedido. Pagos por transferencia, Bre-B @9010401617${ONLINE_PAYMENTS ? ' o en línea' : ''}.`, `Choose 125 g, 250 g or 500 g. 500 g minimum. Deliveries on Tuesdays and Wednesdays (8:00 a.m. – 3:00 p.m.), at least 8 days after placing the order. Pay by bank transfer, Bre-B @9010401617${ONLINE_PAYMENTS ? ' or online' : ''}. Delivery in Bogotá only.`)}
+            {t(`Elige 125g, 250g o 500g. Mínimo 500g. Entregas miércoles y jueves (8:00 a.m. – 3:00 p.m.), mínimo 8 días después de hacer el pedido. Pagos por transferencia, Bre-B @9010401617${ONLINE_PAYMENTS ? ' o en línea' : ''}.`, `Choose 125 g, 250 g or 500 g. 500 g minimum. Deliveries on Wednesdays and Thursdays (8:00 a.m. – 3:00 p.m.), at least 8 days after placing the order. Pay by bank transfer, Bre-B @9010401617${ONLINE_PAYMENTS ? ' or online' : ''}. Delivery in Bogotá only.`)}
           </p>
         </div>
 
@@ -895,7 +895,7 @@ export const CustomOrderSection: React.FC<CustomOrderSectionProps> = ({
                 />
               </div>
               <p className="rounded-xl bg-[#FAF7F0] border border-[#EADBEE] p-3 text-xs text-stone-700 leading-relaxed">
-                {t(<>Despachamos solo los <strong>martes y miércoles</strong> (8:00 a.m. – 3:00 p.m.). La primera fecha disponible es 8 días después de hacer el pedido, de acuerdo a la dirección que usted nos haya dado y la ruta del domiciliario.</>, <>We dispatch only on <strong>Tuesdays and Wednesdays</strong> (8:00 a.m. – 3:00 p.m.). The first available date is 8 days after placing the order, depending on the address you gave us and the courier's route.</>)}
+                {t(<>Despachamos solo los <strong>miércoles y jueves</strong> (8:00 a.m. – 3:00 p.m.). La primera fecha disponible es 8 días después de hacer el pedido, de acuerdo a la dirección que usted nos haya dado y la ruta del domiciliario.</>, <>We dispatch only on <strong>Wednesdays and Thursdays</strong> (8:00 a.m. – 3:00 p.m.). The first available date is 8 days after placing the order, depending on the address you gave us and the courier's route.</>)}
               </p>
             </div>
           </div>
@@ -1026,7 +1026,7 @@ export const CustomOrderSection: React.FC<CustomOrderSectionProps> = ({
                 <label className="flex items-start gap-2 cursor-pointer">
                   <input type="checkbox" className="mt-0.5" checked={acceptTerms} onChange={e => { setAcceptTerms(e.target.checked); setFormErrors(prev => ({ ...prev, acceptTerms: '' })); }} />
                   <span>
-                    {t('He leído y acepto las condiciones de entrega (martes y miércoles, mínimo 8 días después del pedido, solo Bogotá) y los', 'I have read and accept the delivery conditions (Tuesdays and Wednesdays, at least 8 days after the order, Bogotá only) and the')}{' '}
+                    {t('He leído y acepto las condiciones de entrega (miércoles y jueves, mínimo 8 días después del pedido, solo Bogotá) y los', 'I have read and accept the delivery conditions (Wednesdays and Thursdays, at least 8 days after the order, Bogotá only) and the')}{' '}
                     <a href="/terminos" target="_blank" rel="noopener" className="font-semibold text-[#7B4382] underline">{t('Términos y Condiciones', 'Terms & Conditions')}</a>.
                   </span>
                 </label>

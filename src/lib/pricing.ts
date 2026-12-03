@@ -21,27 +21,31 @@ export function onlineCommission(base: number, gateway: keyof typeof COMMISSION_
 
 const iso = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 
+/** Fechas en que no se entrega ni se atiende (Navidad y Año Nuevo). Aunque caigan en miércoles o jueves, no se ofrecen. */
+export const CLOSED_DATES: string[] = ['2026-12-24', '2026-12-25', '2026-12-31', '2027-01-01'];
+export const isClosedDate = (isoDay: string) => CLOSED_DATES.includes(isoDay);
+
 /** Minimum days between placing the order and delivering it. */
 export const MIN_DELIVERY_DAYS = 8;
 
 /**
  * Earliest delivery day: 8 days after the first business day on or after the order date (Mon–Fri),
- * moved forward to the next Tuesday or Wednesday (deliveries are only those two days).
+ * moved forward to the next Wednesday or Thursday (deliveries are only those two days).
  */
 export function earliestDeliveryDate(from: Date = new Date()): string {
   const d = new Date(from.getFullYear(), from.getMonth(), from.getDate(), 12);
   while (d.getDay() === 0 || d.getDay() === 6) d.setDate(d.getDate() + 1);
   d.setDate(d.getDate() + MIN_DELIVERY_DAYS);
-  while (d.getDay() !== 2 && d.getDay() !== 3) d.setDate(d.getDate() + 1);
+  while ((d.getDay() !== 3 && d.getDay() !== 4) || isClosedDate(iso(d))) d.setDate(d.getDate() + 1);
   return iso(d);
 }
 
-/** The next `count` delivery days (Tuesdays and Wednesdays) starting at the earliest allowed one. */
+/** The next `count` delivery days (Wednesdays and Thursdays) starting at the earliest allowed one. */
 export function deliveryOptions(count = 8, from: Date = new Date()): string[] {
   const out: string[] = [];
   const d = new Date(earliestDeliveryDate(from) + 'T12:00:00');
   while (out.length < count) {
-    if (d.getDay() === 2 || d.getDay() === 3) out.push(iso(d));
+    if ((d.getDay() === 3 || d.getDay() === 4) && !isClosedDate(iso(d))) out.push(iso(d));
     d.setDate(d.getDate() + 1);
   }
   return out;

@@ -258,7 +258,7 @@ const OrderModal: React.FC<{
                   <label className="text-xs text-stone-500 block">Fecha de despacho
                     <input type="date" value={disp} onChange={e => setDisp(e.target.value)} className="mt-1 block border border-stone-300 rounded-lg px-3 py-2 text-sm text-stone-800" />
                   </label>
-                  {disp && !isDeliveryDay(disp) && <p className="text-xs text-amber-700">Las entregas son los martes y miércoles. Revisa que esta fecha sea la correcta.</p>}
+                  {disp && !isDeliveryDay(disp) && <p className="text-xs text-amber-700">Las entregas son los miércoles y jueves. Revisa que esta fecha sea la correcta.</p>}
                 </div>
               )}
               <div className="flex flex-wrap gap-2">

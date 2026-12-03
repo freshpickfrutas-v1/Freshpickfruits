@@ -27,10 +27,10 @@ export default function BogotaPage() {
   const fruits = localizeList(FRUITS_DATA, FRUITS_EN, lang);
 
   usePageMeta({
-    title: t('Arándanos frescos a domicilio en Bogotá, directo de la finca | Fresh Pick', 'Fresh blueberries delivered in Bogotá, straight from the farm | Fresh Pick'),
+    title: t('Arándanos a domicilio en Bogotá, de la finca | Fresh Pick', 'Fresh blueberries delivered in Bogotá, straight from the farm | Fresh Pick'),
     description: t(
-      'Pide arándanos premium de alta montaña cosechados en Guasca y entregados en Bogotá. Estuches de 125 g, 250 g y 500 g desde $8.000, domicilio $7.000, entregas miércoles y jueves. Pedidos por WhatsApp.',
-      'Order premium high-mountain blueberries picked in Guasca and delivered in Bogotá. 125 g, 250 g and 500 g boxes from COP 8,000, delivery COP 7,000, Wednesdays and Thursdays. Orders on WhatsApp.'
+      'Arándanos de alta montaña cosechados en Guasca y entregados en Bogotá. Estuches de 125 g a 500 g desde $8.000, domicilio $7.000, miércoles y jueves.',
+      'High-mountain blueberries picked in Guasca and delivered in Bogotá. Boxes of 125 g to 500 g from COP 8,000, delivery COP 7,000, Wednesdays and Thursdays.'
     ),
     path: BOGOTA_PATH
   });

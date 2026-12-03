@@ -1,0 +1,259 @@
+# Campaña de lanzamiento: tienda en línea Fresh Pick Fruits
+
+**"Del cultivo a tu mesa"** · 8 de diciembre de 2026 – 3 de enero de 2027 · Bogotá D.C. · sin pauta pagada
+
+> Resumen: dar a conocer que ya se pueden pedir arándanos de alta montaña de Guasca, directos del productor, en línea y con entrega a domicilio en Bogotá, y convertir esa atención en los primeros pedidos usando solo canales propios, comunidad y alianzas.
+
+---
+
+## 1. Resumen de la campaña
+
+| | |
+|---|---|
+| **Nombre** | Del cultivo a tu mesa (alternativa: "Arándanos de la finca, ahora a un clic") |
+| **Objetivo principal** | **40 pedidos pagados de clientes nuevos** entre el 8 dic y el 3 ene. |
+| **Objetivos secundarios** | 15 clientes que repiten en la ventana · 10 reseñas reales en Google · 300 contactos nuevos en la lista de difusión de WhatsApp · 5 solicitudes de plan mensual. |
+| **Código de campaña (UTM)** | `utm_campaign=lanzamiento-2026` |
+
+La meta de 40 es una base razonable sin pauta (≈10 por semana). Antes de arrancar, ajustarla con: (a) los pedidos de las últimas 4 semanas en `/admin` y (b) cuántos kilos puede alistar poscosecha por miércoles y jueves.
+
+### Fechas que mandan la campaña
+
+Con las reglas actuales (`src/lib/pricing.ts`: entrega mínimo 8 días hábiles después, solo miércoles y jueves, cerrado 24, 25 y 31 dic y 1 ene):
+
+| Pedido hecho | Primera entrega posible |
+|---|---|
+| hasta el **martes 15 dic** | miércoles 23 dic (última antes de Navidad) |
+| 16 – 22 dic | miércoles 30 dic (última del año) |
+| 23 dic – 29 dic | miércoles 6 / jueves 7 ene |
+
+Esto quiere decir que **el mensaje de "arándanos para Navidad" solo sirve hasta el 15 de diciembre**. Desde el 16 el mensaje pasa a "fin de año" y desde el 23 a "propósitos de año nuevo". (Si se decide abrir los martes 22 y 29 dic como excepción, pendiente del traspaso, cambia esta tabla.)
+
+---
+
+## 2. Público
+
+**Principal: hogares de Bogotá que cuidan lo que comen.**
+> Mujeres y hombres de 28 a 50 años, estratos 4 a 6 (Chapinero, Usaquén, Cedritos, Salitre, Suba alta, Teusaquillo), que ya compran arándanos en el supermercado en clamshell importado o de origen desconocido, y que buscan fruta fresca para el desayuno, los niños o la lonchera. Se enteran por Instagram, por grupos de WhatsApp del conjunto y por recomendación. Les importa que sea fresco, que llegue a tiempo y saber de dónde viene.
+
+**Secundario: quien regala en diciembre.**
+> Personas y pequeñas empresas que buscan un detalle saludable y local para Navidad (canasta de fique, estuches, miel y mermelada).
+
+**Terciario (siembra para enero): gente con propósito saludable** — deportistas, gimnasios, yoga, pacientes de nutricionistas.
+
+| Dolor / motivación | Cómo responde Fresh Pick |
+|---|---|
+| "En el súper están blandos o vienen de lejos" | Cosechados a mano en Guasca y entregados en días, no semanas. |
+| "No sé de dónde viene la fruta" | Venta directa del productor, con nombre y finca. |
+| "No tengo tiempo de ir a comprar" | Pedido en línea, pago con tarjeta, PSE o Nequi, entrega a domicilio. |
+| "Quiero regalar algo distinto" | Canasta artesanal de fique y productos de la finca. |
+
+Etapa: la mayoría está en **conocimiento** (no sabe que la marca existe). Por eso la campaña combina dar a conocer (semana 1) con un llamado directo a pedir en cada pieza.
+
+---
+
+## 3. Mensajes
+
+**Mensaje central:**
+> Arándanos de alta montaña, cosechados a mano en nuestra finca de Guasca y llevados a tu puerta en Bogotá. Ya puedes pedirlos en línea.
+
+| Mensaje de apoyo | Prueba |
+|---|---|
+| **Frescos de verdad:** del arbusto a tu casa en pocos días. | Fotos y videos de la cosecha (video diario ya activo); fecha de cosecha en la publicación. |
+| **Directo del productor:** sin intermediarios, precio justo. | 500 g a $30.000 COP ($60/g); tabla de precios en `/arandanos-a-domicilio-bogota`. |
+| **Cultivados con estándares:** a más de 2.800 m.s.n.m., polinización natural, sin ceras artificiales. | Certificaciones GLOBALG.A.P., GRASP e ICA (mostrar el certificado o número). |
+| **Fácil de pedir:** en línea, pago seguro y entrega miércoles o jueves. | Recorrido de pedido en 3 pasos (video de pantalla). |
+
+**Llamado a la acción:** "Haz tu pedido en freshpickfruits.com" (o "Escríbenos por WhatsApp").
+
+**Lo que NO se dice** (ver `docs/KEYWORDS.md`): "orgánicos", "sin pesticidas", promesas de salud o médicas ("cura", "previene"), ni testimonios inventados. "Sin residuos químicos" solo si hay análisis que lo respalde.
+
+### Tono por canal
+- **WhatsApp:** cercano y personal, en primera persona ("Somos la familia de Fresh Pick…"). Corto, un solo enlace.
+- **Instagram / Facebook / TikTok:** visual, finca y manos, texto mínimo en pantalla.
+- **Google (Ficha y sitio):** informativo: precio, zona, días de entrega.
+- **Correo a empresas y aliados:** formal y breve, con propuesta concreta.
+
+---
+
+## 4. Canales (sin pauta)
+
+| Canal | Por qué | Formatos | Esfuerzo |
+|---|---|---|---|
+| **WhatsApp** (contactos propios, lista de difusión, estados) | Es donde está la primera ola de clientes: conocidos y recomendados. Convierte mejor que cualquier red. | Mensaje de lanzamiento personal, estados diarios, catálogo de WhatsApp Business, respuesta automática con enlace. | Bajo |
+| **Grupos de conjuntos residenciales y del barrio** | La fruta a domicilio se recomienda entre vecinos. | Mensaje de un vecino o cliente (no spam), oferta de "pedido de conjunto" el mismo día de entrega. | Medio |
+| **Instagram + Facebook orgánico** | Muestra la finca y genera confianza. El video diario ya se publica solo. | 3 reels/semana, historias diarias, 1 carrusel/semana, colaboraciones ("Collab") con aliados. | Medio |
+| **Ficha de Google + reseñas** | Quien busca "arándanos a domicilio Bogotá" decide por reseñas y mapa. | Ficha completa, fotos reales, publicaciones semanales, pedido de reseña tras cada entrega. | Bajo |
+| **Sitio y SEO** (ya trabajado) | Página de Bogotá, recetas y noticias ya posicionan. | Banner de lanzamiento, aviso de fechas, 2 artículos propios. | Bajo |
+| **Alianzas locales** (cafés, panaderías, gimnasios, estudios de yoga, nutricionistas) | Prestan su audiencia a cambio de producto o comisión, sin pagar pauta. | Degustación, código o enlace con UTM del aliado, publicación conjunta. | Alto |
+| **Microcreadores por canje** (2–5k a 30k seguidores, cocina/bienestar en Bogotá) | Alcance y prueba social a cambio de producto. | 1 reel o 3 historias con enlace. Deben marcar #publicidad o "colaboración". | Medio |
+| **Prensa local y comunitaria** | Historia de una finca de Guasca que vende directo en Bogotá. | Nota de prensa a medios locales de Cundinamarca y Bogotá, emisoras comunitarias, boletines de barrio. | Medio |
+| **Ferias y mercados de Navidad** (opcional) | Prueba en persona y venta de regalos. | Stand con degustación y QR al sitio. | Alto |
+
+**Oferta de lanzamiento (sin gastar en pauta):** se recomienda **domicilio gratis en el primer pedido** (cuesta $7.000 por pedido nuevo: unos $280.000 si se cumplen los 40). El sitio no tiene hoy cupones automáticos, así que hay dos opciones: (a) aplicarlo a mano en `/admin` antes de confirmar el pago para pedidos por WhatsApp, o (b) pedir un ajuste en el sitio (campo de código de descuento). Alternativa sin cambios: una mermelada o miel de regalo en el primer pedido de 1 kg o más.
+
+**Referidos:** "Comparte con un vecino: si pide, tu próximo domicilio es gratis." Se controla con el campo "¿Cómo nos conociste?" → "Recomendación" y el nombre de quien recomendó en las notas.
+
+---
+
+## 4b. Herramientas y material con que contamos
+
+Hay **gran variedad de fotos y videos reales** de la finca. Esto es la principal ventaja de la campaña sin pauta: lo real (manos, cosecha, paisaje de Guasca) genera más confianza que cualquier imagen generada.
+
+| Herramienta | Para qué usarla en esta campaña |
+|---|---|
+| **Pomelli** (Google Labs) | Darle la URL `www.freshpickfruits.com` para que arme el "ADN de marca" (colores, tono, logo) y genere publicaciones y piezas de campaña **a partir de nuestras fotos reales**. Ideal para las piezas de la sección 6: banner, carrusel "Cómo pedir", recordatorios de fecha límite y canasta de regalo. Revisar cada texto con la lista "Lo que NO se dice". |
+| **Gemini** | Variaciones de textos (5 versiones de cada mensaje de WhatsApp o pie de foto), guiones de reels de 30–45 s, adaptar textos a inglés si hace falta, y respuestas rápidas a preguntas de clientes. |
+| **NotebookLM** | Cargar este documento, `PROYECTO.md`, `docs/KEYWORDS.md` y la lista de precios. Sirve como "manual de la campaña" que el equipo consulta ("¿hasta cuándo se puede pedir para Navidad?", "¿qué no podemos decir?") y para crear un resumen en audio para quien atiende WhatsApp y entregas. |
+| **Instagram** (y Meta Business Suite) | Programar reels, historias y publicaciones de las 4 semanas de una vez; usar "Collab" con aliados y creadores; enlace con UTM en la bio. |
+| **Banco de fotos y videos** | Organizar una carpeta por tema antes del 7 dic: *cosecha*, *finca/paisaje*, *empaque*, *estuches*, *canasta de regalo*, *entrega en Bogotá*, *recetas*. Elegir de ahí las 8–10 fotos para la Ficha de Google (solo fotos reales, no generadas). |
+
+Regla para todo lo generado con IA: puede ayudar a diseñar y redactar, pero **no reemplaza fotos del producto** (la fruta que se ve debe ser la nuestra) y todo texto pasa por la revisión de afirmaciones de la sección 3.
+
+---
+
+## 5. Calendario semana a semana
+
+| Semana | Pieza | Canal | Responsable / notas | Estado |
+|---|---|---|---|---|
+| **0 · 3–7 dic (preparación)** | Comprobar pago en línea en producción (Wompi o Bold) con un pedido real pequeño | Sitio | Finanzas. **Bloquea todo lo demás.** | Pendiente |
+| | Ficha de Google completa (borrador en `TRASPASO.md`) + 8–10 fotos reales | Google | Dueño | Pendiente |
+| | `VITE_META_PIXEL_ID` en Vercel y revisar eventos `generate_lead` y `purchase` | Medición | Equipo técnico | Pendiente |
+| | Banner de lanzamiento en portada y página de Bogotá con la fecha límite de Navidad | Sitio | Equipo técnico | Pendiente |
+| | Lista de contactos propios para WhatsApp (meta 300) y etiqueta "Lanzamiento" en WhatsApp Business | WhatsApp | Dueño | Pendiente |
+| | Grabar material: cosecha, empaque, entrega, recorrido de pedido en el celular | Todos | Dueño / poscosecha | Pendiente |
+| | Lista de 20 aliados y 10 microcreadores; primer contacto | Alianzas | Comercial | Pendiente |
+| **1 · 8–14 dic: "Ya llegamos"** | **Mar 8:** mensaje personal de lanzamiento a contactos + estado | WhatsApp | Dueño | |
+| | **Mar 8:** reel "De la finca a tu puerta" (cosecha → entrega) + publicación fija | IG / FB / TikTok | | |
+| | Mié 9: nota de prensa a medios locales | Prensa | | |
+| | Jue 10: carrusel "Cómo pedir en 3 pasos" | IG / FB | | |
+| | Vie 11: historia con encuesta "¿Cómo te gustan los arándanos?" + enlace | IG | | |
+| | Sáb 12: degustación en 1–2 aliados (café o panadería) | Alianzas | Llevar QR con UTM del aliado | |
+| | Dom 13: recordatorio "Último día para Navidad: martes 15" | WhatsApp / IG | | |
+| | Primeras entregas a microcreadores (canje) | Creadores | Su publicación sale semana 2 | |
+| **2 · 15–21 dic: "Regala de la finca"** | **Mar 15:** "Hoy es el último día para recibir el 23" | WhatsApp, IG, banner | Cierre Navidad | |
+| | Mié 16: el sitio cambia el aviso a "Entregas 30 de diciembre" | Sitio | | |
+| | Reel de la canasta de fique y productos de la finca | IG / FB | | |
+| | Correo a 15–20 empresas pequeñas: detalles de fin de año | Correo | Plantilla en la sección 6 | |
+| | Publicaciones de microcreadores | Creadores | | |
+| | Primeras entregas reales (16 y 17 dic) → pedir reseña y foto al cliente | WhatsApp / Google | Al día siguiente de entregar | |
+| | Receta destacada de fin de año (de la biblioteca) | IG / sitio | | |
+| **3 · 22–28 dic: "Para cerrar el año"** | **Mar 22:** "Último día para recibir el 30 de diciembre" | WhatsApp, IG | | |
+| | Reel de clientes reales (con permiso) o "unboxing" | IG / FB | | |
+| | Entregas del 23 dic → reseñas | Google | | |
+| | Pausa de publicaciones el 24 y 25 (saludo de Navidad programado) | Todos | | |
+| | Artículo propio "Cómo conservar arándanos frescos por más tiempo" | Sitio / IG | Pendiente de `KEYWORDS.md` | |
+| **4 · 29 dic – 3 ene: "Año nuevo, buenos hábitos"** | Mensaje "Empieza enero con fruta de la finca: entregas desde el 6 de enero" | WhatsApp, IG | | |
+| | Presentar los planes mensuales a quienes ya compraron | WhatsApp | `/planes-mensuales` | |
+| | Artículo "Ideas de desayuno con arándanos" (sin promesas de salud) | Sitio / IG | | |
+| | **Dom 3 ene:** cierre, conteo de resultados y decisión de qué sigue | Interno | Ver sección 7 | |
+
+Dependencias clave: el **pago en línea en producción** y la **Ficha de Google** deben estar listos antes del 8 dic; los creadores reciben producto en la semana 1 para publicar en la 2; las reseñas solo empiezan tras las entregas del 16–17 dic.
+
+---
+
+## 6. Piezas que hay que producir
+
+| Pieza | Contenido | Prioridad | Para cuándo |
+|---|---|---|---|
+| Mensaje de lanzamiento por WhatsApp | Ver borrador abajo | Imprescindible | 7 dic |
+| Banner del sitio | "Ya puedes pedir en línea · Para Navidad pide hasta el 15 de dic" | Imprescindible | 7 dic |
+| Reel "De la finca a tu puerta" (30–45 s) | Cosecha a mano → empaque → entrega en Bogotá → pantalla del sitio | Imprescindible | 7 dic |
+| Carrusel "Cómo pedir en 3 pasos" | Elegir estuche → fecha → pagar | Imprescindible | 9 dic |
+| Mensaje para pedir reseña | Gracias + enlace directo a reseñas de Google | Imprescindible | 15 dic |
+| Fotos reales para la Ficha de Google (8–10) | Finca, cosecha, estuches, canasta, entrega | Imprescindible | 7 dic |
+| Recordatorios de fecha límite (15 y 22 dic) | Texto + historia | Imprescindible | 14 y 21 dic |
+| Tarjeta con QR (UTM por aliado) | Para degustaciones y para meter en cada caja: "¿Te gustaron? Pide otra vez / recomiéndanos" | Imprescindible | 10 dic |
+| Nota de prensa | Historia de la finca, lanzamiento, datos de contacto | Deseable | 8 dic |
+| Propuesta para aliados y creadores | Qué damos (producto, comisión) y qué pedimos | Deseable | 5 dic |
+| Correo a empresas (regalos) | Canasta de fique, pedido mínimo, fechas | Deseable | 15 dic |
+| Reel de la canasta de regalo | | Deseable | 15 dic |
+| 2 artículos propios (conservar arándanos; desayunos) | SEO informacional | Deseable | 28 dic / 1 ene |
+
+### Borrador: mensaje de lanzamiento (WhatsApp)
+
+> ¡Hola, [nombre]! 🫐 Te cuento algo que nos tiene muy contentos: ya puedes pedir nuestros arándanos de la finca en Guasca **en línea**, con entrega a domicilio en Bogotá los miércoles y jueves.
+>
+> Los cosechamos a mano a más de 2.800 metros y te llegan directo, sin intermediarios. El estuche de 500 g cuesta $30.000.
+>
+> 🎄 Si los quieres para Navidad, pide hasta el **martes 15 de diciembre** y te llegan el 23.
+>
+> Aquí haces el pedido: https://www.freshpickfruits.com/arandanos-a-domicilio-bogota?utm_source=whatsapp&utm_medium=mensajeria&utm_campaign=lanzamiento-2026
+>
+> Y si conoces a alguien a quien le gusten, ¡nos ayudas mucho compartiéndolo! 💜
+
+### Borrador: pedido de reseña (al día siguiente de entregar)
+
+> ¡Hola, [nombre]! Gracias por tu pedido. ¿Cómo llegaron los arándanos? Si te gustaron, nos ayudaría muchísimo una reseña corta en Google (es lo que más nos ayuda a crecer): [enlace de reseñas]. Si algo no salió bien, cuéntanos por aquí y lo resolvemos.
+
+(Sin incentivos a cambio de la reseña y a todos los clientes, no solo a los contentos: es la política de Google.)
+
+---
+
+## 7. Cómo medimos
+
+| Indicador | Meta | Dónde se ve |
+|---|---|---|
+| **Pedidos pagados de clientes nuevos** (principal) | 40 | `/admin` → pedidos con pago verificado, cliente sin pedidos anteriores |
+| Pedidos por canal | — (para aprender) | Campo "¿Cómo nos conociste?" + UTM en las notas del pedido; GA4 evento `generate_lead` con `how_found` |
+| Conversión del sitio (pedidos / visitas) | ≥ 2 % | GA4 → Adquisición de tráfico, campaña `lanzamiento-2026` |
+| Clientes que repiten | 15 | `/admin` → clientes con 2+ pedidos |
+| Reseñas en Google | 10 nuevas, promedio ≥ 4,7 | Perfil de empresa de Google |
+| Contactos en lista de difusión | 300 | WhatsApp Business |
+| Solicitudes de plan mensual | 5 | `/admin` → Suscripciones |
+| Ticket promedio | ≥ $45.000 | Exportar pagos (CSV) |
+
+**Revisión:** cada lunes, 20 minutos (pedidos de la semana, canal que más trajo, qué se repite y qué se corta). Informe final el 4 de enero.
+
+### Enlaces con UTM de la campaña
+
+Misma regla de `docs/ENLACES-UTM.md`, cambiando solo `utm_campaign=lanzamiento-2026`:
+
+| Dónde | Enlace |
+|---|---|
+| WhatsApp (mensaje y estados) | `https://www.freshpickfruits.com/arandanos-a-domicilio-bogota?utm_source=whatsapp&utm_medium=mensajeria&utm_campaign=lanzamiento-2026` |
+| Instagram (reels, historias) | `https://www.freshpickfruits.com/arandanos-a-domicilio-bogota?utm_source=instagram&utm_medium=social&utm_campaign=lanzamiento-2026` |
+| Facebook | `https://www.freshpickfruits.com/arandanos-a-domicilio-bogota?utm_source=facebook&utm_medium=social&utm_campaign=lanzamiento-2026` |
+| TikTok | `https://www.freshpickfruits.com/?utm_source=tiktok&utm_medium=social&utm_campaign=lanzamiento-2026` |
+| Aliado (uno por aliado) | `https://www.freshpickfruits.com/?utm_source=nombre-del-aliado&utm_medium=referral&utm_campaign=lanzamiento-2026` |
+| Creador (uno por creador) | `https://www.freshpickfruits.com/arandanos-a-domicilio-bogota?utm_source=nombre-del-creador&utm_medium=influencer&utm_campaign=lanzamiento-2026` |
+| Nota de prensa | `https://www.freshpickfruits.com/?utm_source=prensa&utm_medium=referral&utm_campaign=lanzamiento-2026` |
+| QR en la caja | `https://www.freshpickfruits.com/?utm_source=caja&utm_medium=qr&utm_campaign=lanzamiento-2026` |
+
+---
+
+## 8. Costos (sin pauta)
+
+No hay dinero en anuncios; el gasto real es producto y tiempo:
+
+| Rubro | Estimado |
+|---|---|
+| Domicilio gratis en primer pedido (40 × $7.000) | $280.000 |
+| Producto para microcreadores (5–8 × estuche de 500 g + extra) | $200.000 – $350.000 |
+| Degustaciones en aliados (2–4 jornadas) | $150.000 – $250.000 |
+| Tarjetas con QR impresas (500) | $80.000 – $150.000 |
+| Imprevistos (≈ 15 %) | ≈ $120.000 |
+| **Total aproximado** | **$830.000 – $1.150.000** (en producto y material, no en pauta) |
+
+---
+
+## 9. Riesgos y cómo manejarlos
+
+| Riesgo | Mitigación |
+|---|---|
+| **El pago en línea falla o no está en producción** el día del lanzamiento | Prueba real el 7 dic; plan B visible en el sitio y en WhatsApp: transferencia o Bre-B `@9010401617`. |
+| **La ventana de Navidad es corta** (solo hasta el 15 dic para el 23) | Fecha límite en el banner, en cada mensaje y recordatorio el 13 y el 15; luego cambiar el mensaje a fin de año. Decidir ya si se abren los martes 22 y 29 dic. |
+| **Más pedidos de los que se pueden alistar o entregar** un miércoles | Definir cupo máximo por día de entrega antes de lanzar; si se llena, el sitio ofrece la siguiente fecha. |
+| **Poco alcance sin pauta** | Apoyarse en WhatsApp y vecinos (lo que más convierte), activar referidos y aliados desde la semana 1. Si a mitad de campaña van menos de 15 pedidos, reconsiderar una pauta pequeña en Meta para Bogotá. |
+| **Afirmaciones que no se pueden sostener** (salud, "orgánico") | Revisar cada pieza con la lista "Lo que NO se dice" de la sección 3. |
+| **Una mala entrega en plena campaña** se vuelve reseña negativa | Mensaje de seguimiento al día siguiente de cada entrega; resolver por WhatsApp antes de pedir la reseña. |
+
+---
+
+## 10. Próximos pasos
+
+1. **Hoy:** confirmar la meta (40) contra la capacidad de poscosecha y el cupo de entrega por día.
+2. **Antes del 7 dic:** pago en línea probado en producción, Ficha de Google publicada, banner en el sitio, pixel de Meta.
+3. **Decidir:** oferta de lanzamiento (domicilio gratis o regalo) y si se abren los martes 22 y 29 dic.
+4. **Aprobar:** los textos de WhatsApp y el reel de lanzamiento.
+5. **8 de diciembre:** lanzar.

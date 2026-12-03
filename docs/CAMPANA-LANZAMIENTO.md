@@ -113,7 +113,7 @@ Etapa: la mayoría está en **conocimiento** (no sabe que la marca existe). Por 
 | Canal | Por qué | Formatos | Esfuerzo |
 |---|---|---|---|
 | **WhatsApp** (contactos propios, lista de difusión, estados) | Es donde está la primera ola de clientes: conocidos y recomendados. Convierte mejor que cualquier red. | Mensaje de lanzamiento personal, estados diarios, catálogo de WhatsApp Business, respuesta automática con enlace. | Bajo |
-| **Grupos de conjuntos residenciales y del barrio** | La fruta a domicilio se recomienda entre vecinos. | Mensaje de un vecino o cliente (no spam), oferta de "pedido de conjunto" el mismo día de entrega. | Medio |
+| **Grupos de conjuntos residenciales y del barrio** | La fruta a domicilio se recomienda entre vecinos. | Mensaje de un vecino o cliente (no spam), propuesta de "pedido de conjunto" (varios vecinos piden para el mismo día de entrega). | Medio |
 | **Instagram + Facebook orgánico** | Muestra la finca y genera confianza. El video diario ya se publica solo. | 3 reels/semana, historias diarias, 1 carrusel/semana, colaboraciones ("Collab") con aliados. | Medio |
 | **Ficha de Google + reseñas** | Quien busca "arándanos a domicilio Bogotá" decide por reseñas y mapa. | Ficha completa, fotos reales, publicaciones semanales, pedido de reseña tras cada entrega. | Bajo |
 | **Sitio y SEO** (ya trabajado) | Página de Bogotá, recetas y noticias ya posicionan. | Banner de lanzamiento, aviso de fechas, 2 artículos propios. | Bajo |
@@ -122,9 +122,9 @@ Etapa: la mayoría está en **conocimiento** (no sabe que la marca existe). Por 
 | **Prensa local y comunitaria** | Historia de una finca de Guasca que vende directo en Bogotá. | Nota de prensa a medios locales de Cundinamarca y Bogotá, emisoras comunitarias, boletines de barrio. | Medio |
 | **Ferias y mercados de Navidad** (opcional) | Prueba en persona y venta de regalos. | Stand con degustación y QR al sitio. | Alto |
 
-**Oferta de lanzamiento (sin gastar en pauta):** la regla del sitio es que **no hay domicilio gratis** ($7.000 siempre, `src/lib/pricing.ts`). Por eso la oferta recomendada es **un regalo en el primer pedido de 1 kg o más** (mermelada o miel de la finca), que se agrega a mano al alistar. No requiere cambios en el sitio ni en el cobro.
+**Sin ofertas por ahora:** la campaña se lanza a precio normal (domicilio $7.000). Lo que vende es el producto: frescura, origen y sabor. Ninguna pieza menciona descuentos, regalos ni envío gratis (la IA tiene prohibido inventarlos). Si a mitad de campaña los pedidos van por debajo de la meta, se puede reconsiderar.
 
-**Referidos:** "Comparte con un vecino: si pide, tu próximo pedido lleva un regalo de la finca." Se controla con el campo "¿Cómo nos conociste?" → "Recomendación" y el nombre de quien recomendó en las notas.
+**Recomendaciones:** "Si te gustaron, compártelo con un vecino" (sin premio). Se mide con el campo "¿Cómo nos conociste?" → "Recomendación".
 
 ---
 
@@ -343,12 +343,11 @@ No hay dinero en anuncios; el gasto real es producto y tiempo:
 
 | Rubro | Estimado |
 |---|---|
-| Regalo en primer pedido de 1 kg+ (≈ 20 × mermelada o miel, a costo) | $150.000 – $250.000 |
 | Producto para microcreadores (5–8 × estuche de 500 g + extra) | $200.000 – $350.000 |
 | Degustaciones en aliados (2–4 jornadas) | $150.000 – $250.000 |
 | Tarjetas con QR impresas (500) | $80.000 – $150.000 |
-| Imprevistos (≈ 15 %) | ≈ $120.000 |
-| **Total aproximado** | **$830.000 – $1.150.000** (en producto y material, no en pauta) |
+| Imprevistos (≈ 15 %) | $65.000 – $110.000 |
+| **Total aproximado** | **$495.000 – $860.000** (en producto y material, no en pauta) |
 
 ---
 
@@ -369,6 +368,6 @@ No hay dinero en anuncios; el gasto real es producto y tiempo:
 
 1. **Hoy:** confirmar la meta (40) contra la capacidad de poscosecha y el cupo de entrega por día.
 2. **Antes del 7 dic:** pago en línea probado en producción, Ficha de Google publicada, banner en el sitio, pixel de Meta.
-3. **Decidir:** oferta de lanzamiento (regalo en el primer pedido) y si se abren los martes 22 y 29 dic.
+3. **Decidir:** si se abren los martes 22 y 29 dic.
 4. **Aprobar:** los textos de WhatsApp y el reel de lanzamiento.
 5. **8 de diciembre:** lanzar.

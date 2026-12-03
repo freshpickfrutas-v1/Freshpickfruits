@@ -1,6 +1,6 @@
 # Campaña de lanzamiento: tienda en línea Fresh Pick Fruits
 
-**"Del cultivo a tu mesa"** · 8 de diciembre de 2026 – 3 de enero de 2027 · Bogotá D.C. · sin pauta pagada
+**"Arándanos Premium de Sabor Intenso"** · 8 de diciembre de 2026 – 3 de enero de 2027 · Bogotá D.C. · sin pauta pagada
 
 > Resumen: dar a conocer que ya se pueden pedir arándanos de alta montaña de Guasca, directos del productor, en línea y con entrega a domicilio en Bogotá, y convertir esa atención en los primeros pedidos usando solo canales propios, comunidad y alianzas.
 
@@ -10,7 +10,7 @@
 
 | | |
 |---|---|
-| **Nombre** | Del cultivo a tu mesa (alternativa: "Arándanos de la finca, ahora a un clic") |
+| **Eslogan** | **Arándanos Premium de Sabor Intenso** (el de la marca, ya en la portada del sitio). Va en todas las piezas: cierre de reels, banner, tarjetas con QR y firma de los mensajes. |
 | **Objetivo principal** | **40 pedidos pagados de clientes nuevos** entre el 8 dic y el 3 ene. |
 | **Objetivos secundarios** | 15 clientes que repiten en la ventana · 10 reseñas reales en Google · 300 contactos nuevos en la lista de difusión de WhatsApp · 5 solicitudes de plan mensual. |
 | **Código de campaña (UTM)** | `utm_campaign=lanzamiento-2026` |
@@ -54,7 +54,9 @@ Etapa: la mayoría está en **conocimiento** (no sabe que la marca existe). Por 
 
 ## 3. Mensajes
 
-**Mensaje central:**
+**Eslogan:** Arándanos Premium de Sabor Intenso.
+
+**Mensaje central** (lo que explica el eslogan):
 > Arándanos de alta montaña, cosechados a mano en nuestra finca de Guasca y llevados a tu puerta en Bogotá. Ya puedes pedirlos en línea.
 
 | Mensaje de apoyo | Prueba |
@@ -172,7 +174,7 @@ Dependencias clave: el **pago en línea en producción** y la **Ficha de Google*
 
 ### Borrador: mensaje de lanzamiento (WhatsApp)
 
-> ¡Hola, [nombre]! 🫐 Te cuento algo que nos tiene muy contentos: ya puedes pedir nuestros arándanos de la finca en Guasca **en línea**, con entrega a domicilio en Bogotá los miércoles y jueves.
+> ¡Hola, [nombre]! 🫐 *Fresh Pick Fruits: Arándanos Premium de Sabor Intenso.* Te cuento algo que nos tiene muy contentos: ya puedes pedir nuestros arándanos de la finca en Guasca **en línea**, con entrega a domicilio en Bogotá los miércoles y jueves.
 >
 > Los cosechamos a mano a más de 2.800 metros y te llegan directo, sin intermediarios. El estuche de 500 g cuesta $30.000.
 >

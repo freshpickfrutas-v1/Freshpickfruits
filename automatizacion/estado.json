@@ -64,7 +64,8 @@
     "https://pubmed.ncbi.nlm.nih.gov/43093531/",
     "https://pubmed.ncbi.nlm.nih.gov/43089332/",
     "https://pubmed.ncbi.nlm.nih.gov/43103281/",
-    "https://pubmed.ncbi.nlm.nih.gov/43110624/"
+    "https://pubmed.ncbi.nlm.nih.gov/43110624/",
+    "https://pubmed.ncbi.nlm.nih.gov/43127167/"
   ],
   "historial": [
     {
@@ -695,6 +696,24 @@
       "fecha": "2026-12-02",
       "tipo": "video",
       "slug": "_CCo9oWE4C8",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-03",
+      "tipo": "receta",
+      "slug": "panna-cotta-de-arandanos",
+      "modo": "automatico"
+    },
+    {
+      "fecha": "2026-12-03",
+      "tipo": "noticia",
+      "slug": "nanoparticulas-de-oro-y-extracto-de-arandanos-en-el-control-del-peso-corporal",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-03",
+      "tipo": "video",
+      "slug": "j20sxlKISsA",
       "modo": "revision"
     }
   ]

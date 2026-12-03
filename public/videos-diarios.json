@@ -11,5 +11,16 @@
     "duracion": 37.5,
     "bytes": 5556777,
     "origen": "correo de Instinct (Gmail)"
+  },
+  {
+    "id": "2026-12-01-tabule-quinua",
+    "archivo": "/videos/2026-12-01-tabule-quinua.mp4",
+    "titulo": "Tabulé de quinua con arándanos",
+    "fecha": "2026-12-01",
+    "duracion": 39.6,
+    "ancho": 1080,
+    "alto": 1920,
+    "bytes": 6862055,
+    "origen": "correo de Instinct (Gmail)"
   }
 ]

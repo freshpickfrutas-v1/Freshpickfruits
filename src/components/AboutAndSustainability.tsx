@@ -87,7 +87,7 @@ export const AboutAndSustainability: React.FC = () => {
                   <span>{t('Cosecha Manual & GRASP', 'Hand Harvest & GRASP')}</span>
                 </div>
                 <p className="text-xs text-stone-600">
-                  {t('Cosechamos a mano únicamente los frutos en su punto óptimo de madurez. Orgánicos y biológicos para protección, fertilizantes balanceados para el sabor más intenso.', 'We hand-pick only the fruit at its peak ripeness. Organic and biological products for protection, balanced fertilizers for the most intense flavor.')}
+                  {t('Cosechamos a mano únicamente los frutos en su punto óptimo de madurez. Protegemos el cultivo con insumos biológicos y fertilizantes balanceados para lograr el sabor más intenso.', 'We hand-pick only the fruit at its peak ripeness. We protect the crop with biological inputs and balanced fertilizers for the most intense flavor.')}
                 </p>
               </div>
             </div>

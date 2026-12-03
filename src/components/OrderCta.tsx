@@ -30,6 +30,9 @@ export const OrderCta: React.FC<OrderCtaProps> = ({ title: titleProp, text: text
           {title}
         </h2>
         <p className="text-sm text-[#DFCEE6] mt-1.5 leading-relaxed">{text}</p>
+        <a href="/arandanos-a-domicilio-bogota" className="inline-block mt-2 text-sm font-semibold text-[#DDA83A] underline underline-offset-2 hover:text-white">
+          {t('Arándanos a domicilio en Bogotá: precios, cobertura y plazos', 'Blueberries delivered in Bogotá: prices, coverage and timing')}
+        </a>
       </div>
       <div className={`flex flex-col gap-2.5 shrink-0 ${compact ? '' : 'sm:flex-row md:flex-col'}`}>
         <a

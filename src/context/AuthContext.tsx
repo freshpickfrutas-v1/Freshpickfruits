@@ -4,6 +4,7 @@ import { doc, getDoc, onSnapshot, setDoc, updateDoc } from 'firebase/firestore';
 import { auth, db, googleProvider, facebookProvider } from '../lib/firebase';
 import { STAFF_ROLES, UserProfile, UserRole } from '../types';
 import { navigate, takeReturnTo } from '../lib/router';
+import { sendEmailEvent } from '../lib/emailEvents';
 
 /** Same addresses as the bootstrap admins in firestore.rules: they can always sign in as admin and assign other roles. */
 const BOOTSTRAP_ADMIN_EMAILS = ['info@freshpickfruits.com', 'freshpickfrutas@gmail.com'];
@@ -57,6 +58,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
             role: isBootstrap ? 'admin' : 'customer',
             createdAt: new Date().toISOString()
           });
+          sendEmailEvent('bienvenida');
         }
       } catch (err) {
         console.warn('No se pudo preparar el perfil:', err);

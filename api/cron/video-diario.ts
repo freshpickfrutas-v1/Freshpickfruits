@@ -20,6 +20,7 @@ import { subirVideo, type EntradaVideo } from '../_lib/repo.js';
 import { buscarNoticia, fechaBogota, medirMp4, slugify } from '../_lib/video.js';
 import { CAMPANA, cierreCampana, crearBorradorCampana, campanaActiva, hoyBogota } from '../_lib/campana.js';
 import { enviarInformeSemanal } from '../_lib/informe.js';
+import { enviarRecordatoriosDePago } from '../_lib/recordatorios.js';
 
 interface VideoDiario {
   id: string; archivo: string; titulo: string; descripcion?: string; noticiaSlug?: string; fecha?: string;
@@ -180,6 +181,12 @@ export default async function handler(req: any, res: any) {
         salida.borradores = await crearBorradores(Date.now() - inicio < 20_000 ? 3 : 1);
       } catch (err: any) {
         salida.borradores = { error: String(err?.message ?? err).slice(0, 200) };
+      }
+      // Recordatorio de pago a pedidos que llevan más de un día sin pagar (uno por pedido).
+      try {
+        salida.recordatoriosPago = await enviarRecordatoriosDePago();
+      } catch (err: any) {
+        salida.recordatoriosPago = { error: String(err?.message ?? err).slice(0, 200) };
       }
       // Campaña de lanzamiento: la publicación del día queda como borrador en Admin → Redes.
       try {

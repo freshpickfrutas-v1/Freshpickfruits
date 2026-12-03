@@ -112,6 +112,49 @@ Hay **gran variedad de fotos y videos reales** de la finca. Esto es la principal
 
 Regla para todo lo generado con IA: puede ayudar a diseñar y redactar, pero **no reemplaza fotos del producto** (la fruta que se ve debe ser la nuestra) y todo texto pasa por la revisión de afirmaciones de la sección 3.
 
+### Cuál usar: recomendación
+
+Con poco tiempo y sin pauta, **no hace falta usar todas**. El equipo base es:
+
+1. **Pomelli: la herramienta principal para producir piezas.** Es la única que diseña con la identidad de la marca y con nuestras fotos, y entrega piezas listas para publicar. Ahorra más horas que las demás.
+2. **Gemini: textos y guiones.** Todo lo que es palabra: mensajes de WhatsApp, pies de foto, guiones de reels, respuestas a clientes.
+3. **Meta Business Suite: publicar y programar** Instagram y Facebook juntos.
+
+**NotebookLM** es opcional: vale la pena si más de una persona atiende clientes o produce contenido (lo arma una vez y queda de consulta). Si lo hace una sola persona, se puede saltar.
+
+### Flujo de trabajo
+
+**Una sola vez (antes del 7 dic, unas 3 horas):**
+
+| Paso | Herramienta | Resultado |
+|---|---|---|
+| 1. Ordenar fotos y videos por tema y marcar los 20 mejores | Google Drive / Google Fotos | Carpeta "Lanzamiento 2026" lista para subir |
+| 2. Crear el ADN de marca con la URL del sitio; revisar colores, logo y tono; poner el eslogan **Arándanos Premium de Sabor Intenso** | Pomelli | Marca configurada: todo lo que salga ya viene con nuestra identidad |
+| 3. Abrir un chat (o "Gem") de Gemini con las instrucciones fijas: eslogan, mensaje central, precios, fechas límite, lista "Lo que NO se dice" y tono por canal (sección 3) | Gemini | Asistente de textos que no hay que explicar cada vez |
+| 4. (Opcional) Cargar este plan, `PROYECTO.md` y `KEYWORDS.md` | NotebookLM | Manual de consulta + resumen en audio para el equipo |
+
+**Cada semana (lunes, unas 2–3 horas en bloque):**
+
+| Paso | Herramienta | Qué se hace |
+|---|---|---|
+| 1. Revisar | `/admin` + GA4 | 20 min: pedidos de la semana, qué canal trajo más (campo "¿Cómo nos conociste?" y UTM). Decidir qué repetir. |
+| 2. Escribir | Gemini | Pedirle los textos de la semana según el calendario (sección 5): 3 pies de reel, 1 carrusel, historias, mensaje de WhatsApp y recordatorios. Elegir la mejor de 3 versiones. |
+| 3. Diseñar | Pomelli | Subir las fotos elegidas y generar carrusel, banner, historias y piezas de recordatorio con los textos de Gemini. Ajustar y descargar. |
+| 4. Editar video | CapCut / Instagram (edición) | Armar los 3 reels con videos reales siguiendo el guion de Gemini; cerrar siempre con el eslogan y "Pide en freshpickfruits.com". |
+| 5. Revisar | Una persona distinta a quien produjo | Lista de control: fechas correctas, precio correcto, eslogan, enlace con UTM, nada de "orgánico" ni promesas de salud. |
+| 6. Programar | Meta Business Suite | Dejar programadas todas las publicaciones de IG y FB de la semana, con el enlace UTM de la sección 7. |
+| 7. WhatsApp | WhatsApp Business | Dejar listos en "respuestas rápidas" los mensajes de la semana; los estados se suben a diario (5 min). |
+
+**Cada día (15–20 min):** responder comentarios y mensajes, subir un estado de WhatsApp, y el día después de cada entrega enviar el pedido de reseña.
+
+**Quién hace qué** (ajustar a las personas reales):
+
+| Rol | Tareas |
+|---|---|
+| Responsable de campaña (dueño) | Revisión del lunes, aprobar piezas, alianzas y creadores |
+| Contenido | Gemini + Pomelli + edición de reels + programación |
+| Atención (WhatsApp) | Mensajes, estados, pedidos de reseña, registrar en el pedido cómo nos conoció |
+
 ---
 
 ## 5. Calendario semana a semana

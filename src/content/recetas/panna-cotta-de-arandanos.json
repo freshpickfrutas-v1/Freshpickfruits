@@ -1,0 +1,61 @@
+{
+  "slug": "panna-cotta-de-arandanos",
+  "title": "Panna Cotta de Arándanos",
+  "excerpt": "Una cremosa panna cotta suave acompañada de una brillante salsa de arándanos de alta montaña. El postre elegante y ligero ideal para deslumbrar en casa.",
+  "imageAlt": "Panna cotta en vasito de vidrio con una brillante cobertura de salsa de arándanos frescos enteros y hojitas de menta.",
+  "category": "postres-saludables",
+  "extraCategories": [
+    "snacks-meriendas"
+  ],
+  "prepMinutes": 15,
+  "cookMinutes": 10,
+  "restMinutes": 180,
+  "difficulty": "Fácil",
+  "servings": 4,
+  "ingredients": [
+    {
+      "text": "1 1/2 tazas de arándanos Fresh Pick",
+      "freshPick": true
+    },
+    {
+      "text": "1 taza de crema de leche ligera"
+    },
+    {
+      "text": "1/2 taza de leche entera"
+    },
+    {
+      "text": "1 1/2 cucharadas de endulzante o miel"
+    },
+    {
+      "text": "1 cucharadita de extracto de vainilla"
+    },
+    {
+      "text": "1 1/2 cucharaditas de gelatina sin sabor en polvo"
+    },
+    {
+      "text": "3 cucharadas de agua fría"
+    },
+    {
+      "text": "1 cucharadita de jugo de limón"
+    }
+  ],
+  "steps": [
+    "Hidrata la gelatina sin sabor en un pocillo pequeño con las 3 cucharadas de agua fría y déjala reposar durante 5 minutos hasta que esponje.",
+    "En una olla pequeña a fuego medio, calienta la crema de leche con la leche entera y la esencia de vainilla hasta que comience a humear sin dejar hervir. Retira del fuego, agrega la gelatina hidratada y mezcla enérgicamente con un batidor fino hasta disolver por completo.",
+    "Reparte la mezcla líquida en 4 vasitos o moldes individuales y llévalos a la nevera por 3 horas o hasta que la panna cotta tome una firmeza sedosa.",
+    "Para preparar la salsa, coloca en una sartén a fuego bajo 1 taza de los arándanos Fresh Pick, el jugo de limón y el endulzante. Usamos la mitad del endulzante habitual porque los arándanos Fresh Pick tienen más azúcar natural al ser cultivados a más de 2.800 metros de altura en Guasca.",
+    "Cocina la salsa durante 6 minutos removiendo despacio y presionando suavemente algunos frutos para liberar sus jugos. Apaga el fuego y deja enfriar la preparación completamente a temperatura ambiente.",
+    "Retira los vasitos de la nevera, vierte una capa generosa de la salsa de arándanos sobre cada panna cotta y decora con la media taza de arándanos frescos restantes antes de servir."
+  ],
+  "tips": [
+    "Gracias al dulzor natural de 13° a 15° Brix de los arándanos Fresh Pick, no hace falta recargar la salsa de endulzante; su punto justo resalta de forma deliciosa frente a la base láctea.",
+    "Si prefieres servir la panna cotta desmoldada sobre un plato, sumerge la base del molde rígido en agua tibia durante 5 segundos antes de voltearlo con cuidado."
+  ],
+  "date": "2026-12-03",
+  "publicadoEn": "2026-12-03T16:11:40.526Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/panna-cotta-de-arandanos.jpg"
+}

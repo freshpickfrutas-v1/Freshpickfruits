@@ -3,6 +3,7 @@ import { FruitItem } from '../types';
 import { Plus, Minus, Check, Info, Sparkles, X, Shield, SunMedium, Compass, Heart } from 'lucide-react';
 import { dateLocale, useLang, useT } from '../lib/i18n';
 import { ModalDialog } from './ModalDialog';
+import { track } from '../lib/analytics';
 
 interface FruitCatalogProps {
   fruits: FruitItem[];
@@ -144,7 +145,7 @@ export const FruitCatalog: React.FC<FruitCatalogProps> = ({
 
                       {/* Info Button */}
                       <button
-                        onClick={() => setActiveModalFruit(fruit)}
+                        onClick={() => { setActiveModalFruit(fruit); track('view_item', { id: fruit.id, name: fruit.name, value: fruit.standardPrice || 0 }); }}
                         className="p-2 rounded-lg text-[#2F183C] hover:text-[#7B4382] hover:bg-[#F5ECF9] transition-colors cursor-pointer"
                         title={t('Ver ficha agronómica completa', 'View the full agronomic sheet')}
                         aria-label={t(`Ver detalles de ${fruit.name}`, `View details of ${fruit.name}`)}

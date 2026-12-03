@@ -1,5 +1,6 @@
 import {StrictMode} from 'react';
 import {createRoot, hydrateRoot} from 'react-dom/client';
+import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/react';
 import App from './App.tsx';
 import { preloadRoute } from './lib/routePreload';
@@ -14,6 +15,7 @@ async function start() {
   const app = (
     <StrictMode>
       <App />
+      <Analytics beforeSend={e => (/^\/(admin|panel)(\/|$)|^\/en\/panel/.test(new URL(e.url).pathname) ? null : e)} />
       <SpeedInsights />
     </StrictMode>
   );

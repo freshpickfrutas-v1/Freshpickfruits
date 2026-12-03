@@ -33,7 +33,7 @@ function buildOrganizationSchema(lang: Lang) {
     '@context': 'https://schema.org',
     '@type': ['Organization', 'LocalBusiness'],
     '@id': `${SITE_URL}/#organization`,
-    name: 'Fresh Pick',
+    name: 'Fresh Pick Fruits',
     legalName: 'ANDEAN FRUIT COMPANY SAS',
     alternateName: en ? 'Fresh Pick High-Mountain Blueberries' : 'Fresh Pick Arándanos de Alta Montaña',
     description: en
@@ -53,12 +53,19 @@ function buildOrganizationSchema(lang: Lang) {
       addressRegion: 'Cundinamarca',
       addressCountry: 'CO',
     },
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: 4.8631,
-      longitude: -73.8783,
-    },
-    // Negocio de área de servicio: se entrega solo en Bogotá D.C. (la finca no recibe público; el horario es de entregas, ver shippingDetails).
+    // Negocio de área de servicio: se entrega solo en Bogotá D.C. (la finca no recibe público, por eso no se publican coordenadas exactas).
+    // Horario de atención y ventas (distinto al de entregas, ver shippingDetails). Debe coincidir con la Ficha de Google.
+    openingHoursSpecification: [
+      { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Monday', opens: '07:00', closes: '11:00' },
+      { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '07:00', closes: '15:00' },
+      { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Saturday', opens: '07:00', closes: '11:00' },
+    ],
+    // Cierres de Navidad (opens y closes en 00:00 = cerrado todo el día).
+    specialOpeningHoursSpecification: [
+      ['2026-12-24', '2026-12-25', '2026-12-31', '2027-01-01'].map(d => ({
+        '@type': 'OpeningHoursSpecification', opens: '00:00', closes: '00:00', validFrom: d, validThrough: d,
+      })),
+    ].flat(),
     areaServed: { '@type': 'City', name: 'Bogotá', containedInPlace: { '@type': 'Country', name: 'Colombia' } },
     sameAs: Object.values(SOCIAL_LINKS),
     hasCredential: ['GLOBALG.A.P.', 'GRASP', 'ICA'],

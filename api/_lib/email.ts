@@ -74,7 +74,8 @@ export function plantilla(opts: { titulo: string; preheader: string; cuerpo: str
 
 const parrafo = (html: string) => `<p style="margin:0 0 12px">${html}</p>`;
 
-/** Envía un correo con Resend. Devuelve 'skipped' si falta configuración o el destinatario no es válido. */
+/** Envía un correo con Resend. Devuelve 'skipped' si falta configuración o el destinatario no es válido.
+ *  Todos los correos a clientes van con copia oculta a EMAIL_TEAM (varios separados por coma), si existe. */
 async function enviar(opts: { to: string; subject: string; html: string; idempotencia?: string; copiaEquipo?: boolean }): Promise<'sent' | 'skipped'> {
   const key = process.env.RESEND_API_KEY;
   const from = process.env.EMAIL_FROM;
@@ -160,7 +161,7 @@ export async function sendPaymentFailed(order: Record<string, any>, paymentId: s
     parrafo(`¿Prefieres transferencia? Escríbenos al <a href="${MARCA.whatsappLink}" style="color:${MARCA.morado}">WhatsApp ${MARCA.whatsapp}</a>. Empezamos a alistar tu pedido cuando se confirme el pago.`),
   ].join('');
   return enviar({
-    to: String(order.customerEmail ?? ''), idempotencia: `pago-rechazado-${paymentId}`,
+    to: String(order.customerEmail ?? ''), copiaEquipo: true, idempotencia: `pago-rechazado-${paymentId}`,
     subject: `No se pudo confirmar tu pago · Pedido ${order.orderNumber}`,
     html: plantilla({ titulo: 'No pudimos confirmar tu pago', preheader: 'No se hizo ningún cobro. Puedes reintentarlo fácil.', cuerpo }),
   });
@@ -184,7 +185,7 @@ export async function sendPaymentReminder(order: Record<string, any>): Promise<'
     parrafo('Si ya pagaste, ignora este correo: lo confirmaremos muy pronto. Si cambiaste de opinión, respóndenos y lo cancelamos sin problema.'),
   ].join('');
   return enviar({
-    to: String(order.customerEmail ?? ''), idempotencia: `recordatorio-pago-${order.orderNumber}`,
+    to: String(order.customerEmail ?? ''), copiaEquipo: true, idempotencia: `recordatorio-pago-${order.orderNumber}`,
     subject: `Tu pedido ${order.orderNumber} está esperando el pago`,
     html: plantilla({ titulo: 'Tu pedido te está esperando', preheader: 'Falta confirmar el pago de tu pedido', cuerpo }),
   });
@@ -210,7 +211,7 @@ export async function sendWelcome(user: { email: string; displayName?: string; u
     parrafo(`¿Dudas? Escríbenos al <a href="${MARCA.whatsappLink}" style="color:${MARCA.morado}">WhatsApp ${MARCA.whatsapp}</a>.`),
   ].join('');
   return enviar({
-    to: user.email, idempotencia: `bienvenida-${user.uid}`,
+    to: user.email, copiaEquipo: true, idempotencia: `bienvenida-${user.uid}`,
     subject: 'Te damos la bienvenida a Fresh Pick Fruits 🫐',
     html: plantilla({ titulo: '¡Te damos la bienvenida a Fresh Pick!', preheader: 'Arándanos de la finca, directo a tu puerta en Bogotá', cuerpo }),
   });
@@ -250,7 +251,7 @@ export async function sendSubscriptionActivated(s: Record<string, any>, id: stri
     boton('Ver mi plan', `${SITIO}/panel`),
   ].join('');
   return enviar({
-    to: String(s.customerEmail ?? ''), idempotencia: `plan-activo-${id}-${s.startDate ?? ''}`,
+    to: String(s.customerEmail ?? ''), copiaEquipo: true, idempotencia: `plan-activo-${id}-${s.startDate ?? ''}`,
     subject: `¡Tu ${s.planTitle} está activo! 🫐`,
     html: plantilla({ titulo: '¡Tu plan mensual está activo!', preheader: `Primera entrega: ${primera}`, cuerpo }),
   });

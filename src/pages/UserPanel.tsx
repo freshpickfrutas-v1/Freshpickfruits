@@ -11,6 +11,7 @@ import { navigate } from '../lib/router';
 import { usePageMeta } from '../lib/seo';
 import { AddressBook } from '../components/AddressBook';
 import { BillingProfile } from '../components/BillingProfile';
+import { billingErrors, billingLines } from '../lib/billing';
 import { FirestoreOrder, SubscriptionDoc, SubscriptionPlan } from '../types';
 import { requestChange, requestSubscription, subscribeMySubscriptions, SUB_STATUS } from '../lib/subscriptions';
 import { SUBSCRIPTION_PLANS } from '../data/mockData';
@@ -60,11 +61,21 @@ function UserPanelInner() {
   /** Opens WhatsApp right away (so the browser allows it) and records the request for the team. */
   const choosePlan = async (plan: SubscriptionPlan) => {
     if (!user) return;
+    // Igual que en el pago: sin dirección de entrega y datos completos de factura electrónica no se pide el plan.
+    const addr = profile?.addresses?.find(x => x.isDefault) ?? profile?.addresses?.[0];
+    const billing = profile?.billing;
+    const missing = !billing ? [t('tus datos de factura electrónica', 'your electronic invoice details')] : Object.values(billingErrors(billing));
+    if (!addr || missing.length) {
+      setSubError(
+        (!addr ? t('Guarda una dirección de entrega. ', 'Save a delivery address. ') : '')
+        + (missing.length ? t(`Completa en "Datos de facturación": ${missing.join(' ')}`, `Complete "Billing details": ${missing.join(' ')}`) : '')
+      );
+      return;
+    }
     window.open(subscribeLink(plan), '_blank', 'noopener,noreferrer');
     setSubBusy(plan.id); setSubError('');
     try {
-      const addr = profile?.addresses?.find(x => x.isDefault) ?? profile?.addresses?.[0];
-      await requestSubscription({ uid: user.uid, email: user.email, name: user.displayName ?? '' }, plan, addr);
+      await requestSubscription({ uid: user.uid, email: user.email, name: user.displayName ?? '' }, plan, addr, billing!);
     } catch (err) {
       setSubError(err instanceof Error ? t('No se pudo registrar tu solicitud: ', 'We could not register your request: ') + err.message : t('No se pudo registrar tu solicitud.', 'We could not register your request.'));
     } finally { setSubBusy(null); }
@@ -84,6 +95,7 @@ function UserPanelInner() {
       `${t('Nombre', 'Name')}: ${user?.displayName || addr?.recipientName || ''}`,
       `${t('Correo', 'Email')}: ${user?.email ?? ''}`,
       addr ? `${t('Dirección de entrega', 'Delivery address')}: ${addr.address}, ${addr.city}` : '',
+      ...(profile?.billing ? ['', t('*Datos para la factura*', '*Invoice details*'), ...billingLines(profile.billing)] : []),
       t('Por favor indíquenme cómo activar mi suscripción de arándanos.', 'Please tell me how to activate my blueberry subscription.'),
     ].filter(Boolean);
     return waLink(lines.join('\n'));
@@ -259,7 +271,8 @@ function UserPanelInner() {
 
               {subError && (
                 <p className="text-sm bg-red-50 text-red-700 border border-red-200 rounded-xl px-4 py-2.5 flex items-center gap-2">
-                  <AlertCircle className="w-4 h-4 shrink-0" /> {subError}
+                  <AlertCircle className="w-4 h-4 shrink-0" /> <span>{subError}{' '}
+                  <button type="button" onClick={() => { setSubError(''); setTab('perfil'); }} className="font-bold underline">{t('Completar mis datos', 'Complete my details')}</button></span>
                 </p>
               )}
 

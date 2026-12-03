@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from 'react';
+import { billingLines } from '../lib/billing';
 import { X, Loader2, AlertCircle, MessageCircle, Phone, MapPin, Lock, CalendarClock, TrendingUp, Users, PauseCircle, Inbox } from 'lucide-react';
 import { SubscriptionDoc, SubscriptionStatus, UserRole, ROLE_LABELS } from '../types';
 import { SUB_STATUS, SUB_MANAGERS, applySubscriptionAction, nextWednesday, SubscriptionActionKey } from '../lib/subscriptions';
@@ -70,6 +71,13 @@ const SubModal: React.FC<{ sub: SubscriptionDoc; role: UserRole | null; by: stri
               {sub.shippingAddress
                 ? <p className="flex items-start gap-1.5 text-stone-600"><MapPin className="w-3.5 h-3.5 mt-0.5 shrink-0" /> {sub.shippingAddress}, {sub.shippingCity}</p>
                 : <p className="text-xs text-amber-700">Sin dirección guardada: confírmala con el cliente.</p>}
+              {sub.billing ? (
+                <>
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#7B4382] pt-1">Facturación</p>
+                  <ul className="text-xs text-stone-600 space-y-0.5">{billingLines(sub.billing).map(l => <li key={l}>{l}</li>)}</ul>
+                  <button type="button" onClick={() => navigator.clipboard?.writeText(billingLines(sub.billing!).join('\n'))} className="text-xs font-bold text-[#7B4382] underline">Copiar datos para la factura</button>
+                </>
+              ) : <p className="text-xs text-amber-700">Sin datos de factura: pídeselos al cliente antes de activar el plan.</p>}
             </div>
             <div className="space-y-1 text-stone-700">
               <p>📦 {sub.planWeight}</p>

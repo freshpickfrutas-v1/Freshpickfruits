@@ -287,6 +287,8 @@ export interface SubscriptionDoc {
   priceMonth: number;
   shippingAddress: string;
   shippingCity: string;
+  /** Datos de la factura electrónica del plan (los de Mi cuenta al momento de pedirlo). */
+  billing?: BillingData;
   status: SubscriptionStatus;
   createdAt: string;
   startDate?: string;

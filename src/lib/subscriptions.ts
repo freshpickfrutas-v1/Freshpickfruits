@@ -5,7 +5,7 @@ import {
 } from 'firebase/firestore';
 import { db } from './firebase';
 import { sendEmailEvent } from './emailEvents';
-import { SavedAddress, SubscriptionDoc, SubscriptionHistoryEntry, SubscriptionPlan, SubscriptionStatus, UserRole } from '../types';
+import { BillingData, SavedAddress, SubscriptionDoc, SubscriptionHistoryEntry, SubscriptionPlan, SubscriptionStatus, UserRole } from '../types';
 
 const col = collection(db, 'subscriptions');
 
@@ -33,22 +33,24 @@ export function subscribeMySubscriptions(uid: string, onChange: (items: Subscrip
 export async function requestSubscription(
   who: { uid: string; email: string | null; name: string },
   plan: SubscriptionPlan,
-  address?: SavedAddress
+  address: SavedAddress,
+  billing: BillingData
 ) {
   const at = new Date().toISOString();
   const entry: SubscriptionHistoryEntry = { action: 'solicitada', at, by: who.email ?? who.uid };
   const ref = await addDoc(col, {
     userId: who.uid,
-    customerName: address?.recipientName || who.name,
-    customerEmail: who.email ?? '',
-    customerPhone: address?.phone ?? '',
+    customerName: address.recipientName || who.name,
+    customerEmail: who.email ?? billing.billingEmail ?? '',
+    customerPhone: address.phone || billing.phone || '',
     planId: plan.id,
     planTitle: plan.title,
     planWeight: plan.weight,
     deliveryFrequency: plan.deliveryFrequency,
     priceMonth: plan.priceMonth,
-    shippingAddress: address?.address ?? '',
-    shippingCity: address?.city ?? '',
+    shippingAddress: [address.address, address.complement].filter(Boolean).join(', '),
+    shippingCity: address.city,
+    billing,
     status: 'solicitada' as SubscriptionStatus,
     createdAt: at,
     notes: '',

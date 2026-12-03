@@ -108,7 +108,11 @@ service cloud.firestore {
         && request.resource.data.userId == request.auth.uid
         && request.resource.data.status == 'solicitada'
         && request.resource.data.planId is string
-        && request.resource.data.priceMonth is number;
+        && request.resource.data.priceMonth is number
+        // Factura electrónica obligatoria también en los planes.
+        && request.resource.data.billing is map
+        && request.resource.data.billing.document is string
+        && request.resource.data.billing.document.size() >= 5;
 
       // El equipo ve todas; el cliente solo las suyas.
       allow read: if isStaff() || (isSignedIn() && resource.data.userId == request.auth.uid);

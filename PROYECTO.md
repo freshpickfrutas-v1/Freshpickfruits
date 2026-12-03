@@ -205,6 +205,7 @@ Se asignan desde `/admin` → **Equipo**. Cada persona debe iniciar sesión una 
   - Empresa: razón social, NIT con DV (el sitio comprueba que el DV corresponda al NIT), régimen de IVA, responsabilidad fiscal (casilla 53 del RUT), correo de facturación, celular, dirección y ciudad.
   - Sin dirección de facturación aparte se usa la de entrega. Los datos quedan guardados en la cuenta para el próximo pedido.
   - En el panel, cada pedido muestra todos los datos, avisa si falta alguno y tiene el botón "Copiar datos para la factura". Los avisos al equipo incluyen el documento y el nombre.
+  - **Planes mensuales:** solo se pueden pedir con una dirección guardada y los datos de factura completos en Mi cuenta; el plan guarda una copia (`billing`) y el panel de suscripciones la muestra.
   - `firestore.rules` exige `billing` (tipo y documento) y el correo al crear un pedido desde el sitio: publicar las reglas en Firebase **después** de desplegar el sitio.
 - **Mensaje de WhatsApp del pedido** completo: cliente, entrega con enlace de Google Maps, facturación, productos, totales y forma de pago.
 - **Google Maps:** las sugerencias de dirección necesitan la variable `VITE_GOOGLE_MAPS_API_KEY` (Places API New). Sin ella, la dirección se escribe a mano y se verifica con un enlace a Google Maps.

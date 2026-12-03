@@ -287,6 +287,8 @@ export interface SubscriptionDoc {
   priceMonth: number;
   shippingAddress: string;
   shippingCity: string;
+  /** Datos de la factura electrónica del plan (los de Mi cuenta al momento de pedirlo). */
+  billing?: BillingData;
   status: SubscriptionStatus;
   createdAt: string;
   startDate?: string;
@@ -346,16 +348,28 @@ export type OrderStatus =
   | 'cerrado'          // 7. Factura emitida y cierre
   | 'cancelado';
 
+/** Tipo de documento del comprador en la factura electrónica. */
+export type DocType = 'CC' | 'CE' | 'PA' | 'PPT' | 'NIT';
+
+/** Datos del comprador para la factura electrónica (reglas en src/lib/billing.ts). */
 export interface BillingData {
-  /** 'persona' = cédula; 'empresa' = factura con NIT. */
+  /** 'persona' = persona natural; 'empresa' = persona jurídica con NIT. */
   type: 'persona' | 'empresa';
-  document: string;       // cédula or NIT
-  dv?: string;            // NIT verification digit
+  /** Persona natural: CC, CE, PA o PPT (por defecto CC). Empresa: siempre NIT. */
+  docType?: DocType;
+  document: string;       // número de documento o NIT (sin DV)
+  dv?: string;            // dígito de verificación del NIT
+  /** Persona natural: nombres y apellidos como aparecen en el documento. */
+  fullName?: string;
   businessName?: string;  // razón social
-  taxRegime?: string;     // régimen fiscal
+  taxRegime?: string;     // régimen de IVA
+  /** Responsabilidad fiscal del RUT (casilla 53): R-99-PN, O-13, O-15, O-23 u O-47. */
+  taxResponsibility?: string;
   billingEmail?: string;
-  /** Billing address (can differ from the delivery one). */
+  phone?: string;
+  /** Dirección de facturación (puede ser distinta a la de entrega). */
   address?: string;
+  city?: string;
 }
 
 /** How the customer paid: kept on every order for reconciliation (gateway or manual capture). */

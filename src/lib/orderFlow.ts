@@ -1,5 +1,6 @@
 // Order flow: stages, who is responsible at each one, and what each role may do.
 // Rules live here (client side). firestore.rules only checks "is team member" for now.
+import { billingDocument, billingName } from './billing';
 import { FirestoreOrder, OrderStatus, UserRole } from '../types';
 
 export interface Stage {
@@ -144,7 +145,8 @@ export function isMine(order: FirestoreOrder, role: UserRole | null): boolean {
 export function billingLabel(order: FirestoreOrder): string {
   const b = order.billing;
   if (!b?.document) return 'Sin datos';
-  return b.type === 'empresa' ? `NIT ${b.document}${b.dv ? '-' + b.dv : ''}` : `CC ${b.document}`;
+  const name = billingName(b);
+  return `${billingDocument(b)}${name ? ' · ' + name : ''}`;
 }
 
 export function invoiceLabel(order: FirestoreOrder): string {

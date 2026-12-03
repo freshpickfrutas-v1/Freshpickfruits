@@ -91,7 +91,7 @@ Etapa: la mayoría está en **conocimiento** (no sabe que la marca existe). Por 
 
 | Mensaje de apoyo | Prueba |
 |---|---|
-| **Frescos de verdad:** del arbusto a tu casa en pocos días. | Fotos y videos de la cosecha (video diario ya activo); fecha de cosecha en la publicación. |
+| **Frescos de verdad:** de la planta a tu casa en pocos días. | Fotos y videos de la cosecha (video diario ya activo); fecha de cosecha en la publicación. |
 | **Directo del productor:** sin intermediarios, precio justo. | 500 g a $30.000 COP ($60/g); tabla de precios en `/arandanos-a-domicilio-bogota`. |
 | **Cultivados con estándares:** a más de 2.800 m.s.n.m., polinización natural, sin ceras artificiales. | Certificaciones GLOBALG.A.P., GRASP e ICA (mostrar el certificado o número). |
 | **Fácil de pedir:** en línea, pago seguro y entrega miércoles o jueves. | Recorrido de pedido en 3 pasos (video de pantalla). |

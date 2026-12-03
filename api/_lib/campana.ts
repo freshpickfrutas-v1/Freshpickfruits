@@ -4,6 +4,7 @@
 // Fotos: solo fotos REALES de la finca, listadas en public/campana/fotos.json. Sin foto, el borrador sale solo para Facebook.
 import { adminDb } from './admin.js';
 import { SITIO, conUtm, generarPiezas, ajustarX, quitarEnlaces, type Piezas } from './social.js';
+import { REGLA_VOCABULARIO } from '../../src/lib/vocabulario.mjs';
 import { earliestDeliveryDate, formatDeliveryDay, isClosedDate } from '../../src/lib/pricing.js';
 
 export const CAMPANA = {
@@ -24,7 +25,7 @@ const PUBLICO_POR_DIA: Record<number, Publico> = {
   2: { clave: 'adultos-mayores', nombre: 'Adultos mayores y sus hijos', temaFoto: ['entrega', 'estuches', 'finca'],
     enfoque: 'Personas de 60+ y los hijos que les compran. "Fruta fresca de la finca, sin salir de casa". Pedido fácil por WhatsApp o llamada; entrega a la puerta miércoles o jueves de 8:00 a.m. a 3:00 p.m.; quien paga puede pedir para la dirección de sus papás. Frases cortas y claras, sin jerga. Menciona el WhatsApp.' },
   3: { clave: 'frescura', nombre: 'Frescura de la finca', temaFoto: ['cosecha', 'finca'],
-    enfoque: 'Todos. Cosechados a mano en Guasca a más de 2.800 m.s.n.m., del arbusto a la puerta en pocos días. Directo del productor, sin intermediarios.' },
+    enfoque: 'Todos. Cosechados a mano en Guasca a más de 2.800 m.s.n.m., de la planta a tu puerta en pocos días. Directo del productor, sin intermediarios.' },
   4: { clave: 'como-pedir', nombre: 'Cómo pedir', temaFoto: ['estuches', 'empaque'],
     enfoque: 'Todos. Pedir es fácil: elige tu estuche (125 g, 250 g o 500 g; mínimo 500 g en total), elige la fecha y paga con tarjeta, PSE, Nequi o transferencia. Entrega miércoles o jueves en Bogotá.' },
   5: { clave: 'regalos', nombre: 'Regalos y detalles', temaFoto: ['canasta', 'estuches'],
@@ -54,6 +55,7 @@ const PROMPT_CAMPANA = (p: Publico, e: { nombre: string; mensaje: string }, siPi
 Estamos en la campaña de lanzamiento de la tienda en línea. ESLOGAN OBLIGATORIO (tal cual, una vez en cada red): "${CAMPANA.eslogan}".
 Marca: arándanos de alta montaña cosechados a mano en la Vereda Santa Bárbara, Guasca (Cundinamarca), a más de 2.800 m.s.n.m. Venta directa del productor con entrega a domicilio solo en Bogotá D.C., miércoles y jueves de 8:00 a.m. a 3:00 p.m. Domicilio $7.000. Precios: 125 g $8.000, 250 g $15.000, 500 g $30.000. Pedido mínimo 500 g. WhatsApp ${CAMPANA.whatsapp}.
 Tono: cercano, optimista, sensorial. Nunca corporativo. Máximo 2-3 emojis por pieza.
+${REGLA_VOCABULARIO}
 
 Etapa de la campaña: ${e.nombre}. ${e.mensaje}
 Si alguien pide hoy, la primera entrega posible es el ${siPidesHoy}.

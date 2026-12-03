@@ -5,6 +5,7 @@ import { GoogleGenAI } from '@google/genai';
 import { adminDb } from '../_lib/admin.js';
 import { ajustarX, quitarEnlaces } from '../_lib/social.js';
 import firebaseConfig from '../../firebase-applet-config.json' with { type: 'json' };
+import { REGLA_VOCABULARIO, sinArbustoEn } from '../../src/lib/vocabulario.mjs';
 
 /** Misma lógica que api/_lib/youtube, sin importar ese módulo (evita arrastrar scripts al bundle). */
 function geminiKey(): string | undefined {
@@ -18,6 +19,7 @@ const SYSTEM_PROMPT = `Eres el copywriter senior de Fresh Pick Fruits (marca: Fr
 Marca: arándanos premium de alta montaña (Vereda Santa Bárbara, Guasca, Cundinamarca, Colombia, >2.800 m.s.n.m.).
 Tono: cercano, optimista, natural, ligeramente juguetón, sensorial (frescura, sabor, color, energía). Nunca corporativo ni frío.
 Máximo 2-3 emojis por pieza y solo si aportan. Incluye siempre #FreshPickFruits cuando haya hashtags.
+${REGLA_VOCABULARIO}
 
 Debes devolver ÚNICAMENTE un JSON válido con esta forma exacta:
 {
@@ -154,7 +156,7 @@ URL canónica: ${url || `https://www.freshpickfruits.com/${basePath}/${slug || '
     const texto = result.text;
     if (!texto) throw new Error('Respuesta vacía de Gemini');
 
-    const pieces = JSON.parse(texto);
+    const pieces = sinArbustoEn(JSON.parse(texto));
 
     if (!pieces?.instagram?.copy || !pieces?.facebook?.copy || !pieces?.x?.copy) {
       throw new Error('JSON incompleto de la IA');

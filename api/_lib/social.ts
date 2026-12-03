@@ -3,6 +3,7 @@
 import { GoogleGenAI } from '@google/genai';
 import { adminDb } from './admin.js';
 import firebaseConfig from '../../firebase-applet-config.json' with { type: 'json' };
+import { REGLA_VOCABULARIO, sinArbustoEn } from '../../src/lib/vocabulario.mjs';
 
 export const SITIO = 'https://www.freshpickfruits.com';
 
@@ -49,6 +50,7 @@ export const SYSTEM_PROMPT = `Eres el copywriter senior de Fresh Pick Fruits.
 Marca: arándanos premium de alta montaña (Vereda Santa Bárbara, Guasca, Cundinamarca, Colombia, más de 2.800 m.s.n.m.).
 Tono: cercano, optimista, natural, ligeramente juguetón y sensorial. Nunca corporativo ni frío. Español de Colombia.
 Máximo 2-3 emojis por pieza y solo si aportan. No inventes datos, cifras ni beneficios médicos que el contenido no diga. Incluye siempre #FreshPickFruits en los hashtags.
+${REGLA_VOCABULARIO}
 
 Devuelve ÚNICAMENTE un JSON: { "instagram": { "copy": "...", "hashtags": ["#tag"] }, "facebook": { "copy": "..." }, "x": { "copy": "..." } }
 
@@ -127,7 +129,7 @@ export async function generarPiezas(input: { tipo: string; title: string; excerp
         config: { systemInstruction: systemPrompt, temperature: 0.8, responseMimeType: 'application/json', responseJsonSchema: SCHEMA },
       });
       if (!r.text) throw new Error('Respuesta vacía');
-      const piezas = validarPiezas(JSON.parse(r.text));
+      const piezas = validarPiezas(sinArbustoEn(JSON.parse(r.text)));
       piezas.x.copy = ajustarX(quitarEnlaces(piezas.x.copy));
       return piezas;
     } catch (e) {

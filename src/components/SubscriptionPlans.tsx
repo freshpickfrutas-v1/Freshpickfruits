@@ -30,6 +30,9 @@ export const SubscriptionPlans: React.FC<SubscriptionPlansProps> = ({
           <p className="mt-3 text-base sm:text-lg text-stone-700">
             {t('Cuatro planes de 2.000g al mes con entregas semanales o quincenales. Entregas los miércoles y jueves de 8:00 a.m. a 3:00 p.m. Sin contratos de permanencia.', 'Four plans of 2,000 g per month with weekly or bi-weekly deliveries. Deliveries on Wednesdays and Thursdays from 8:00 a.m. to 3:00 p.m. No long-term contracts.')}
           </p>
+          <a href="/planes-mensuales" className="mt-2 inline-block text-sm font-semibold text-[#7B4382] underline underline-offset-2">
+            {t('Ver detalles y preguntas frecuentes de los planes', 'See plan details and frequently asked questions')}
+          </a>
         </div>
 
         {/* Plans Grid */}

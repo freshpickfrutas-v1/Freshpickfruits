@@ -11,6 +11,9 @@ export const WHOLESALE_PATHS = ['/mayoristas'];
 /** Página de venta a domicilio en Bogotá (src/pages/BogotaPage.tsx). */
 export const BOGOTA_PATH = '/arandanos-a-domicilio-bogota';
 
+/** Página de planes mensuales (src/pages/PlansPage.tsx). */
+export const PLANS_PATH = '/planes-mensuales';
+
 export const root = path.resolve(import.meta.dirname, '..');
 
 function readPublished(dir) {
@@ -88,7 +91,7 @@ export function prerenderPaths(content) {
   // Páginas mayoristas.
   paths.push(...WHOLESALE_PATHS);
   // Página de arándanos a domicilio en Bogotá.
-  paths.push(BOGOTA_PATH);
+  paths.push(BOGOTA_PATH, PLANS_PATH);
   // Mismas páginas en inglés bajo /en.
   return [...paths, ...paths.map(p => (p === '/' ? '/en' : `/en${p}`))];
 }

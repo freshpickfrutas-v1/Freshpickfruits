@@ -175,6 +175,14 @@
       "destination": "/app-shell.html"
     },
     {
+      "source": "/planes-mensuales",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/en/planes-mensuales",
+      "destination": "/app-shell.html"
+    },
+    {
       "source": "/mayoristas",
       "destination": "/app-shell.html"
     },

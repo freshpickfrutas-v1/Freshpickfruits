@@ -44,7 +44,11 @@ export const CartProvider: React.FC<{ children: React.ReactNode }> = ({ children
       else localStorage.removeItem(CART_KEY);
     } catch { /* private mode: the cart just lasts this visit */ }
   }, [items]);
-  const [isOpen, setOpen] = useState(false);
+  const [isOpen, setOpenState] = useState(false);
+  const setOpen = (open: boolean) => {
+    setOpenState(open);
+    if (open) track('view_cart', { value: items.reduce((sum, i) => sum + (i.fruit.standardPrice || 0) * i.quantity, 0) });
+  };
   const [pendingCheckout, setPendingCheckout] = useState(false);
 
   const addToCart = (fruit: FruitItem, quantity?: number) => {
@@ -75,7 +79,10 @@ export const CartProvider: React.FC<{ children: React.ReactNode }> = ({ children
   };
 
   const clearCart = () => setItems([]);
-  const requestCheckout = () => setPendingCheckout(true);
+  const requestCheckout = () => {
+    track('begin_checkout', { value: items.reduce((sum, i) => sum + (i.fruit.standardPrice || 0) * i.quantity, 0) });
+    setPendingCheckout(true);
+  };
   const consumeCheckout = () => setPendingCheckout(false);
 
   const totalCount = items.reduce((acc, item) => acc + item.quantity, 0);

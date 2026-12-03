@@ -171,7 +171,7 @@ Con poco tiempo y sin pauta, **no hace falta usar todas**. El equipo base es:
 | 1. Revisar | `/admin` + GA4 | 20 min: pedidos de la semana, qué canal trajo más (campo "¿Cómo nos conociste?" y UTM). Decidir qué repetir. |
 | 2. Escribir | Gemini | Pedirle los textos de la semana según el calendario (sección 5): 3 pies de reel, 1 carrusel, historias, mensaje de WhatsApp y recordatorios. Elegir la mejor de 3 versiones. |
 | 3. Diseñar | Pomelli | Subir las fotos elegidas y generar carrusel, banner, historias y piezas de recordatorio con los textos de Gemini. Ajustar y descargar. |
-| 4. Editar video | CapCut / Instagram (edición) | Armar los 3 reels con videos reales siguiendo el guion de Gemini; cerrar siempre con el eslogan y "Pide en freshpickfruits.com". |
+| 4. Editar video | Opus Clip → CapCut | Pasar el video largo de la semana por Opus Clip, elegir 3 clips, retocarlos en CapCut con la plantilla de cierre (eslogan + "Pide en freshpickfruits.com") y programarlos en Meta Business Suite. |
 | 5. Revisar | Una persona distinta a quien produjo | Lista de control: fechas correctas, precio correcto, eslogan, enlace con UTM, nada de "orgánico" ni promesas de salud. |
 | 6. Programar | Meta Business Suite | Dejar programadas todas las publicaciones de IG y FB de la semana, con el enlace UTM de la sección 7. |
 | 7. WhatsApp | WhatsApp Business | Dejar listos en "respuestas rápidas" los mensajes de la semana; los estados se suben a diario (5 min). |
@@ -214,10 +214,12 @@ Temas que usa el calendario: `cosecha`, `finca`, `empaque`, `estuches`, `canasta
 | **Instinct** | Video diario a la página y redes con el eslogan. | Pedirle los temas de la semana según el público (lonchera, abuelos, regalo). |
 | **Pomelli** | — (no tiene conexión automática) | En **una sola sesión el lunes**: carrusel de la semana, historias de fecha límite y piezas para WhatsApp y aliados. Lo bueno que salga se guarda en `public/campana/` para que la publicación diaria lo use. |
 | **NotebookLM** | — (no tiene conexión automática) | Cuaderno de la campaña: este plan + cada informe del lunes. Cada lunes: **resumen en audio** para el equipo (5 min de escucha) y preguntas como "¿qué canal trae más adultos mayores?". También sirve para preparar respuestas frecuentes de WhatsApp. |
+| **Opus Clip** (60 créditos gratis al mes ≈ 60 minutos de video procesado) | Corta solo los mejores momentos de un video largo, los pone en vertical y les agrega subtítulos. | **1 video largo por semana de 10–15 min** (recorrido por la finca, cosecha contada por el productor, cómo empacamos). De cada uno salen 5–10 clips; se eligen los 3 mejores para los reels de la semana. Así los 60 créditos alcanzan para todo el mes. |
+| **CapCut** | — | Retocar los clips de Opus Clip: subtítulos grandes (pensando en adultos mayores), música, y **cierre fijo de 2 s con el eslogan y "Pide en freshpickfruits.com"** guardado como plantilla. También para editar los reels hechos con fotos y videos del banco. |
 | **Meta Business Suite** | Respuestas automáticas por palabra clave en Instagram y Facebook. | Historias diarias y "Collab" con aliados. |
 | **WhatsApp Business** | Mensaje de bienvenida y de ausencia con el enlace y la fecha límite. | Respuestas rápidas guardadas; pedidos de reseña. |
 
-Con esto el trabajo semanal baja a: **lunes 1–1,5 h** (leer informe, NotebookLM, sesión de Pomelli, subir fotos) + **2 min diarios** para aprobar la publicación.
+Con esto el trabajo semanal baja a: **lunes 1,5–2 h** (leer informe, NotebookLM, sesión de Pomelli, video largo → Opus Clip → CapCut, subir fotos) + **2 min diarios** para aprobar la publicación.
 
 ---
 

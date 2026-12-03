@@ -38,10 +38,10 @@ export const Hero: React.FC<HeroProps> = ({ onGoToCustomOrder, onExploreFruits }
 
             {/* Subtitle */}
             <p className="text-base sm:text-lg text-stone-700 max-w-2xl leading-relaxed">
-              {t(<>Arándanos frescos a domicilio en Bogotá. En <strong className="text-[#2F183C] font-bold">Fresh Pick</strong> cultivamos
+              {t(<>Arándanos frescos a domicilio en Bogotá, directos del productor. En <strong className="text-[#2F183C] font-bold">Fresh Pick</strong> cultivamos
               arándanos premium de alta montaña a más de 2.800 m.s.n.m. Un producto puro por naturaleza:
               polinización 100% natural, libre de ceras artificiales, sin residuos químicos y
-              recolectado a mano en su punto exacto de madurez.</>, <>Fresh blueberries delivered in Bogotá. At <strong className="text-[#2F183C] font-bold">Fresh Pick</strong> we grow
+              recolectado a mano en su punto exacto de madurez.</>, <>Fresh blueberries delivered in Bogotá, straight from the grower. At <strong className="text-[#2F183C] font-bold">Fresh Pick</strong> we grow
               premium high-mountain blueberries at over 2,800 m above sea level. A product that is pure by nature:
               100% natural pollination, free of artificial waxes, with no chemical residues and
               hand-picked at exactly the right moment of ripeness.</>)}

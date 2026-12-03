@@ -87,6 +87,18 @@ export default function BogotaPage() {
       a: t('Entre $60.000 y $64.000 el kilo, según el formato: estuche de 125 g a $8.000, de 250 g a $15.000 y de 500 g a $30.000.', 'Between COP 60,000 and 64,000 per kilo depending on the size: 125 g box at COP 8,000, 250 g at COP 15,000 and 500 g at COP 30,000.')
     },
     {
+      q: t('¿Dónde comprar arándanos frescos en Bogotá, directo del productor?', 'Where can I buy fresh blueberries in Bogotá, straight from the grower?'),
+      a: t('En Fresh Pick: los cultivamos en Guasca y los llevamos a tu casa en Bogotá, sin intermediarios. Puedes pedir en línea desde “Armar pedido” o por WhatsApp.', 'At Fresh Pick: we grow them in Guasca and bring them to your door in Bogotá, with no middlemen. You can order online from “Build your order” or on WhatsApp.')
+    },
+    {
+      q: t('¿Cuánto cuesta una caja de arándanos de 500 g?', 'How much is a 500 g box of blueberries?'),
+      a: t('El estuche de 500 g (aprox. una libra) cuesta $30.000. El de 250 g cuesta $15.000 y el de 125 g, $8.000. Más el domicilio de $7.000.', 'The 500 g box (about one pound) costs COP 30,000. The 250 g box costs COP 15,000 and the 125 g box COP 8,000. Delivery of COP 7,000 is added.')
+    },
+    {
+      q: t('¿Los arándanos tienen ceras o residuos químicos?', 'Do the blueberries have waxes or chemical residues?'),
+      a: t('No. Son de polinización 100% natural, sin ceras artificiales y sin residuos químicos en la fruta. Nuestra finca tiene certificaciones GLOBALG.A.P. y GRASP.', 'No. They are 100% naturally pollinated, with no artificial waxes and no chemical residues on the fruit. Our farm is GLOBALG.A.P. and GRASP certified.')
+    },
+    {
       q: t('¿Cómo hago el pedido y cómo pago?', 'How do I order and pay?'),
       a: t('Desde la sección “Armar pedido” de la tienda o por WhatsApp. Pagas por transferencia bancaria o Bre-B y programamos el despacho cuando confirmamos el pago.', 'From the “Build your order” section of the shop or on WhatsApp. You pay by bank transfer or Bre-B and we schedule dispatch once payment is confirmed.')
     }
@@ -116,8 +128,8 @@ export default function BogotaPage() {
             </h1>
             <p className="mt-3 text-base sm:text-lg text-stone-700 leading-relaxed">
               {t(
-                'Cultivamos y cosechamos a mano arándanos de alta montaña en Guasca y te los llevamos a tu casa en Bogotá, sin intermediarios.',
-                'We grow and hand-pick high-mountain blueberries in Guasca and bring them to your door in Bogotá, with no middlemen.'
+                'Venta de arándanos en Bogotá directo del productor: cultivamos y cosechamos a mano arándanos de alta montaña en Guasca y te los llevamos a tu casa, sin intermediarios.',
+                'Blueberries in Bogotá straight from the grower: we grow and hand-pick high-mountain blueberries in Guasca and bring them to your door, with no middlemen.'
               )}
             </p>
             <div className="mt-6 flex flex-wrap gap-3">

@@ -195,6 +195,16 @@ export const FAQ_EN: Overlay<import('../types').FaqItem> = {
     question: 'Do you deliver to my neighborhood or to other cities?',
     answer:
       'Home delivery is only within Bogotá D.C., from south to north between calle 13 and calle 192, and from east to west between carrera 5 este and carrera 85. We do not deliver to nearby towns such as Chía, Soacha or Cajicá. Message us your address on WhatsApp at +57 317 893 1026 and we will confirm. For other cities in Colombia we offer wholesale (minimum order of 1 pallet).'
+  },
+  'faq-10': {
+    question: 'Where can I buy fresh blueberries in Bogotá, straight from the grower?',
+    answer:
+      'At Fresh Pick: we grow the blueberries in Guasca, Cundinamarca, and deliver them to your door in Bogotá with no middlemen. You can buy fresh blueberries in 125 g (COP 8,000), 250 g (COP 15,000) and 500 g (COP 30,000, about one pound) boxes from "Build your order" or on WhatsApp. A kilo costs between COP 60,000 and 64,000 depending on the size.'
+  },
+  'faq-11': {
+    question: 'What certifications do Fresh Pick blueberries have?',
+    answer:
+      'Our farm in Guasca holds GLOBALG.A.P. (food safety) and GRASP (social practice) certifications and is registered with the ICA as an export farm. We grow with 100% natural pollination, no artificial waxes and no chemical residues on the fruit.'
   }
 };
 

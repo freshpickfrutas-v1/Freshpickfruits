@@ -5,6 +5,15 @@ import { adminDb } from './admin.js';
 import firebaseConfig from '../../firebase-applet-config.json' with { type: 'json' };
 
 export const SITIO = 'https://www.freshpickfruits.com';
+
+/** Agrega UTM a un enlace del sitio para ver en GA4 qué red y qué publicación trajo la visita. */
+export function conUtm(url: string, source: string, campaign: string, medium = 'social') {
+  const u = new URL(url);
+  u.searchParams.set('utm_source', source);
+  u.searchParams.set('utm_medium', medium);
+  u.searchParams.set('utm_campaign', campaign);
+  return u.toString();
+}
 const BOOTSTRAP_ADMINS = ['info@freshpickfruits.com', 'freshpickfrutas@gmail.com'];
 const GRAPH = 'https://graph.facebook.com/v21.0';
 

@@ -12,7 +12,7 @@
 // y social_videos (qué red ya publicó cada video). Repetir una llamada nunca duplica nada.
 import { adminDb } from '../_lib/admin.js';
 import {
-  SITIO, crearBorradores, faltanVariablesMeta, generarPiezas, intentar, publicarFacebookVideo,
+  SITIO, conUtm, crearBorradores, faltanVariablesMeta, generarPiezas, intentar, publicarFacebookVideo,
   crearContenedorReel, estadoContenedor, publicarContenedor, type Piezas,
 } from '../_lib/social.js';
 import { buscarCorreosConVideo, descargarVideo, faltanVariablesGmail, gmailConfigurado } from '../_lib/gmail.js';
@@ -112,7 +112,7 @@ async function fasePublicar(db: FirebaseFirestore.Firestore, simular: boolean): 
       continue;
     }
     const piezas: Piezas = est.piezas;
-    const textoFacebook = `${piezas.facebook.copy}\n\n${enlaceNoticia}`;
+    const textoFacebook = `${piezas.facebook.copy}\n\n${conUtm(enlaceNoticia, 'facebook', 'video-diario')}`;
     const textoInstagram = `${piezas.instagram.copy}\n\n${piezas.instagram.hashtags.join(' ')}`.slice(0, 2200);
 
     if (simular) {

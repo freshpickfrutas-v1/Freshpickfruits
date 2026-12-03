@@ -1,6 +1,7 @@
 // Correos a clientes y al equipo, con Resend (https://resend.com).
 // Es opcional: sin RESEND_API_KEY no envía nada. EMAIL_FROM debe ser un remitente de un dominio verificado en Resend.
 // Todos los correos al cliente usan la misma plantilla de marca (logo, colores y eslogan): ver `plantilla()`.
+import { billingDocument, billingName } from '../../src/lib/billing.js';
 const esc = (s: unknown) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
 const cop = (n: number) => `$${Number(n).toLocaleString('es-CO')} COP`;
 
@@ -285,5 +286,8 @@ export function orderSummaryLines(order: Record<string, any>): string[] {
     `Cliente: ${order.customerName ?? ''} · ${order.customerPhone ?? ''} · ${order.customerEmail ?? ''}`,
     `Entrega: ${order.deliveryDate ?? 'por definir'} · ${order.shippingAddress ?? ''}`,
     `Forma de pago: ${order.paymentMethod ?? ''}`,
+    order.billing?.document
+      ? `Factura: ${billingDocument(order.billing)} · ${billingName(order.billing)} · ${order.billing.billingEmail ?? ''}`
+      : 'Factura: sin datos',
   ];
 }

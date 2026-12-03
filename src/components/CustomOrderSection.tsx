@@ -3,11 +3,12 @@ import { HOW_FOUND_OPTIONS, attributionNote, suggestedHowFound } from '../lib/at
 import { dateLocale, useLang, useT } from '../lib/i18n';
 import React, { useState, useEffect } from 'react';
 import confetti from 'canvas-confetti';
-import { FruitItem, PackagingOption, AddOnItem, CustomOrder, BillingData, SavedAddress } from '../types';
+import { FruitItem, PackagingOption, AddOnItem, CustomOrder, BillingData, DocType, SavedAddress } from '../types';
+import { BOGOTA_DC, DOC_TYPES, TAX_REGIMES, TAX_RESPONSIBILITIES, billingErrors, billingLines, isEmail } from '../lib/billing';
 import { createOrder } from '../lib/firestore';
 import { useAuth } from '../context/AuthContext';
 import { useCart } from '../context/CartContext';
-import { saveAddresses, hasAddress, newAddressId, MAX_ADDRESSES } from '../lib/addresses';
+import { saveAddresses, saveBilling, hasAddress, newAddressId, MAX_ADDRESSES } from '../lib/addresses';
 import { BOGOTA, PlacePick, mapsLink } from '../lib/maps';
 import { AddressField } from './AddressField';
 import { OnlinePayButton } from './OnlinePayButton';
@@ -53,30 +54,14 @@ interface WhatsAppOrder {
 const ONLINE_PAYMENTS = ONLINE_GATEWAY !== null;
 const COMMISSION_PCT = ONLINE_GATEWAY ? COMMISSION_RATE[ONLINE_GATEWAY] * 100 : 0;
 const copEs = (n: number) => `$${n.toLocaleString('es-CO')} COP`;
+const fieldCls = 'w-full border rounded-xl px-3 py-2 text-sm focus:border-[#7B4382] focus:ring-1 focus:ring-[#7B4382] outline-none';
 
 /** The complete order as one WhatsApp message: customer, delivery, invoice data, products, totals and payment. */
 function buildWhatsAppText(o: WhatsAppOrder): string {
   const when = o.deliveryDate
     ? new Date(o.deliveryDate + 'T12:00:00').toLocaleDateString('es-CO', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })
     : 'Por coordinar';
-  const b = o.billing;
-  const invoice = !b
-    ? ['Sin datos de factura (el cliente no los ingresó)']
-    : b.type === 'empresa'
-      ? [
-          'Tipo: Empresa (factura con NIT)',
-          `Razón social: ${b.businessName ?? ''}`,
-          `NIT: ${b.document}${b.dv ? '-' + b.dv : ''}`,
-          `Régimen fiscal: ${b.taxRegime ?? ''}`,
-          `Correo de facturación: ${b.billingEmail ?? ''}`,
-          `Dirección de facturación: ${b.address ?? o.address}`,
-        ]
-      : [
-          'Tipo: Persona natural',
-          `Cédula: ${b.document}`,
-          `Dirección de facturación: ${b.address ?? o.address}`,
-          ...(b.billingEmail ? [`Correo de facturación: ${b.billingEmail}`] : []),
-        ];
+  const invoice = o.billing ? billingLines(o.billing) : ['Sin datos de factura'];
   return [
     '*PEDIDO - FRESH PICK*',
     `*Orden:* ${o.orderId}`,
@@ -187,6 +172,12 @@ export const CustomOrderSection: React.FC<CustomOrderSectionProps> = ({
   const [customerEmail, setCustomerEmail] = useState(user?.email ?? '');
   const [wantsNit, setWantsNit] = useState(false);
   const [cedula, setCedula] = useState('');
+  const [docType, setDocType] = useState<DocType>('CC');
+  // Nombre para la factura: sigue al nombre del pedido hasta que la persona lo cambie (quien recibe puede no ser quien paga).
+  const [billingFullName, setBillingFullName] = useState('');
+  const billingNameTouched = React.useRef(false);
+  const [taxResponsibility, setTaxResponsibility] = useState('');
+  const [billingCity, setBillingCity] = useState(BOGOTA_DC);
   const [nit, setNit] = useState('');
   const [nitDv, setNitDv] = useState('');
   const [businessName, setBusinessName] = useState('');
@@ -229,12 +220,19 @@ export const CustomOrderSection: React.FC<CustomOrderSectionProps> = ({
     billingPrefilled.current = true;
     if (b.type === 'empresa') {
       setWantsNit(true); setNit(b.document); setNitDv(b.dv ?? ''); setBusinessName(b.businessName ?? '');
-      setTaxRegime(b.taxRegime ?? ''); setBillingEmail(b.billingEmail ?? '');
+      setTaxRegime(b.taxRegime ?? ''); setBillingEmail(b.billingEmail ?? ''); setTaxResponsibility(b.taxResponsibility ?? '');
     } else {
       setCedula(b.document);
+      if (b.docType && b.docType !== 'NIT') setDocType(b.docType);
+      if (b.fullName) { setBillingFullName(b.fullName); billingNameTouched.current = true; }
     }
     if (b.address) setBillingAddress(b.address);
+    if (b.city) setBillingCity(b.city);
   }, [profile?.billing]);
+
+  useEffect(() => {
+    if (!billingNameTouched.current) setBillingFullName(customerName);
+  }, [customerName]);
 
   const isNewAddress = !!user && !!deliveryAddress.trim() && !hasAddress(savedAddresses, deliveryAddress, deliveryCity);
 
@@ -305,6 +303,17 @@ export const CustomOrderSection: React.FC<CustomOrderSectionProps> = ({
     }));
   };
 
+  /** Datos de la factura tal como se guardan en el pedido. Sin dirección de facturación aparte, se usa la de entrega. */
+  const buildBilling = (): BillingData => {
+    const address = billingAddress.trim() || [deliveryAddress.trim(), deliveryComplement.trim()].filter(Boolean).join(', ');
+    const common = { phone: customerPhone.trim(), address, city: billingCity.trim() };
+    return wantsNit
+      ? { type: 'empresa', docType: 'NIT', document: nit.trim(), dv: nitDv.trim(), businessName: businessName.trim(), taxRegime: taxRegime.trim(),
+          taxResponsibility, billingEmail: (billingEmail.trim() || customerEmail.trim()), ...common }
+      : { type: 'persona', docType, document: cedula.trim(), fullName: billingFullName.trim(), taxResponsibility: 'R-99-PN',
+          billingEmail: customerEmail.trim(), ...common };
+  };
+
   const validateForm = () => {
     const errors: Record<string, string> = {};
     const packingErrors: string[] = [];
@@ -327,17 +336,21 @@ export const CustomOrderSection: React.FC<CustomOrderSectionProps> = ({
     if (!acceptTerms) errors.acceptTerms = t('Debes aceptar las condiciones de entrega y los términos para continuar.', 'You must accept the delivery conditions and the terms to continue.');
     if (!acceptData) errors.acceptData = t('Debes autorizar el tratamiento de tus datos personales para continuar.', 'You must authorize the processing of your personal data to continue.');
     if (!customerName.trim()) errors.customerName = t('Ingresa tu nombre.', 'Enter your name.');
-    if (!customerPhone.trim() || customerPhone.trim().length < 7) errors.customerPhone = t('Ingresa un WhatsApp válido.', 'Enter a valid WhatsApp number.');
     if (!deliveryAddress.trim()) errors.deliveryAddress = t('Ingresa la dirección de entrega.', 'Enter the delivery address.');
-    if (customerEmail.trim() && !/^\S+@\S+\.\S+$/.test(customerEmail.trim())) errors.customerEmail = t('Revisa el correo.', 'Check the email address.');
-    if (wantsNit) {
-      if (!/^\d{5,12}$/.test(nit.trim())) errors.nit = t('Ingresa el NIT sin puntos ni dígito de verificación.', 'Enter the NIT (tax ID) without dots or check digit.');
-      if (!/^\d$/.test(nitDv.trim())) errors.nitDv = t('Dígito de verificación (1 número).', 'Check digit (1 number).');
-      if (!businessName.trim()) errors.businessName = t('Ingresa la razón social.', 'Enter the company name.');
-      if (!taxRegime.trim()) errors.taxRegime = t('Elige el régimen fiscal.', 'Choose the tax regime.');
-      if (!/^\S+@\S+\.\S+$/.test(billingEmail.trim())) errors.billingEmail = t('Ingresa un correo de facturación válido.', 'Enter a valid billing email.');
-    } else if (cedula.trim() && !/^\d{5,12}$/.test(cedula.trim())) {
-      errors.cedula = t('La cédula debe tener solo números.', 'The ID number must contain digits only.');
+    if (!isEmail(customerEmail)) errors.customerEmail = t('Escribe tu correo: ahí llega la factura electrónica.', 'Enter your email: the electronic invoice is sent there.');
+    // Datos obligatorios de la factura electrónica (mismas reglas que "Mi cuenta" y el panel).
+    const be = billingErrors(buildBilling());
+    const field: Record<string, string> = {
+      document: wantsNit ? 'nit' : 'cedula', dv: 'nitDv', name: 'billingFullName', businessName: 'businessName',
+      taxRegime: 'taxRegime', taxResponsibility: 'taxResponsibility', billingEmail: wantsNit ? 'billingEmail' : 'customerEmail',
+      phone: 'customerPhone', address: 'billingAddress', city: 'billingCity',
+    };
+    for (const [k, msg] of Object.entries(be)) {
+      // Campos vacíos que toman el valor de arriba (dirección de entrega, correo): ya muestran su propio error.
+      if (k === 'address' && !billingAddress.trim()) continue;
+      if (k === 'billingEmail' && wantsNit && !billingEmail.trim()) continue;
+      const key = field[k] ?? k;
+      if (!errors[key]) errors[key] = msg;
     }
     setFormErrors(errors);
     return Object.keys(errors).length === 0;
@@ -358,10 +371,7 @@ export const CustomOrderSection: React.FC<CustomOrderSectionProps> = ({
         return { fruitId, grams: g, units };
       });
 
-    const invoiceAddress = billingAddress.trim() || deliveryAddress.trim();
-    const billing: BillingData | null = wantsNit
-      ? { type: 'empresa', document: nit.trim(), dv: nitDv.trim(), businessName: businessName.trim(), taxRegime: taxRegime.trim(), billingEmail: billingEmail.trim(), address: invoiceAddress }
-      : cedula.trim() ? { type: 'persona', document: cedula.trim(), address: invoiceAddress } : null;
+    const billing: BillingData = buildBilling();
     const mapsUrl = mapsLink({ lat: deliveryPlace?.lat, lng: deliveryPlace?.lng, placeId: deliveryPlace?.placeId, address: deliveryAddress });
 
     let orderId = 'FP-' + Math.floor(10000 + Math.random() * 90000);
@@ -371,7 +381,7 @@ export const CustomOrderSection: React.FC<CustomOrderSectionProps> = ({
         customerName,
         customerEmail: customerEmail.trim() || (user?.email ?? ''),
         userId: user?.uid,
-        billing: billing ?? undefined,
+        billing,
         customerPhone,
         shippingAddress: deliveryAddress.trim(),
         shippingCity: deliveryCity,
@@ -420,6 +430,10 @@ export const CustomOrderSection: React.FC<CustomOrderSectionProps> = ({
             },
           ]);
         } catch { /* the order is already saved; the address can be added later from Mi cuenta */ }
+      }
+      // Los datos de factura quedan en la cuenta para el próximo pedido (se pueden cambiar en Mi cuenta).
+      if (user && JSON.stringify(profile?.billing ?? null) !== JSON.stringify(billing)) {
+        try { await saveBilling(user.uid, billing); } catch { /* el pedido ya quedó guardado */ }
       }
     } catch (err) {
       // No bloqueamos el pedido si Firestore falla (ej. reglas no desplegadas todavía);
@@ -772,7 +786,7 @@ export const CustomOrderSection: React.FC<CustomOrderSectionProps> = ({
               {formErrors.customerName && <p className="text-xs text-red-600">{formErrors.customerName}</p>}
               <input
                 className={`w-full border ${formErrors.customerPhone ? 'border-red-400' : 'border-stone-300'} rounded-xl px-3 py-2 text-sm focus:border-[#7B4382] focus:ring-1 focus:ring-[#7B4382] outline-none`}
-                placeholder={t('WhatsApp (ej. 317 893 1026)', 'WhatsApp (e.g. +57 317 893 1026)')} aria-label={t('WhatsApp (ej. 317 893 1026)', 'WhatsApp (e.g. +57 317 893 1026)')}
+                placeholder={t('Celular / WhatsApp (ej. 317 893 1026)', 'Mobile / WhatsApp (e.g. +57 317 893 1026)')} aria-label={t('Celular / WhatsApp (ej. 317 893 1026)', 'Mobile / WhatsApp (e.g. +57 317 893 1026)')}
                 name="tel"
                 type="tel"
                 inputMode="tel"
@@ -782,13 +796,13 @@ export const CustomOrderSection: React.FC<CustomOrderSectionProps> = ({
               />
               {formErrors.customerPhone && <p className="text-xs text-red-600">{formErrors.customerPhone}</p>}
               <input
-                className="w-full border border-stone-300 rounded-xl px-3 py-2 text-sm focus:border-[#7B4382] focus:ring-1 focus:ring-[#7B4382] outline-none"
-                placeholder={t('Correo (para tu factura y seguimiento)', 'Email (for your invoice and tracking)')} aria-label={t('Correo (para tu factura y seguimiento)', 'Email (for your invoice and tracking)')}
+                className={`${fieldCls} ${formErrors.customerEmail ? 'border-red-400' : 'border-stone-300'}`}
+                placeholder={t('Correo (aquí llega tu factura electrónica)', 'Email (your electronic invoice is sent here)')} aria-label={t('Correo (aquí llega tu factura electrónica)', 'Email (your electronic invoice is sent here)')}
                 type="email"
                 name="email"
                 autoComplete="email"
                 value={customerEmail}
-                onChange={e => setCustomerEmail(e.target.value)}
+                onChange={e => { setCustomerEmail(e.target.value); setFormErrors(prev => ({ ...prev, customerEmail: '' })); }}
               />
               {formErrors.customerEmail && <p className="text-xs text-red-600">{formErrors.customerEmail}</p>}
               <select
@@ -824,86 +838,122 @@ export const CustomOrderSection: React.FC<CustomOrderSectionProps> = ({
                 </label>
               )}
               <div className="rounded-xl bg-[#FAF7F0] border border-[#EADBEE] p-3 space-y-2">
-                <label className="flex items-center gap-2 text-sm font-semibold text-[#2F183C] cursor-pointer">
-                  <input type="checkbox" checked={wantsNit} onChange={e => setWantsNit(e.target.checked)} />
-                  {t('Necesito factura a nombre de una empresa (NIT)', 'I need an invoice in a company name (NIT)')}
-                </label>
+                <p className="text-sm font-bold text-[#2F183C]">{t('Datos para tu factura electrónica', 'Details for your electronic invoice')}</p>
+                <p className="text-xs text-stone-500">{t('Son obligatorios: la DIAN los exige para emitir la factura. Te llega al correo que escribiste arriba.', 'Required: the tax authority (DIAN) needs them to issue the invoice. It is sent to the email above.')}</p>
+                <div className="flex gap-2">
+                  {([[false, t('Persona natural', 'Individual')], [true, t('Empresa (NIT)', 'Company (NIT)')]] as const).map(([v, label]) => (
+                    <button key={String(v)} type="button" onClick={() => setWantsNit(v)} aria-pressed={wantsNit === v}
+                      className={`px-3 py-1.5 rounded-full text-xs font-bold border ${wantsNit === v ? 'bg-[#2F183C] text-white border-[#2F183C]' : 'bg-white text-stone-600 border-[#DFCEE6]'}`}>{label}</button>
+                  ))}
+                </div>
                 {!wantsNit ? (
                   <>
                   <input
-                    className="w-full border border-stone-300 rounded-xl px-3 py-2 text-sm focus:border-[#7B4382] focus:ring-1 focus:ring-[#7B4382] outline-none"
-                    placeholder={t('Cédula para la factura (opcional)', 'ID number for the invoice (optional)')} aria-label={t('Cédula para la factura (opcional)', 'ID number for the invoice (optional)')}
-                    inputMode="numeric"
-                    value={cedula}
-                    onChange={e => setCedula(e.target.value)}
+                    className={`${fieldCls} ${formErrors.billingFullName ? 'border-red-400' : 'border-stone-300'}`}
+                    placeholder={t('Nombres y apellidos como en el documento', 'First and last names as on the ID')} aria-label={t('Nombres y apellidos como en el documento', 'First and last names as on the ID')}
+                    autoComplete="name"
+                    value={billingFullName}
+                    onChange={e => { billingNameTouched.current = true; setBillingFullName(e.target.value); setFormErrors(prev => ({ ...prev, billingFullName: '' })); }}
                   />
+                  {formErrors.billingFullName && <p className="text-xs text-red-600">{formErrors.billingFullName}</p>}
+                  <div className="grid grid-cols-5 gap-2">
+                    <select
+                      className={`col-span-2 ${fieldCls} border-stone-300 bg-white`}
+                      aria-label={t('Tipo de documento', 'ID type')}
+                      value={docType}
+                      onChange={e => { setDocType(e.target.value as DocType); setFormErrors(prev => ({ ...prev, cedula: '' })); }}
+                    >
+                      {DOC_TYPES.filter(d => d.code !== 'NIT').map(d => <option key={d.code} value={d.code}>{t(d.es, d.en)}</option>)}
+                    </select>
+                    <input
+                      className={`col-span-3 ${fieldCls} ${formErrors.cedula ? 'border-red-400' : 'border-stone-300'}`}
+                      placeholder={t('Número de documento', 'ID number')} aria-label={t('Número de documento', 'ID number')}
+                      inputMode={docType === 'PA' ? 'text' : 'numeric'}
+                      value={cedula}
+                      onChange={e => { setCedula(e.target.value.replace(docType === 'PA' ? /[^A-Za-z0-9]/g : /\D/g, '')); setFormErrors(prev => ({ ...prev, cedula: '' })); }}
+                    />
+                  </div>
                   {formErrors.cedula && <p className="text-xs text-red-600">{formErrors.cedula}</p>}
                   </>
                 ) : (
                   <>
                   <input
-                    className="w-full border border-stone-300 rounded-xl px-3 py-2 text-sm focus:border-[#7B4382] focus:ring-1 focus:ring-[#7B4382] outline-none"
-                    placeholder={t('Razón social', 'Company name')} aria-label={t('Razón social', 'Company name')}
+                    className={`${fieldCls} ${formErrors.businessName ? 'border-red-400' : 'border-stone-300'}`}
+                    placeholder={t('Razón social (como en el RUT)', 'Company name (as in the RUT)')} aria-label={t('Razón social (como en el RUT)', 'Company name (as in the RUT)')}
                     name="organization"
                     autoComplete="organization"
                     value={businessName}
-                    onChange={e => setBusinessName(e.target.value)}
+                    onChange={e => { setBusinessName(e.target.value); setFormErrors(prev => ({ ...prev, businessName: '' })); }}
                   />
                   {formErrors.businessName && <p className="text-xs text-red-600">{formErrors.businessName}</p>}
                   <div className="grid grid-cols-3 gap-2">
-                    <div className="col-span-2">
-                  <input
-                    className="w-full border border-stone-300 rounded-xl px-3 py-2 text-sm focus:border-[#7B4382] focus:ring-1 focus:ring-[#7B4382] outline-none"
-                    placeholder={t('NIT (sin DV)', 'NIT / tax ID (no check digit)')} aria-label={t('NIT (sin DV)', 'NIT / tax ID (no check digit)')}
-                    inputMode="numeric"
-                    value={nit}
-                    onChange={e => setNit(e.target.value)}
-                  />
-                    </div>
-                    <div>
-                  <input
-                    className="w-full border border-stone-300 rounded-xl px-3 py-2 text-sm focus:border-[#7B4382] focus:ring-1 focus:ring-[#7B4382] outline-none"
-                    placeholder="DV" aria-label="DV"
-                    inputMode="numeric"
-                    maxLength={1}
-                    value={nitDv}
-                    onChange={e => setNitDv(e.target.value)}
-                  />
-                    </div>
+                    <input
+                      className={`col-span-2 ${fieldCls} ${formErrors.nit ? 'border-red-400' : 'border-stone-300'}`}
+                      placeholder={t('NIT (sin DV)', 'NIT / tax ID (no check digit)')} aria-label={t('NIT (sin DV)', 'NIT / tax ID (no check digit)')}
+                      inputMode="numeric"
+                      value={nit}
+                      onChange={e => { setNit(e.target.value.replace(/\D/g, '')); setFormErrors(prev => ({ ...prev, nit: '', nitDv: '' })); }}
+                    />
+                    <input
+                      className={`${fieldCls} ${formErrors.nitDv ? 'border-red-400' : 'border-stone-300'}`}
+                      placeholder="DV" aria-label={t('Dígito de verificación', 'Check digit')}
+                      inputMode="numeric"
+                      maxLength={1}
+                      value={nitDv}
+                      onChange={e => { setNitDv(e.target.value.replace(/\D/g, '')); setFormErrors(prev => ({ ...prev, nitDv: '' })); }}
+                    />
                   </div>
                   {formErrors.nit && <p className="text-xs text-red-600">{formErrors.nit}</p>}
                   {formErrors.nitDv && <p className="text-xs text-red-600">{formErrors.nitDv}</p>}
                   <select
-                    className="w-full border border-stone-300 rounded-xl px-3 py-2 text-sm bg-white focus:border-[#7B4382] outline-none"
+                    className={`${fieldCls} bg-white ${formErrors.taxRegime ? 'border-red-400' : 'border-stone-300'}`}
+                    aria-label={t('Régimen de IVA', 'VAT regime')}
                     value={taxRegime}
-                    onChange={e => setTaxRegime(e.target.value)}
+                    onChange={e => { setTaxRegime(e.target.value); setFormErrors(prev => ({ ...prev, taxRegime: '' })); }}
                   >
-                    <option value="">{t('Régimen fiscal', 'Tax regime')}</option>
-                    <option value="Responsable de IVA">{t('Responsable de IVA', 'VAT-responsible')}</option>
-                    <option value="No responsable de IVA">{t('No responsable de IVA', 'Not VAT-responsible')}</option>
-                    <option value="Régimen simple de tributación">{t('Régimen simple de tributación', 'Simple taxation regime')}</option>
+                    <option value="">{t('Régimen de IVA', 'VAT regime')}</option>
+                    {TAX_REGIMES.map(r => <option key={r} value={r}>{r}</option>)}
                   </select>
                   {formErrors.taxRegime && <p className="text-xs text-red-600">{formErrors.taxRegime}</p>}
+                  <select
+                    className={`${fieldCls} bg-white ${formErrors.taxResponsibility ? 'border-red-400' : 'border-stone-300'}`}
+                    aria-label={t('Responsabilidad fiscal (casilla 53 del RUT)', 'Tax responsibility (RUT box 53)')}
+                    value={taxResponsibility}
+                    onChange={e => { setTaxResponsibility(e.target.value); setFormErrors(prev => ({ ...prev, taxResponsibility: '' })); }}
+                  >
+                    <option value="">{t('Responsabilidad fiscal (casilla 53 del RUT)', 'Tax responsibility (RUT box 53)')}</option>
+                    {TAX_RESPONSIBILITIES.map(r => <option key={r.code} value={r.code}>{t(r.es, r.en)}</option>)}
+                  </select>
+                  {formErrors.taxResponsibility && <p className="text-xs text-red-600">{formErrors.taxResponsibility}</p>}
                   <input
-                    className="w-full border border-stone-300 rounded-xl px-3 py-2 text-sm focus:border-[#7B4382] focus:ring-1 focus:ring-[#7B4382] outline-none"
-                    placeholder={t('Correo de facturación', 'Billing email')} aria-label={t('Correo de facturación', 'Billing email')}
+                    className={`${fieldCls} ${formErrors.billingEmail ? 'border-red-400' : 'border-stone-300'}`}
+                    placeholder={t('Correo de facturación (si es distinto al de arriba)', 'Billing email (if different from the one above)')} aria-label={t('Correo de facturación', 'Billing email')}
                     type="email"
                     name="billing-email"
                     autoComplete="email"
                     value={billingEmail}
-                    onChange={e => setBillingEmail(e.target.value)}
+                    onChange={e => { setBillingEmail(e.target.value); setFormErrors(prev => ({ ...prev, billingEmail: '' })); }}
                   />
                   {formErrors.billingEmail && <p className="text-xs text-red-600">{formErrors.billingEmail}</p>}
                   </>
                 )}
                 <input
-                  className="w-full border border-stone-300 rounded-xl px-3 py-2 text-sm focus:border-[#7B4382] focus:ring-1 focus:ring-[#7B4382] outline-none"
-                  placeholder={t('Dirección de facturación (si es distinta a la de entrega)', 'Billing address (if different from delivery)')} aria-label={t('Dirección de facturación (si es distinta a la de entrega)', 'Billing address (if different from delivery)')}
+                  className={`${fieldCls} ${formErrors.billingAddress ? 'border-red-400' : 'border-stone-300'}`}
+                  placeholder={t('Dirección de facturación (vacía = la de entrega)', 'Billing address (empty = delivery address)')} aria-label={t('Dirección de facturación', 'Billing address')}
                   name="billing-address"
                   autoComplete="billing street-address"
                   value={billingAddress}
-                  onChange={e => setBillingAddress(e.target.value)}
+                  onChange={e => { setBillingAddress(e.target.value); setFormErrors(prev => ({ ...prev, billingAddress: '' })); }}
                 />
+                {formErrors.billingAddress && <p className="text-xs text-red-600">{formErrors.billingAddress}</p>}
+                <input
+                  className={`${fieldCls} ${formErrors.billingCity ? 'border-red-400' : 'border-stone-300'}`}
+                  placeholder={t('Ciudad de facturación', 'Billing city')} aria-label={t('Ciudad de facturación', 'Billing city')}
+                  autoComplete="billing address-level2"
+                  value={billingCity}
+                  onChange={e => { setBillingCity(e.target.value); setFormErrors(prev => ({ ...prev, billingCity: '' })); }}
+                />
+                {formErrors.billingCity && <p className="text-xs text-red-600">{formErrors.billingCity}</p>}
               </div>
               <p className="rounded-xl bg-[#FAF7F0] border border-[#EADBEE] p-3 text-xs text-stone-700 leading-relaxed">
                 {t(<>Despachamos solo los <strong>miércoles y jueves</strong> (8:00 a.m. – 3:00 p.m.). La primera fecha disponible es 8 días después de hacer el pedido, de acuerdo a la dirección que usted nos haya dado y la ruta del domiciliario.</>, <>We dispatch only on <strong>Wednesdays and Thursdays</strong> (8:00 a.m. – 3:00 p.m.). The first available date is 8 days after placing the order, depending on the address you gave us and the courier's route.</>)}

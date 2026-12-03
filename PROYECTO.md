@@ -200,7 +200,12 @@ Se asignan desde `/admin` → **Equipo**. Cada persona debe iniciar sesión una 
 ## 7. Direcciones y facturación
 
 - **Libreta de direcciones** en el panel de cliente: guardar una vez, elegir en cada pedido, agregar más (hasta 10), una principal. Con complemento (apto, torre), barrio e indicaciones. Ciudad fija: Bogotá D.C.
-- **Datos de facturación** guardados en la cuenta: cédula o NIT con DV, razón social, régimen fiscal, correo y dirección de facturación. Se completan solos en cada pedido.
+- **Datos de facturación obligatorios en cada pedido** (factura electrónica DIAN). Reglas en `src/lib/billing.ts`, iguales en el formulario de pago, en Mi cuenta y en el pedido manual del panel:
+  - Persona natural: nombres y apellidos, tipo de documento (CC, CE, pasaporte o PPT) y número, correo, celular, dirección y ciudad de facturación. Responsabilidad fiscal R-99-PN.
+  - Empresa: razón social, NIT con DV (el sitio comprueba que el DV corresponda al NIT), régimen de IVA, responsabilidad fiscal (casilla 53 del RUT), correo de facturación, celular, dirección y ciudad.
+  - Sin dirección de facturación aparte se usa la de entrega. Los datos quedan guardados en la cuenta para el próximo pedido.
+  - En el panel, cada pedido muestra todos los datos, avisa si falta alguno y tiene el botón "Copiar datos para la factura". Los avisos al equipo incluyen el documento y el nombre.
+  - `firestore.rules` exige `billing` (tipo y documento) y el correo al crear un pedido desde el sitio: publicar las reglas en Firebase **después** de desplegar el sitio.
 - **Mensaje de WhatsApp del pedido** completo: cliente, entrega con enlace de Google Maps, facturación, productos, totales y forma de pago.
 - **Google Maps:** las sugerencias de dirección necesitan la variable `VITE_GOOGLE_MAPS_API_KEY` (Places API New). Sin ella, la dirección se escribe a mano y se verifica con un enlace a Google Maps.
 

@@ -3,7 +3,8 @@ import {
   LayoutGrid, Table2, X, Plus, Loader2, AlertCircle, FileText, MessageCircle,
   CheckCircle2, Clock, Phone, MapPin, Trash2, Lock, ExternalLink, CalendarClock, CreditCard
 } from 'lucide-react';
-import { FirestoreOrder, FirestoreOrderItem, BillingData, ROLE_LABELS, UserRole } from '../types';
+import { FirestoreOrder, FirestoreOrderItem, BillingData, DocType, ROLE_LABELS, UserRole } from '../types';
+import { BOGOTA_DC, DOC_TYPES, TAX_REGIMES, TAX_RESPONSIBILITIES, billingErrors, billingLines } from '../lib/billing';
 import { applyOrderAction, createOrder, OrderActionKey } from '../lib/firestore';
 import { mapsLink } from '../lib/maps';
 import {
@@ -163,12 +164,20 @@ const OrderModal: React.FC<{
             <div className="space-y-1.5">
               <p className="text-xs font-bold uppercase tracking-wider text-[#7B4382]">Facturación</p>
               <p className="text-stone-800 font-semibold">{billingLabel(order)}</p>
-              {order.billing?.address && <p className="text-xs text-stone-600">Dirección de facturación: {order.billing.address}</p>}
-              {order.billing?.type === 'empresa' && (
-                <p className="text-xs text-stone-600">
-                  {order.billing.businessName} · {order.billing.taxRegime || 'Régimen sin indicar'}<br />
-                  {order.billing.billingEmail}
-                </p>
+              {order.billing && (
+                <>
+                  <ul className="text-xs text-stone-600 space-y-0.5">
+                    {billingLines(order.billing).map(l => <li key={l}>{l}</li>)}
+                  </ul>
+                  {Object.keys(billingErrors(order.billing)).length > 0 && (
+                    <p className="text-xs font-semibold text-amber-700">Faltan datos para la factura: {Object.values(billingErrors(order.billing)).join(' ')}</p>
+                  )}
+                  <button
+                    type="button"
+                    onClick={() => navigator.clipboard?.writeText(billingLines(order.billing!).join('\n'))}
+                    className="text-xs font-bold text-[#7B4382] underline"
+                  >Copiar datos para la factura</button>
+                </>
               )}
               <div className="flex flex-wrap gap-1"><PaymentBadge order={order} /><InvoiceBadge order={order} /><OriginBadge order={order} /></div>
               {order.invoiceUrl && <a href={order.invoiceUrl} target="_blank" rel="noopener noreferrer" className="text-xs font-semibold text-[#7B4382] underline">Ver factura</a>}
@@ -331,7 +340,7 @@ const NewOrderModal: React.FC<{ onClose: () => void }> = ({ onClose }) => {
   const [f, setF] = useState({ name: '', phone: '', email: '', address: '', city: 'Bogotá D.C.', notes: '' });
   const [lines, setLines] = useState<FirestoreOrderItem[]>([{ name: '', quantityText: '', price: 0 }]);
   const [empresa, setEmpresa] = useState(false);
-  const [b, setB] = useState<BillingData>({ type: 'persona', document: '' });
+  const [b, setB] = useState<BillingData>({ type: 'persona', docType: 'CC', document: '', city: BOGOTA_DC });
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   const total = lines.reduce((s, l) => s + (Number(l.price) || 0), 0);
@@ -340,8 +349,11 @@ const NewOrderModal: React.FC<{ onClose: () => void }> = ({ onClose }) => {
     const clean = lines.filter(l => l.name.trim());
     if (!f.name.trim() || f.phone.trim().length < 7 || !f.address.trim()) return setError('Completa nombre, WhatsApp y dirección.');
     if (!clean.length) return setError('Agrega al menos un producto.');
-    if (!b.document.trim()) return setError(empresa ? 'Falta el NIT.' : 'Falta la cédula.');
-    if (empresa && (!b.businessName?.trim() || !b.billingEmail?.trim())) return setError('Para factura con NIT: razón social y correo de facturación.');
+    const billing: BillingData = empresa
+      ? { ...b, type: 'empresa', docType: 'NIT', fullName: undefined, billingEmail: b.billingEmail?.trim() || f.email.trim(), phone: f.phone.trim(), address: b.address?.trim() || f.address.trim(), city: b.city?.trim() || f.city.trim() }
+      : { ...b, type: 'persona', docType: b.docType && b.docType !== 'NIT' ? b.docType : 'CC', fullName: b.fullName?.trim() || f.name.trim(), taxResponsibility: 'R-99-PN', billingEmail: f.email.trim(), phone: f.phone.trim(), address: b.address?.trim() || f.address.trim(), city: b.city?.trim() || f.city.trim() };
+    const billingProblems = Object.values(billingErrors(billing));
+    if (billingProblems.length) return setError(`Factura: ${billingProblems[0]}`);
     setBusy(true); setError('');
     try {
       await createOrder({
@@ -349,7 +361,7 @@ const NewOrderModal: React.FC<{ onClose: () => void }> = ({ onClose }) => {
         shippingAddress: f.address.trim(), shippingCity: f.city.trim(), notes: f.notes.trim(),
         items: clean.map(l => ({ ...l, price: Number(l.price) || 0 })),
         subtotal: total, deliveryFee: 0, total, paymentMethod: 'manual',
-        billing: { ...b, type: empresa ? 'empresa' : 'persona' },
+        billing: JSON.parse(JSON.stringify(billing)),
       });
       onClose();
     } catch (err) {
@@ -370,7 +382,7 @@ const NewOrderModal: React.FC<{ onClose: () => void }> = ({ onClose }) => {
         <div className="grid sm:grid-cols-2 gap-2">
           <input className={inp} placeholder="Nombre completo" value={f.name} onChange={e => setF({ ...f, name: e.target.value })} />
           <input className={inp} placeholder="WhatsApp" value={f.phone} onChange={e => setF({ ...f, phone: e.target.value })} />
-          <input className={inp} placeholder="Correo (opcional)" value={f.email} onChange={e => setF({ ...f, email: e.target.value })} />
+          <input className={inp} placeholder="Correo (para la factura)" value={f.email} onChange={e => setF({ ...f, email: e.target.value })} />
           <input className={inp} placeholder="Ciudad" value={f.city} onChange={e => setF({ ...f, city: e.target.value })} />
         </div>
         <input className={inp} placeholder="Dirección completa" value={f.address} onChange={e => setF({ ...f, address: e.target.value })} />
@@ -394,7 +406,13 @@ const NewOrderModal: React.FC<{ onClose: () => void }> = ({ onClose }) => {
             <input type="checkbox" checked={empresa} onChange={e => setEmpresa(e.target.checked)} /> Factura con NIT (empresa)
           </label>
           {!empresa ? (
-            <input className={inp} placeholder="Cédula" value={b.document} onChange={e => setB({ ...b, document: e.target.value })} />
+            <div className="grid sm:grid-cols-2 gap-2">
+              <input className={`${inp} sm:col-span-2`} placeholder="Nombres y apellidos (vacío = el nombre del pedido)" value={b.fullName ?? ''} onChange={e => setB({ ...b, fullName: e.target.value })} />
+              <select className={inp} value={b.docType ?? 'CC'} onChange={e => setB({ ...b, docType: e.target.value as DocType })}>
+                {DOC_TYPES.filter(d => d.code !== 'NIT').map(d => <option key={d.code} value={d.code}>{d.es}</option>)}
+              </select>
+              <input className={inp} placeholder="Número de documento" value={b.document} onChange={e => setB({ ...b, document: e.target.value })} />
+            </div>
           ) : (
             <div className="grid sm:grid-cols-2 gap-2">
               <input className={inp} placeholder="Razón social" value={b.businessName ?? ''} onChange={e => setB({ ...b, businessName: e.target.value })} />
@@ -402,10 +420,21 @@ const NewOrderModal: React.FC<{ onClose: () => void }> = ({ onClose }) => {
                 <input className={`${inp} col-span-2`} placeholder="NIT" value={b.document} onChange={e => setB({ ...b, document: e.target.value })} />
                 <input className={inp} placeholder="DV" maxLength={1} value={b.dv ?? ''} onChange={e => setB({ ...b, dv: e.target.value })} />
               </div>
-              <input className={inp} placeholder="Régimen fiscal" value={b.taxRegime ?? ''} onChange={e => setB({ ...b, taxRegime: e.target.value })} />
-              <input className={inp} placeholder="Correo de facturación" value={b.billingEmail ?? ''} onChange={e => setB({ ...b, billingEmail: e.target.value })} />
+              <select className={inp} value={b.taxRegime ?? ''} onChange={e => setB({ ...b, taxRegime: e.target.value })}>
+                <option value="">Régimen de IVA</option>
+                {TAX_REGIMES.map(r => <option key={r} value={r}>{r}</option>)}
+              </select>
+              <select className={inp} value={b.taxResponsibility ?? ''} onChange={e => setB({ ...b, taxResponsibility: e.target.value })}>
+                <option value="">Responsabilidad fiscal</option>
+                {TAX_RESPONSIBILITIES.map(r => <option key={r.code} value={r.code}>{r.es}</option>)}
+              </select>
+              <input className={`${inp} sm:col-span-2`} placeholder="Correo de facturación (vacío = el del pedido)" value={b.billingEmail ?? ''} onChange={e => setB({ ...b, billingEmail: e.target.value })} />
             </div>
           )}
+          <div className="grid sm:grid-cols-3 gap-2">
+            <input className={`${inp} sm:col-span-2`} placeholder="Dirección de facturación (vacío = la de entrega)" value={b.address ?? ''} onChange={e => setB({ ...b, address: e.target.value })} />
+            <input className={inp} placeholder="Ciudad de facturación" value={b.city ?? ''} onChange={e => setB({ ...b, city: e.target.value })} />
+          </div>
         </div>
 
         {error && <p className="text-xs bg-red-50 text-red-700 border border-red-200 rounded-lg px-3 py-2 flex gap-2"><AlertCircle className="w-4 h-4 shrink-0" /> {error}</p>}

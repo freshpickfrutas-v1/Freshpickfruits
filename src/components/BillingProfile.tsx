@@ -5,12 +5,13 @@ import { db } from '../lib/firebase';
 import { useAuth } from '../context/AuthContext';
 import { BOGOTA, PlacePick } from '../lib/maps';
 import { AddressField } from './AddressField';
-import { BillingData } from '../types';
+import { BillingData, DocType } from '../types';
+import { BOGOTA_DC, DOC_TYPES, TAX_REGIMES, TAX_RESPONSIBILITIES, billingErrors } from '../lib/billing';
 import { useT } from '../lib/i18n';
 
 const input = 'mt-1 w-full border border-stone-300 rounded-xl px-3 py-2 text-sm focus:border-[#7B4382] focus:ring-1 focus:ring-[#7B4382] outline-none';
 
-const REGIMES = ['Responsable de IVA', 'No responsable de IVA', 'Régimen simple de tributación'];
+const REGIMES = TAX_REGIMES;
 const REGIME_EN: Record<string, string> = { 'Responsable de IVA': 'VAT-responsible', 'No responsable de IVA': 'Not VAT-responsible', 'Régimen simple de tributación': 'Simple taxation regime' };
 
 /** Billing details kept in the customer's account: used to pre-fill the invoice data on every order. */
@@ -19,7 +20,12 @@ export const BillingProfile: React.FC = () => {
   const { user, profile } = useAuth();
   const saved = profile?.billing;
   const [type, setType] = useState<'persona' | 'empresa'>(saved?.type ?? 'persona');
+  const [docType, setDocType] = useState<DocType>(saved?.docType && saved.docType !== 'NIT' ? saved.docType : 'CC');
   const [document, setDocument] = useState(saved?.document ?? '');
+  const [fullName, setFullName] = useState(saved?.fullName ?? profile?.displayName ?? '');
+  const [taxResponsibility, setTaxResponsibility] = useState(saved?.taxResponsibility ?? '');
+  const [phone, setPhone] = useState(saved?.phone ?? profile?.phone ?? '');
+  const [city, setCity] = useState(saved?.city ?? BOGOTA_DC);
   const [dv, setDv] = useState(saved?.dv ?? '');
   const [businessName, setBusinessName] = useState(saved?.businessName ?? '');
   const [taxRegime, setTaxRegime] = useState(saved?.taxRegime ?? '');
@@ -37,6 +43,9 @@ export const BillingProfile: React.FC = () => {
     setLoaded(true);
     setType(saved.type); setDocument(saved.document); setDv(saved.dv ?? ''); setBusinessName(saved.businessName ?? '');
     setTaxRegime(saved.taxRegime ?? ''); setBillingEmail(saved.billingEmail ?? ''); setAddress(saved.address ?? '');
+    if (saved.docType && saved.docType !== 'NIT') setDocType(saved.docType);
+    setFullName(saved.fullName ?? ''); setTaxResponsibility(saved.taxResponsibility ?? '');
+    setPhone(saved.phone ?? ''); setCity(saved.city ?? BOGOTA_DC);
   }, [saved, loaded]);
 
   if (!user) return null;
@@ -45,22 +54,13 @@ export const BillingProfile: React.FC = () => {
   const save = async (e: React.FormEvent) => {
     e.preventDefault();
     setError(''); setDone(false);
-    if (!/^\d{5,12}$/.test(document.trim())) return setError(empresa ? t('El NIT debe tener solo números, sin dígito de verificación.', 'The NIT must contain digits only, without the check digit.') : t('La cédula debe tener solo números.', 'The ID number must contain digits only.'));
-    if (!address.trim()) return setError(t('Escribe la dirección de facturación.', 'Enter the billing address.'));
-    if (empresa) {
-      if (!/^\d$/.test(dv.trim())) return setError(t('Escribe el dígito de verificación del NIT (1 número).', 'Enter the NIT check digit (1 number).'));
-      if (!businessName.trim()) return setError(t('Escribe la razón social.', 'Enter the company name.'));
-      if (!taxRegime) return setError(t('Elige el régimen fiscal.', 'Choose the tax regime.'));
-    }
-    if (!/^\S+@\S+\.\S+$/.test(billingEmail.trim())) return setError(t('Escribe un correo de facturación válido.', 'Enter a valid billing email.'));
-
-    const billing: BillingData = {
-      type,
-      document: document.trim(),
-      address: address.trim(),
-      billingEmail: billingEmail.trim(),
-      ...(empresa ? { dv: dv.trim(), businessName: businessName.trim(), taxRegime } : {}),
-    };
+    const billing: BillingData = empresa
+      ? { type, docType: 'NIT', document: document.trim(), dv: dv.trim(), businessName: businessName.trim(), taxRegime, taxResponsibility,
+          billingEmail: billingEmail.trim(), phone: phone.trim(), address: address.trim(), city: city.trim() }
+      : { type, docType, document: document.trim(), fullName: fullName.trim(), taxResponsibility: 'R-99-PN',
+          billingEmail: billingEmail.trim(), phone: phone.trim(), address: address.trim(), city: city.trim() };
+    const errs = Object.values(billingErrors(billing));
+    if (errs.length) return setError(errs[0]);
     setBusy(true);
     try {
       await updateDoc(doc(db, 'users', user.uid), { billing });
@@ -89,8 +89,18 @@ export const BillingProfile: React.FC = () => {
           <label className="block text-sm sm:col-span-2"><span className="text-xs font-semibold text-stone-500">{t('Razón social', 'Company name')}</span>
             <input className={input} name="organization" autoComplete="organization" value={businessName} onChange={e => setBusinessName(e.target.value)} /></label>
         )}
-        <label className="block text-sm"><span className="text-xs font-semibold text-stone-500">{empresa ? t('NIT (sin DV)', 'NIT (no check digit)') : t('Cédula', 'ID number')}</span>
-          <input className={input} inputMode="numeric" value={document} onChange={e => setDocument(e.target.value)} /></label>
+        {!empresa && (
+          <label className="block text-sm sm:col-span-2"><span className="text-xs font-semibold text-stone-500">{t('Nombres y apellidos (como en el documento)', 'First and last names (as on the ID)')}</span>
+            <input className={input} autoComplete="name" value={fullName} onChange={e => setFullName(e.target.value)} /></label>
+        )}
+        {!empresa && (
+          <label className="block text-sm"><span className="text-xs font-semibold text-stone-500">{t('Tipo de documento', 'ID type')}</span>
+            <select className={input} value={docType} onChange={e => setDocType(e.target.value as DocType)}>
+              {DOC_TYPES.filter(d => d.code !== 'NIT').map(d => <option key={d.code} value={d.code}>{t(d.es, d.en)}</option>)}
+            </select></label>
+        )}
+        <label className="block text-sm"><span className="text-xs font-semibold text-stone-500">{empresa ? t('NIT (sin DV)', 'NIT (no check digit)') : t('Número de documento', 'ID number')}</span>
+          <input className={input} inputMode={!empresa && docType === 'PA' ? 'text' : 'numeric'} value={document} onChange={e => setDocument(e.target.value)} /></label>
         {empresa && (
           <label className="block text-sm"><span className="text-xs font-semibold text-stone-500">{t('Dígito de verificación', 'Check digit')}</span>
             <input className={input} inputMode="numeric" maxLength={1} value={dv} onChange={e => setDv(e.target.value)} /></label>
@@ -102,12 +112,23 @@ export const BillingProfile: React.FC = () => {
               {REGIMES.map(r => <option key={r} value={r}>{t(r, REGIME_EN[r])}</option>)}
             </select></label>
         )}
+        {empresa && (
+          <label className="block text-sm"><span className="text-xs font-semibold text-stone-500">{t('Responsabilidad fiscal (casilla 53 del RUT)', 'Tax responsibility (RUT box 53)')}</span>
+            <select className={input} value={taxResponsibility} onChange={e => setTaxResponsibility(e.target.value)}>
+              <option value="">{t('Elige una', 'Choose one')}</option>
+              {TAX_RESPONSIBILITIES.map(r => <option key={r.code} value={r.code}>{t(r.es, r.en)}</option>)}
+            </select></label>
+        )}
         <label className="block text-sm"><span className="text-xs font-semibold text-stone-500">{t('Correo para la factura', 'Email for the invoice')}</span>
           <input className={input} type="email" name="email" autoComplete="email" value={billingEmail} onChange={e => setBillingEmail(e.target.value)} /></label>
+        <label className="block text-sm"><span className="text-xs font-semibold text-stone-500">{t('Celular', 'Mobile phone')}</span>
+          <input className={input} type="tel" inputMode="tel" autoComplete="tel" value={phone} onChange={e => setPhone(e.target.value)} /></label>
+        <label className="block text-sm"><span className="text-xs font-semibold text-stone-500">{t('Ciudad de facturación', 'Billing city')}</span>
+          <input className={input} autoComplete="billing address-level2" value={city} onChange={e => setCity(e.target.value)} /></label>
       </div>
 
       <div className="space-y-1">
-        <span className="text-xs font-semibold text-stone-500">{t('Dirección de facturación', 'Billing address')} ({BOGOTA})</span>
+        <span className="text-xs font-semibold text-stone-500">{t('Dirección de facturación', 'Billing address')}</span>
         <AddressField value={address} onChange={setAddress} place={place} onPlace={setPlace} placeholder={t('Dirección que aparecerá en la factura', 'Address that will appear on the invoice')} />
       </div>
 

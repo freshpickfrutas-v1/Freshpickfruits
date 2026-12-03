@@ -25,6 +25,16 @@ const iso = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart
 export const CLOSED_DATES: string[] = ['2026-12-24', '2026-12-25', '2026-12-31', '2027-01-01'];
 export const isClosedDate = (isoDay: string) => CLOSED_DATES.includes(isoDay);
 
+/** Martes de diciembre en que también se entrega (excepciones a la regla de miércoles y jueves). */
+export const EXTRA_DELIVERY_DATES: string[] = ['2026-12-22', '2026-12-29'];
+
+/** ¿Es una fecha de entrega válida? Miércoles, jueves o una fecha extra, y no un día cerrado. */
+export function isDeliveryDate(isoDay: string): boolean {
+  if (isClosedDate(isoDay)) return false;
+  const wd = new Date(isoDay + 'T12:00:00').getDay();
+  return wd === 3 || wd === 4 || EXTRA_DELIVERY_DATES.includes(isoDay);
+}
+
 /** Minimum days between placing the order and delivering it. */
 export const MIN_DELIVERY_DAYS = 8;
 
@@ -36,7 +46,7 @@ export function earliestDeliveryDate(from: Date = new Date()): string {
   const d = new Date(from.getFullYear(), from.getMonth(), from.getDate(), 12);
   while (d.getDay() === 0 || d.getDay() === 6) d.setDate(d.getDate() + 1);
   d.setDate(d.getDate() + MIN_DELIVERY_DAYS);
-  while ((d.getDay() !== 3 && d.getDay() !== 4) || isClosedDate(iso(d))) d.setDate(d.getDate() + 1);
+  while (!isDeliveryDate(iso(d))) d.setDate(d.getDate() + 1);
   return iso(d);
 }
 
@@ -45,7 +55,7 @@ export function deliveryOptions(count = 8, from: Date = new Date()): string[] {
   const out: string[] = [];
   const d = new Date(earliestDeliveryDate(from) + 'T12:00:00');
   while (out.length < count) {
-    if ((d.getDay() === 3 || d.getDay() === 4) && !isClosedDate(iso(d))) out.push(iso(d));
+    if (isDeliveryDate(iso(d))) out.push(iso(d));
     d.setDate(d.getDate() + 1);
   }
   return out;

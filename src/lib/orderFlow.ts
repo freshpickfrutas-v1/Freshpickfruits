@@ -1,6 +1,7 @@
 // Order flow: stages, who is responsible at each one, and what each role may do.
 // Rules live here (client side). firestore.rules only checks "is team member" for now.
 import { FirestoreOrder, OrderStatus, UserRole } from '../types';
+import { isDeliveryDate } from './pricing';
 
 export interface Stage {
   id: OrderStatus;
@@ -63,8 +64,7 @@ export function suggestDispatchDate(order: Pick<FirestoreOrder, 'deliveryDate'>)
 
 /** Deliveries are made on Wednesdays and Thursdays. */
 export function isDeliveryDay(isoDay: string): boolean {
-  const wd = new Date(isoDay + 'T12:00:00').getDay();
-  return wd === 3 || wd === 4;
+  return isDeliveryDate(isoDay);
 }
 
 export function normalizeStatus(status: string): OrderStatus {

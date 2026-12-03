@@ -1,7 +1,7 @@
 // Recalcula el total de un pedido en el servidor (precios del catálogo, límites, envío y comisión).
 // El navegador solo envía qué producto y cuántos estuches; lo que cuesta lo decide este archivo.
 import { adminDb } from './admin.js';
-import { MAX_UNITS_BY_STEP, SHIPPING_FEE, isClosedDate, onlineCommission } from '../../src/lib/pricing.js';
+import { MAX_UNITS_BY_STEP, SHIPPING_FEE, isClosedDate, isDeliveryDate, onlineCommission } from '../../src/lib/pricing.js';
 
 // Respaldo si la colección `products` está vacía o no se puede leer (mismo catálogo base de la tienda).
 const BASE_CATALOG: Record<string, { step: number; price: number }> = {
@@ -51,7 +51,7 @@ export async function recalcOrder(orderId: string) {
     // Pedidos creados antes del cambio de días (3 dic 2026) conservan su fecha de martes; los nuevos solo miércoles o jueves.
     if (isClosedDate(String(order.deliveryDate))) throw new OrderError('Ese día estamos cerrados; elige otra fecha de entrega');
     const anterior = String(order.createdAt ?? '') < '2026-12-04';
-    if (day !== 3 && day !== 4 && !(anterior && day === 2)) throw new OrderError('Las entregas son solo miércoles y jueves');
+    if (!isDeliveryDate(String(order.deliveryDate)) && !(anterior && day === 2)) throw new OrderError('Las entregas son solo miércoles y jueves');
   }
 
   const catalog = await loadCatalog();

@@ -131,7 +131,7 @@ export default function RecipeDetailPage({ slug }: { slug: string }) {
                   <OrderCta
                     compact
                     title={t('¿Te faltan arándanos?', 'Out of blueberries?')}
-                    text={t('Recíbelos frescos en tu casa los martes y miércoles.', 'Get them fresh at your door on Tuesdays and Wednesdays.')}
+                    text={t('Recíbelos frescos en tu casa los miércoles y jueves.', 'Get them fresh at your door on Wednesdays and Thursdays.')}
                     whatsappMessage={t(`Hola Fresh Pick, quiero pedir arándanos para preparar: ${recipe.title}`, `Hello Fresh Pick, I would like to order blueberries to make: ${recipe.title}`)}
                   />
                 </div>

@@ -125,7 +125,7 @@ export default function BlogArticlePage({ slug }: { slug: string }) {
                     <Block block={block} />
                     {i === Math.min(3, article.blocks.length - 2) && article.blocks.length > 6 && (
                       <div className="mt-8">
-                        <OrderCta compact title={t('Pruébalos tú mismo', 'Try them yourself')} text={t('Arándanos de alta montaña cosechados a mano. Entregas martes y miércoles.', 'Hand-picked high-mountain blueberries. Deliveries on Tuesdays and Wednesdays.')} whatsappMessage={t(`Hola Fresh Pick, leí "${article.title}" y quiero pedir arándanos frescos`, `Hello Fresh Pick, I read "${article.title}" and would like to order fresh blueberries`)} />
+                        <OrderCta compact title={t('Pruébalos tú mismo', 'Try them yourself')} text={t('Arándanos de alta montaña cosechados a mano. Entregas miércoles y jueves.', 'Hand-picked high-mountain blueberries. Deliveries on Wednesdays and Thursdays.')} whatsappMessage={t(`Hola Fresh Pick, leí "${article.title}" y quiero pedir arándanos frescos`, `Hello Fresh Pick, I read "${article.title}" and would like to order fresh blueberries`)} />
                       </div>
                     )}
                   </React.Fragment>
@@ -142,7 +142,7 @@ export default function BlogArticlePage({ slug }: { slug: string }) {
             <div className="mt-10" id="cta-final">
               <OrderCta
                 title={t('Disfruta los beneficios con arándanos Fresh Pick', 'Enjoy the benefits with Fresh Pick blueberries')}
-                text={t('Cosechados a mano en su punto exacto de madurez, sin ceras artificiales y con su pruina natural intacta. Entregas martes y miércoles.', 'Hand-picked at exactly the right ripeness, with no artificial waxes and their natural bloom intact. Deliveries on Tuesdays and Wednesdays.')}
+                text={t('Cosechados a mano en su punto exacto de madurez, sin ceras artificiales y con su pruina natural intacta. Entregas miércoles y jueves.', 'Hand-picked at exactly the right ripeness, with no artificial waxes and their natural bloom intact. Deliveries on Wednesdays and Thursdays.')}
                 whatsappMessage={t(`Hola Fresh Pick, leí "${article.title}" y quiero pedir arándanos frescos`, `Hello Fresh Pick, I read "${article.title}" and would like to order fresh blueberries`)}
               />
             </div>

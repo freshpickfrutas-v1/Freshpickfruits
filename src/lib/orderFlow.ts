@@ -52,19 +52,19 @@ export function paymentMethodLabel(id?: string): string {
 
 const localDay = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 
-/** Suggested dispatch day: the date the customer asked for if it is still ahead, otherwise the next Tuesday. */
+/** Suggested dispatch day: the date the customer asked for if it is still ahead, otherwise the next Wednesday. */
 export function suggestDispatchDate(order: Pick<FirestoreOrder, 'deliveryDate'>): string {
   const today = localDay(new Date());
   if (order.deliveryDate && order.deliveryDate >= today) return order.deliveryDate;
   const d = new Date();
-  d.setDate(d.getDate() + ((9 - d.getDay()) % 7 || 7));
+  d.setDate(d.getDate() + ((10 - d.getDay()) % 7 || 7));
   return localDay(d);
 }
 
-/** Deliveries are made on Tuesdays and Wednesdays. */
+/** Deliveries are made on Wednesdays and Thursdays. */
 export function isDeliveryDay(isoDay: string): boolean {
   const wd = new Date(isoDay + 'T12:00:00').getDay();
-  return wd === 2 || wd === 3;
+  return wd === 3 || wd === 4;
 }
 
 export function normalizeStatus(status: string): OrderStatus {

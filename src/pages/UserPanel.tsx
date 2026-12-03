@@ -254,7 +254,7 @@ function UserPanelInner() {
             <div className="space-y-4">
               <h1 className="text-2xl font-black tracking-tight text-[#2F183C] font-display">{t('Mi suscripción', 'My subscription')}</h1>
               <p className="text-sm text-stone-600">
-                {t('Elige un plan: registramos tu solicitud y abrimos WhatsApp para activarlo contigo, con tu dirección principal. Entregas los martes y miércoles de 8:00 a.m. a 3:00 p.m. Sin contratos de permanencia.', 'Choose a plan: we register your request and open WhatsApp to activate it with you, using your primary address. Deliveries on Tuesdays and Wednesdays from 8:00 a.m. to 3:00 p.m. No long-term contracts.')}
+                {t('Elige un plan: registramos tu solicitud y abrimos WhatsApp para activarlo contigo, con tu dirección principal. Entregas los miércoles y jueves de 8:00 a.m. a 3:00 p.m. Sin contratos de permanencia.', 'Choose a plan: we register your request and open WhatsApp to activate it with you, using your primary address. Deliveries on Wednesdays and Thursdays from 8:00 a.m. to 3:00 p.m. No long-term contracts.')}
               </p>
 
               {subError && (

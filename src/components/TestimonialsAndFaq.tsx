@@ -87,7 +87,7 @@ export const TestimonialsAndFaq: React.FC = () => {
               {tr('Preguntas Frecuentes', 'Frequently Asked Questions')}
             </h3>
             <p className="text-stone-700 text-xs sm:text-sm mt-1">
-              {tr('Todo lo que necesitas saber sobre nuestros pedidos, entregas (martes y miércoles) y garantía de frescura.', 'Everything you need to know about our orders, deliveries (Tuesdays and Wednesdays) and freshness guarantee.')}
+              {tr('Todo lo que necesitas saber sobre nuestros pedidos, entregas (miércoles y jueves) y garantía de frescura.', 'Everything you need to know about our orders, deliveries (Wednesdays and Thursdays) and freshness guarantee.')}
             </p>
           </div>
 

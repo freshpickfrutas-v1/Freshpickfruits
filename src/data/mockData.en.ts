@@ -166,7 +166,7 @@ export const FAQ_EN: Overlay<import('../types').FaqItem> = {
   'faq-3': {
     question: 'Which days and hours do you deliver?',
     answer:
-      'We deliver in Bogotá D.C. only, on Tuesdays and Wednesdays from 8:00 a.m. to 3:00 p.m. The first available date is 8 days after placing the order, depending on your address and the courier route. For events or special orders we agree on the date with you directly.'
+      'We deliver in Bogotá D.C. only, on Wednesdays and Thursdays from 8:00 a.m. to 3:00 p.m. The first available date is 8 days after placing the order, depending on your address and the courier route. For events or special orders we agree on the date with you directly.'
   },
   'faq-4': {
     question: 'How much does shipping cost?',

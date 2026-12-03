@@ -33,12 +33,12 @@ function buildOrganizationSchema(lang: Lang) {
     '@context': 'https://schema.org',
     '@type': ['Organization', 'LocalBusiness'],
     '@id': `${SITE_URL}/#organization`,
-    name: 'Fresh Pick',
+    name: 'Fresh Pick Fruits',
     legalName: 'ANDEAN FRUIT COMPANY SAS',
     alternateName: en ? 'Fresh Pick High-Mountain Blueberries' : 'Fresh Pick Arándanos de Alta Montaña',
     description: en
-      ? 'Fresh Pick grows and sells premium high-mountain blueberries (above 2,800 m) in Guasca, Cundinamarca, Colombia, with 100% natural pollination, selective hand harvesting and zero chemical residues. Home delivery in Bogotá D.C. only, on Tuesdays and Wednesdays (first available date 8 days after the order), with orders by WhatsApp or a custom order online. Wholesale supply for Colombia and export.'
-      : 'Fresh Pick cultiva y vende arándanos premium de alta montaña (más de 2.800 m.s.n.m.) en Guasca, Cundinamarca, Colombia, con polinización 100% natural, cosecha manual selectiva y cero residualidad química. Entrega a domicilio solo en Bogotá D.C., martes y miércoles (primera fecha disponible 8 días después del pedido), con pedidos por WhatsApp o pedido personalizado en línea.',
+      ? 'Fresh Pick grows and sells premium high-mountain blueberries (above 2,800 m) in Guasca, Cundinamarca, Colombia, with 100% natural pollination, selective hand harvesting and zero chemical residues. Home delivery in Bogotá D.C. only, on Wednesdays and Thursdays (first available date 8 days after the order), with orders by WhatsApp or a custom order online. Wholesale supply for Colombia and export.'
+      : 'Fresh Pick cultiva y vende arándanos premium de alta montaña (más de 2.800 m.s.n.m.) en Guasca, Cundinamarca, Colombia, con polinización 100% natural, cosecha manual selectiva y cero residualidad química. Entrega a domicilio solo en Bogotá D.C., miércoles y jueves (primera fecha disponible 8 días después del pedido), con pedidos por WhatsApp o pedido personalizado en línea.',
     url: SITE_URL,
     logo: LOGO_URL,
     image: LOGO_URL,
@@ -53,12 +53,19 @@ function buildOrganizationSchema(lang: Lang) {
       addressRegion: 'Cundinamarca',
       addressCountry: 'CO',
     },
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: 4.8631,
-      longitude: -73.8783,
-    },
-    // Negocio de área de servicio: se entrega solo en Bogotá D.C. (la finca no recibe público; el horario es de entregas, ver shippingDetails).
+    // Negocio de área de servicio: se entrega solo en Bogotá D.C. (la finca no recibe público, por eso no se publican coordenadas exactas).
+    // Horario de atención y ventas (distinto al de entregas, ver shippingDetails). Debe coincidir con la Ficha de Google.
+    openingHoursSpecification: [
+      { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Monday', opens: '07:00', closes: '11:00' },
+      { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '07:00', closes: '15:00' },
+      { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Saturday', opens: '07:00', closes: '11:00' },
+    ],
+    // Cierres de Navidad (opens y closes en 00:00 = cerrado todo el día).
+    specialOpeningHoursSpecification: [
+      ['2026-12-24', '2026-12-25', '2026-12-31', '2027-01-01'].map(d => ({
+        '@type': 'OpeningHoursSpecification', opens: '00:00', closes: '00:00', validFrom: d, validThrough: d,
+      })),
+    ].flat(),
     areaServed: { '@type': 'City', name: 'Bogotá', containedInPlace: { '@type': 'Country', name: 'Colombia' } },
     sameAs: Object.values(SOCIAL_LINKS),
     hasCredential: ['GLOBALG.A.P.', 'GRASP', 'ICA'],
@@ -114,13 +121,13 @@ function buildProductSchemas(lang: Lang) {
           addressCountry: 'CO',
           addressRegion: 'Bogotá D.C.',
         },
-        // Una sola regla de plazo: primera entrega 8 días después del pedido, solo martes y miércoles de 8:00 a 15:00.
+        // Una sola regla de plazo: primera entrega 8 días después del pedido, solo miércoles y jueves de 8:00 a 15:00.
         deliveryTime: {
           '@type': 'ShippingDeliveryTime',
           handlingTime: { '@type': 'QuantitativeValue', minValue: 8, unitCode: 'DAY' },
           businessDays: {
             '@type': 'OpeningHoursSpecification',
-            dayOfWeek: ['Tuesday', 'Wednesday'],
+            dayOfWeek: ['Wednesday', 'Thursday'],
             opens: '08:00',
             closes: '15:00',
           },

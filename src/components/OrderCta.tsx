@@ -16,7 +16,7 @@ interface OrderCtaProps {
 export const OrderCta: React.FC<OrderCtaProps> = ({ title: titleProp, text: textProp, whatsappMessage: messageProp, compact = false }) => {
   const t = useT();
   const title = titleProp ?? t('Prepáralo con arándanos Fresh Pick', 'Make it with Fresh Pick blueberries');
-  const text = textProp ?? t('Arándanos premium de alta montaña, cosechados a mano en Guasca y entregados en tu casa los martes y miércoles.', 'Premium high-mountain blueberries, hand-picked in Guasca and delivered to your door on Tuesdays and Wednesdays.');
+  const text = textProp ?? t('Arándanos premium de alta montaña, cosechados a mano en Guasca y entregados en tu casa los miércoles y jueves.', 'Premium high-mountain blueberries, hand-picked in Guasca and delivered to your door on Wednesdays and Thursdays.');
   const whatsappMessage = messageProp ?? t('Hola Fresh Pick, quiero hacer un pedido de arándanos frescos', 'Hello Fresh Pick, I would like to order fresh blueberries');
   return (
   <div className={`rounded-2xl bg-[#2F183C] text-white border border-[#7B4382]/50 shadow-xl shadow-[#2F183C]/20 ${compact ? 'p-5' : 'p-6 sm:p-8'}`}>

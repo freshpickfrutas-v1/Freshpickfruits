@@ -81,7 +81,7 @@ export const ETIQUETA_NOTICIA_FINCA = 'noticia-finca';
 export const CREDITO_IMAGEN_IA = 'Imagen ilustrativa generada con IA';
 export const CREDITO_FOTO_PROPIA = 'Foto: Fresh Pick';
 
-export const CONTEXTO_MARCA = `Fresh Pick cultiva arándanos premium de alta montaña en la Vereda Santa Bárbara, Guasca (Cundinamarca, Colombia), a más de 2.800 m.s.n.m. Polinización 100% natural con 7 colmenas de abejas, riego con agua de manantial y agua lluvia, tierra negra, cosecha manual en el punto óptimo de madurez, sin ceras artificiales y con la pruina natural intacta. Dulzor natural de 13° a 15° Brix. Certificaciones GLOBALG.A.P., GRASP e ICA. Entregas a domicilio los martes y miércoles de 8:00 a.m. a 3:00 p.m. Pedidos por WhatsApp +57 317 893 1026.`;
+export const CONTEXTO_MARCA = `Fresh Pick cultiva arándanos premium de alta montaña en la Vereda Santa Bárbara, Guasca (Cundinamarca, Colombia), a más de 2.800 m.s.n.m. Polinización 100% natural con 7 colmenas de abejas, riego con agua de manantial y agua lluvia, tierra negra, cosecha manual en el punto óptimo de madurez, sin ceras artificiales y con la pruina natural intacta. Dulzor natural de 13° a 15° Brix. Certificaciones GLOBALG.A.P., GRASP e ICA. Entregas a domicilio los miércoles y jueves de 8:00 a.m. a 3:00 p.m. Pedidos por WhatsApp +57 317 893 1026.`;
 
 // --- Reglas del revisor automático ---
 /** Afirmaciones médicas prohibidas en recetas y en noticias automáticas. */

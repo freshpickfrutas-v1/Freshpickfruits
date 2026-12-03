@@ -119,7 +119,7 @@ export const Hero: React.FC<HeroProps> = ({ onGoToCustomOrder, onExploreFruits }
                 <span className="relative inline-flex w-2.5 h-2.5 rounded-full bg-[#C59328]" />
               </span>
               <div className="text-xs">
-                <p className="font-bold text-[#2F183C]">{t('Entregas Martes y Miércoles', 'Deliveries Tuesday and Wednesday')}</p>
+                <p className="font-bold text-[#2F183C]">{t('Entregas Miércoles y Jueves', 'Deliveries Wednesday and Thursday')}</p>
                 <p className="text-stone-500 text-xs">{t('Horario 8:00 a.m. – 3:00 p.m.', 'Hours 8:00 a.m. – 3:00 p.m.')}</p>
               </div>
             </div>

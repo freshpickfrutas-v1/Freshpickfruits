@@ -50,8 +50,19 @@ export interface PageMeta {
 }
 
 /** Valores finales de las etiquetas <head> de una página (los usa el navegador y el prerender). */
-export function resolvePageMeta({ title, description, path, image, type = 'website', noindex = false, lang = 'es' }: PageMeta) {
-  const imageUrl = image ? (image.startsWith('http') ? image : `${SITE_URL}${image}`) : `${SITE_URL}/logo.jpg`;
+/** Google corta la descripción cerca de 155-160 caracteres: se recorta en una palabra completa. */
+export function trimDescription(text: string, max = 158) {
+  const clean = text.replace(/\s+/g, ' ').trim();
+  if (clean.length <= max) return clean;
+  const cut = clean.slice(0, max - 1);
+  return `${cut.slice(0, Math.max(cut.lastIndexOf(' '), 100)).replace(/[\s,;:.\-–—]+$/, '')}…`;
+}
+
+export const DEFAULT_SHARE_IMAGE = `${SITE_URL}/assets/og-fresh-pick.jpg`;
+
+export function resolvePageMeta({ title, description: rawDescription, path, image, type = 'website', noindex = false, lang = 'es' }: PageMeta) {
+  const description = trimDescription(rawDescription);
+  const imageUrl = image ? (image.startsWith('http') ? image : `${SITE_URL}${image}`) : DEFAULT_SHARE_IMAGE;
   const alternates = { es: `${SITE_URL}${path}`, en: `${SITE_URL}${withLang(path, 'en')}` };
   return { title, description, url: alternates[lang], alternates, lang, imageUrl, type, robots: noindex ? 'noindex, follow' : 'index, follow' };
 }

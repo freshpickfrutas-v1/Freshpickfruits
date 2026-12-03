@@ -113,6 +113,14 @@ function buildProductSchemas(lang: Lang) {
       availability: f.inStock ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock',
       itemCondition: 'https://schema.org/NewCondition',
       seller: { '@id': `${SITE_URL}/#organization` },
+      // Igual que /terminos: fruta en mal estado se avisa el mismo día de la entrega y se reemplaza.
+      hasMerchantReturnPolicy: {
+        '@type': 'MerchantReturnPolicy',
+        applicableCountry: 'CO',
+        returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
+        merchantReturnDays: 1,
+        refundType: 'https://schema.org/ExchangeRefund',
+      },
       shippingDetails: {
         '@type': 'OfferShippingDetails',
         shippingRate: { '@type': 'MonetaryAmount', value: 7000, currency: 'COP' },

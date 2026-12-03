@@ -23,10 +23,10 @@ export default function WholesalePage() {
   usePageMeta({
     title: world
       ? 'International Wholesale | Colombian Blueberries for Importers'
-      : 'Ventas nacionales al por mayor | Arándanos frescos Fresh Pick',
+      : 'Arándanos al por mayor en Colombia | Fresh Pick',
     description: world
       ? 'Fresh high-mountain blueberries from Colombia for importers and international distributors. Minimum order of 1 pallet (about 360 kg). ICA-registered export farm, GLOBALG.A.P. and GRASP certified.'
-      : 'Arándanos frescos de alta montaña al por mayor para todas las ciudades de Colombia. Pedido mínimo: 1 pallet (aprox. 360 kg). Pedidos únicamente por correo.',
+      : 'Proveedor de arándanos frescos de alta montaña para restaurantes, reposterías, cafeterías y distribuidores. Pedido mínimo: 1 pallet (aprox. 360 kg).',
     path: '/mayoristas'
   });
 
@@ -46,12 +46,12 @@ export default function WholesalePage() {
               <span>{world ? 'Wholesale' : 'Venta mayorista nacional'}</span>
             </div>
             <h1 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight font-display leading-tight">
-              {world ? 'International Wholesale' : 'Ventas nacionales al por mayor'}
+              {world ? 'International Wholesale' : 'Arándanos al por mayor en Colombia'}
             </h1>
             <p className="mt-3 text-base sm:text-lg text-stone-700 leading-relaxed">
               {world
                 ? 'Fresh blueberries from Colombia for importers and international distributors. Minimum order of 1 pallet (about 360 kg). Export terms are set in the negotiation.'
-                : 'Venta al por mayor en todas las ciudades de Colombia. Pedido mínimo de 1 pallet (aprox. 360 kg). Los pedidos se hacen únicamente por correo.'}
+                : 'Somos productores de arándanos en Guasca, Cundinamarca, con registro ICA de predio exportador y certificaciones GLOBALG.A.P. y GRASP. Proveemos arándanos frescos a restaurantes, reposterías, cafeterías y distribuidores de todas las ciudades de Colombia. Pedido mínimo de 1 pallet (aprox. 360 kg). Los pedidos se hacen únicamente por correo.'}
             </p>
           </div>
         </div>

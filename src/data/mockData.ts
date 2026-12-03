@@ -299,5 +299,17 @@ export const FAQ_DATA: FaqItem[] = [
     category: 'entregas',
     question: '¿Entregan en mi barrio o en otras ciudades?',
     answer: 'El domicilio es solo dentro de Bogotá D.C., de sur a norte desde la calle 13 hasta la calle 192 y de oriente a occidente desde la carrera 5 este hasta la carrera 85. No entregamos en municipios cercanos como Chía, Soacha o Cajicá. Escríbenos tu dirección por WhatsApp al +57 317 893 1026 y te confirmamos si llegamos. Para otras ciudades de Colombia ofrecemos venta al por mayor (pedido mínimo de 1 pallet).'
+  },
+  {
+    id: 'faq-10',
+    category: 'pedidos',
+    question: '¿Dónde comprar arándanos frescos en Bogotá, directo del productor?',
+    answer: 'En Fresh Pick: cultivamos los arándanos en Guasca, Cundinamarca, y los llevamos a domicilio en Bogotá, sin intermediarios. Puedes comprar arándanos frescos en estuches de 125 g ($8.000), 250 g ($15.000) y 500 g ($30.000, aprox. una libra), desde "Armar Pedido" o por WhatsApp. El kilo sale entre $60.000 y $64.000 según el formato.'
+  },
+  {
+    id: 'faq-11',
+    category: 'calidad',
+    question: '¿Qué certificaciones tienen los arándanos de Fresh Pick?',
+    answer: 'Nuestra finca en Guasca cuenta con las certificaciones GLOBALG.A.P. (inocuidad) y GRASP (prácticas sociales) y con registro ICA de predio exportador. Cultivamos con polinización 100% natural, sin ceras artificiales y sin residuos químicos en la fruta.'
   }
 ];

@@ -1,9 +1,12 @@
 // POST /api/orders/recalcular  { orderId }
 // Tras crear el pedido, el servidor calcula y guarda el total correcto (precios, límites, envío y comisión).
+// POST /api/orders/recalcular  { evento: 'bienvenida' | 'plan_solicitado' | 'plan_activado', id? }
+// También envía los correos de cuenta y planes mensuales (ver api/_lib/eventosCliente.ts), para no crear otra función.
 import { recalcOrder, OrderError } from '../_lib/orderTotal.js';
 import { adminDb } from '../_lib/admin.js';
 import { FieldValue } from 'firebase-admin/firestore';
 import { notifyCustomer, notifyTeams } from '../_lib/notify.js';
+import { EVENTOS, EventoError, procesarEvento, type Evento } from '../_lib/eventosCliente.js';
 
 // Tope por IP (por instancia del servidor): frena abusos simples sin bloquear a un cliente que pide varias veces.
 const hits = new Map<string, number[]>();
@@ -20,6 +23,17 @@ export default async function handler(req: any, res: any) {
   if (req.method !== 'POST') return res.status(405).json({ error: 'Método no permitido' });
   const ip = String(req.headers?.['x-forwarded-for'] ?? '').split(',')[0].trim() || 'desconocida';
   if (demasiadas(ip)) return res.status(429).json({ error: 'Demasiadas solicitudes, intenta en un minuto' });
+  const evento = req.body?.evento;
+  if (evento !== undefined) {
+    if (!EVENTOS.includes(evento)) return res.status(400).json({ error: 'Evento inválido' });
+    try {
+      return res.status(200).json(await procesarEvento(req, evento as Evento, req.body?.id));
+    } catch (err) {
+      if (err instanceof EventoError) return res.status(err.status).json({ error: err.message });
+      console.error('orders/recalcular: evento', evento, err);
+      return res.status(500).json({ error: 'No se pudo enviar el correo' });
+    }
+  }
   const orderId = typeof req.body?.orderId === 'string' ? req.body.orderId : '';
   if (!/^[A-Za-z0-9]{10,40}$/.test(orderId)) return res.status(400).json({ error: 'Pedido inválido' });
   try {

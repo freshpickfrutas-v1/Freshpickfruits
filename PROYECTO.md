@@ -268,6 +268,23 @@ Variables en Vercel (proyecto → Settings → Environment Variables; luego *Red
 
 ---
 
+## 8c. Correos a clientes (Resend)
+
+Todos usan la misma plantilla de marca (`plantilla()` en `api/_lib/email.ts`): logo `public/logo-nav.png`, franja con el eslogan **Arándanos Premium de Sabor Intenso**, colores de la marca y pie con WhatsApp, sitio y correo.
+
+| Correo | Cuándo sale | Dónde se dispara |
+|---|---|---|
+| Bienvenida | Al crear la cuenta (solo cuentas nuevas, una vez) | `AuthContext` → `/api/orders/recalcular` `{ evento: "bienvenida" }` |
+| Pedido recibido | Al crear el pedido | `api/orders/recalcular.ts` |
+| Pago confirmado | Pago aprobado por la pasarela | `api/bold/webhook.ts` (y Wompi) |
+| Pago rechazado | Pago no logrado | `api/bold/webhook.ts` |
+| Recordatorio de pago | Pedido sin pagar entre 24 y 72 h después de creado (uno por pedido) | Tarea diaria `api/cron/video-diario.ts` → `api/_lib/recordatorios.ts` |
+| Plan solicitado | El cliente pide un plan mensual | `src/lib/subscriptions.ts` → evento `plan_solicitado` |
+| Plan activo | El equipo activa el plan (con la fecha de la primera entrega) | `src/lib/subscriptions.ts` → evento `plan_activado` (solo personas del equipo) |
+
+- Variables: `RESEND_API_KEY`, `EMAIL_FROM` (remitente de un dominio verificado en Resend), opcionales `EMAIL_TEAM` (copia oculta de pedidos y planes) y `EMAIL_REPLY_TO`.
+- Los eventos de cuenta y planes van por `/api/orders/recalcular` para no crear otra función de servidor. Cada correo deja una marca en Firestore (`welcomeEmailAt`, `requestEmailAt`, `activatedEmailAt`, `paymentReminderAt`) y nunca sale dos veces.
+
 ## 9. Suscripciones
 
 Cuatro planes mensuales de 2.000 g (entregas semanales o quincenales). El cliente solicita el plan desde su panel y el equipo lo activa.

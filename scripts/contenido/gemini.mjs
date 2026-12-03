@@ -2,6 +2,7 @@
 import { GoogleGenAI } from '@google/genai';
 import { MODELOS_BUSQUEDA, MODELOS_TEXTO } from './config.mjs';
 import { conReintentos, log, resolverRedireccion } from './util.mjs';
+import { REGLA_VOCABULARIO, sinArbustoEn } from '../../src/lib/vocabulario.mjs';
 
 let cliente;
 function ai() {
@@ -81,7 +82,7 @@ export async function generarJson({ nombre, sistema, prompt, schema, temperatura
       model: modelo,
       contents: prompt,
       config: {
-        systemInstruction: sistema,
+        systemInstruction: `${sistema}\n${REGLA_VOCABULARIO}`,
         temperature: temperatura,
         responseMimeType: 'application/json',
         responseJsonSchema: schema
@@ -90,7 +91,7 @@ export async function generarJson({ nombre, sistema, prompt, schema, temperatura
     const texto = res.text;
     if (!texto) throw new Error('Respuesta vacía de Gemini');
     try {
-      return JSON.parse(texto);
+      return sinArbustoEn(JSON.parse(texto));
     } catch {
       throw new Error('Gemini no devolvió JSON válido');
     }

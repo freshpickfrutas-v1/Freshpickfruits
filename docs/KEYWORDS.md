@@ -28,6 +28,7 @@ recetas saludables con arándanos frescos · beneficios de comer arándanos todo
 Dónde: ya existen recetas de smoothies y avena. Pendiente de escribir (ideas para la cola de contenido): "Cómo conservar arándanos frescos por más tiempo" y "Beneficios de comer arándanos todos los días". Las noticias se generan desde fuentes externas, así que estos dos conviene redactarlos como artículos propios.
 
 ## Lo que NO se usa a propósito
+- **"Arbusto"**: decisión de marca. Siempre **"planta"** ("de la planta a tu mesa", "nuestras plantas de arándano"). Los textos generados con IA lo aplican solos (`src/lib/vocabulario.mjs`: regla en cada prompt y cambio automático si se cuela).
 - **"Arándanos orgánicos"** y **"sin pesticidas"**: la finca no tiene sello orgánico, y afirmarlo sin certificado es publicidad engañosa (SIC). Se usan las frases que sí se pueden sostener: "polinización 100% natural", "sin ceras artificiales", "sin residuos químicos" y las certificaciones GLOBALG.A.P. y GRASP. Se quitó "arándanos orgánicos Colombia" de la etiqueta `keywords` de `index.html` por la misma razón.
 - **Testimonios**: los textos de relleno de la sección de testimonios no se publican en los datos de Google (marcados `pendiente`). Cuando haya reseñas reales (con permiso del cliente), reemplázalos en `src/data/mockData.ts`.
 

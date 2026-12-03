@@ -4,6 +4,7 @@ import {
   addDoc, arrayUnion, collection, doc, onSnapshot, orderBy, query, updateDoc, where,
 } from 'firebase/firestore';
 import { db } from './firebase';
+import { sendEmailEvent } from './emailEvents';
 import { SavedAddress, SubscriptionDoc, SubscriptionHistoryEntry, SubscriptionPlan, SubscriptionStatus, UserRole } from '../types';
 
 const col = collection(db, 'subscriptions');
@@ -36,7 +37,7 @@ export async function requestSubscription(
 ) {
   const at = new Date().toISOString();
   const entry: SubscriptionHistoryEntry = { action: 'solicitada', at, by: who.email ?? who.uid };
-  return addDoc(col, {
+  const ref = await addDoc(col, {
     userId: who.uid,
     customerName: address?.recipientName || who.name,
     customerEmail: who.email ?? '',
@@ -54,6 +55,8 @@ export async function requestSubscription(
     customerRequest: '',
     history: [entry],
   });
+  sendEmailEvent('plan_solicitado', ref.id);
+  return ref;
 }
 
 /** Customer asks to pause or cancel; the team applies it. Only these two fields can be changed by the customer (rules). */
@@ -94,7 +97,8 @@ export function applySubscriptionAction(
   switch (action) {
     case 'activar':
       if (!data.date) throw new Error('Elige la fecha de la primera entrega.');
-      return updateDoc(ref, { status: 'activa', startDate: at.slice(0, 10), nextDelivery: data.date, customerRequest: '', ...history(data.date) });
+      return updateDoc(ref, { status: 'activa', startDate: at.slice(0, 10), nextDelivery: data.date, customerRequest: '', ...history(data.date) })
+        .then(() => sendEmailEvent('plan_activado', sub.id));
     case 'reanudar':
       if (!data.date) throw new Error('Elige la fecha de la próxima entrega.');
       return updateDoc(ref, { status: 'activa', nextDelivery: data.date, customerRequest: '', ...history(data.date) });

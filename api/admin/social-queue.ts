@@ -2,8 +2,12 @@
 // POST /api/admin/social-queue { accion: "generar" }   → crea borradores con IA del contenido reciente
 // POST /api/admin/social-queue { accion: "publicar", id, pieces? } → aprueba: publica en Facebook e Instagram
 // POST /api/admin/social-queue { accion: "rechazar", id }          → descarta el borrador
+// POST /api/admin/social-queue { accion: "campana" }   → prepara ya la publicación de campaña de hoy (si no existe)
+// POST /api/admin/social-queue { accion: "informe" }   → envía ya el informe semanal por correo
 // Solo administradores. Nada se publica sin pulsar "publicar" aquí.
 import { adminDb } from '../_lib/admin.js';
+import { crearBorradorCampana } from '../_lib/campana.js';
+import { enviarInformeSemanal } from '../_lib/informe.js';
 import { esAdmin, contarPorPreparar, crearBorradores, validarPiezas, faltanVariablesMeta, intentar, publicarFacebook, publicarInstagram, type Resultado } from '../_lib/social.js';
 
 export default async function handler(req: any, res: any) {
@@ -27,6 +31,15 @@ export default async function handler(req: any, res: any) {
   if (accion === 'generar') {
     const r = await crearBorradores(3);
     return res.status(200).json(r);
+  }
+
+  if (accion === 'campana') {
+    try { return res.status(200).json(await crearBorradorCampana(new Date(), true)); }
+    catch (e: any) { return res.status(500).json({ error: String(e?.message ?? e).slice(0, 200) }); }
+  }
+  if (accion === 'informe') {
+    try { const r = await enviarInformeSemanal(new Date(), true); return res.status(200).json({ estado: r.estado }); }
+    catch (e: any) { return res.status(500).json({ error: String(e?.message ?? e).slice(0, 200) }); }
   }
 
   if (typeof id !== 'string' || !id) return res.status(400).json({ error: 'Falta id' });

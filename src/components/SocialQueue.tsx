@@ -7,7 +7,8 @@ import { enlaceTiendaX, intentX, pesoTotalX, textoXConEnlace } from '../lib/soci
 type Resultado = { ok: boolean; id?: string; error?: string };
 interface QueueItem {
   id: string;
-  tipo: 'noticia' | 'receta';
+  tipo: 'noticia' | 'receta' | 'campana';
+  publico?: string;
   title: string;
   url: string;
   slug?: string;
@@ -72,6 +73,17 @@ export function SocialQueue() {
     } finally { setBusy(''); }
   }
 
+  async function accionRapida(accion: 'campana' | 'informe') {
+    setBusy(accion); setError(''); setMsg(''); setMsgOk(true);
+    try {
+      const r = await call({ accion });
+      setMsg(r.estado ?? 'Listo.');
+      if (accion === 'campana') await load();
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'No se pudo completar.');
+    } finally { setBusy(''); }
+  }
+
   const piezasDe = (it: QueueItem) => edits[it.id] ?? it.pieces;
   const editar = (it: QueueItem, cambio: Partial<SocialPieces>) => setEdits(e => ({ ...e, [it.id]: { ...piezasDe(it), ...cambio } }));
 
@@ -119,6 +131,18 @@ export function SocialQueue() {
         </button>
       </div>
 
+      <div className="flex flex-wrap items-center gap-2 bg-[#F5ECF9] border border-[#EADBEE] rounded-xl px-3 py-2">
+        <p className="text-sm text-[#2F183C] flex-1 min-w-[220px]">
+          <strong>Campaña "Arándanos Premium de Sabor Intenso"</strong> (8 dic – 3 ene): cada día llega aquí la publicación del calendario, escrita por la IA para el público del día. Los lunes se envía el informe semanal por correo.
+        </p>
+        <button type="button" onClick={() => accionRapida('campana')} disabled={!!busy} className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#2F183C] text-white text-xs font-bold disabled:opacity-60 cursor-pointer">
+          {busy === 'campana' && <Loader2 className="w-3 h-3 animate-spin" />}Preparar la de hoy
+        </button>
+        <button type="button" onClick={() => accionRapida('informe')} disabled={!!busy} className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-[#DFCEE6] text-xs font-bold text-[#2F183C] disabled:opacity-60 cursor-pointer">
+          {busy === 'informe' && <Loader2 className="w-3 h-3 animate-spin" />}Enviar informe ahora
+        </button>
+      </div>
+
       {porPreparar !== null && (
         <p className="text-sm text-stone-700 bg-white border border-[#EADBEE] rounded-xl px-3 py-2">
           {porPreparar > 0
@@ -139,10 +163,10 @@ export function SocialQueue() {
             <div className="flex items-start gap-3">
               {it.imageUrl && <img src={it.imageUrl} alt="" className="w-20 h-20 rounded-xl object-cover shrink-0 bg-stone-100" />}
               <div className="min-w-0 flex-1">
-                <p className="text-xs font-bold uppercase text-[#7B4382]">{it.tipo === 'noticia' ? 'Noticia' : 'Receta'} · borrador del {fmt(it.createdAt)}</p>
+                <p className="text-xs font-bold uppercase text-[#7B4382]">{it.tipo === 'noticia' ? 'Noticia' : it.tipo === 'campana' ? `Campaña · ${it.publico ?? ''}` : 'Receta'} · borrador del {fmt(it.createdAt)}</p>
                 <p className="text-sm font-bold text-[#2F183C]">{it.title}</p>
                 <a href={it.url} target="_blank" rel="noopener noreferrer" className="text-xs font-semibold text-[#7B4382] underline inline-flex items-center gap-1">Ver en el sitio <ExternalLink className="w-3 h-3" /></a>
-                {!it.imageUrl && <p className="text-xs text-amber-700 mt-1">Sin imagen: solo se publicará en Facebook.</p>}
+                {!it.imageUrl && <p className="text-xs text-amber-700 mt-1">{it.tipo === 'campana' ? 'Sin foto de la campaña (public/campana/fotos.json): solo se publicará en Facebook.' : 'Sin imagen: solo se publicará en Facebook.'}</p>}
               </div>
             </div>
 

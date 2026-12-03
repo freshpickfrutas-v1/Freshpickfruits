@@ -18,6 +18,9 @@ import {
 import { buscarCorreosConVideo, descargarVideo, faltanVariablesGmail, gmailConfigurado } from '../_lib/gmail.js';
 import { subirVideo, type EntradaVideo } from '../_lib/repo.js';
 import { buscarNoticia, fechaBogota, medirMp4, slugify } from '../_lib/video.js';
+import { CAMPANA, cierreCampana, crearBorradorCampana, campanaActiva, hoyBogota } from '../_lib/campana.js';
+import { enviarInformeSemanal } from '../_lib/informe.js';
+import { enviarRecordatoriosDePago } from '../_lib/recordatorios.js';
 
 interface VideoDiario {
   id: string; archivo: string; titulo: string; descripcion?: string; noticiaSlug?: string; fecha?: string;
@@ -112,8 +115,12 @@ async function fasePublicar(db: FirebaseFirestore.Firestore, simular: boolean): 
       continue;
     }
     const piezas: Piezas = est.piezas;
-    const textoFacebook = `${piezas.facebook.copy}\n\n${conUtm(enlaceNoticia, 'facebook', 'video-diario')}`;
-    const textoInstagram = `${piezas.instagram.copy}\n\n${piezas.instagram.hashtags.join(' ')}`.slice(0, 2200);
+    // Durante la campaña de lanzamiento, el video cierra con el eslogan y cuenta para la campaña en GA4.
+    const hoy = hoyBogota().fecha;
+    const cierre = cierreCampana(hoy);
+    const utmVideo = campanaActiva(hoy) ? CAMPANA.id : 'video-diario';
+    const textoFacebook = `${piezas.facebook.copy}${cierre ? `\n\n${cierre}` : ''}\n\n${conUtm(enlaceNoticia, 'facebook', utmVideo)}`;
+    const textoInstagram = `${piezas.instagram.copy}${cierre ? `\n\n${cierre}` : ''}\n\n${piezas.instagram.hashtags.join(' ')}`.slice(0, 2200);
 
     if (simular) {
       resultados.push({ id: v.id, estado: 'simulación: todo listo, no se publicó nada', archivo: url, bytes: Number(head.headers.get('content-length') ?? 0), textoFacebook, textoInstagram });
@@ -175,6 +182,18 @@ export default async function handler(req: any, res: any) {
       } catch (err: any) {
         salida.borradores = { error: String(err?.message ?? err).slice(0, 200) };
       }
+      // Recordatorio de pago a pedidos que llevan más de un día sin pagar (uno por pedido).
+      try {
+        salida.recordatoriosPago = await enviarRecordatoriosDePago();
+      } catch (err: any) {
+        salida.recordatoriosPago = { error: String(err?.message ?? err).slice(0, 200) };
+      }
+      // Campaña de lanzamiento: la publicación del día queda como borrador en Admin → Redes.
+      try {
+        salida.campana = await crearBorradorCampana();
+      } catch (err: any) {
+        salida.campana = { error: String(err?.message ?? err).slice(0, 200) };
+      }
     }
   }
   if (fase !== 'correo') {
@@ -183,6 +202,14 @@ export default async function handler(req: any, res: any) {
     } catch (err: any) {
       console.error('video-diario publicar', err);
       salida.publicacion = { error: String(err?.message ?? err).slice(0, 300) };
+    }
+    // Los lunes, informe semanal por correo (una sola vez por semana).
+    if (!simular) {
+      try {
+        salida.informe = (await enviarInformeSemanal()).estado;
+      } catch (err: any) {
+        salida.informe = { error: String(err?.message ?? err).slice(0, 200) };
+      }
     }
   }
   return res.status(200).json(salida);

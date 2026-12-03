@@ -1,4 +1,5 @@
 import { readConsent } from '../components/CookieBanner';
+import { captureAttribution } from './attribution';
 
 // Google Analytics 4 y píxel de Meta. Solo se cargan si el visitante lo autorizó en el banner de cookies
 // (análisis → GA4, marketing → Meta) y si el ID está configurado en las variables de entorno de Vercel.
@@ -49,7 +50,7 @@ function applyConsent() {
 }
 
 /** Mide una acción. No hace nada si el visitante no aceptó cookies o no hay ID configurado. */
-export function track(event: 'view_item' | 'view_cart' | 'begin_checkout' | 'add_to_cart' | 'whatsapp_click' | 'lead' | 'purchase', data: { value?: number; id?: string; name?: string } = {}) {
+export function track(event: 'view_item' | 'view_cart' | 'begin_checkout' | 'add_to_cart' | 'whatsapp_click' | 'lead' | 'purchase', data: { value?: number; id?: string; name?: string; howFound?: string } = {}) {
   if (typeof window === 'undefined') return;
   const value = data.value ?? 0;
   const ga = w().gtag;
@@ -60,7 +61,7 @@ export function track(event: 'view_item' | 'view_cart' | 'begin_checkout' | 'add
     else if (event === 'view_item') ga('event', 'view_item', { currency: 'COP', value, items: item });
     else if (event === 'view_cart') ga('event', 'view_cart', { currency: 'COP', value });
     else if (event === 'begin_checkout') ga('event', 'begin_checkout', { currency: 'COP', value });
-    else if (event === 'lead') ga('event', 'generate_lead', { currency: 'COP', value });
+    else if (event === 'lead') ga('event', 'generate_lead', { currency: 'COP', value, how_found: data.howFound });
     else if (event === 'add_to_cart') ga('event', 'add_to_cart', { currency: 'COP', value, items: data.id ? [{ item_id: data.id, item_name: data.name }] : undefined });
     else ga('event', 'purchase', { currency: 'COP', value, transaction_id: data.id });
   }
@@ -76,6 +77,7 @@ export function track(event: 'view_item' | 'view_cart' | 'begin_checkout' | 'add
 }
 
 export function initAnalytics() {
+  captureAttribution();
   applyConsent();
   window.addEventListener('fp:cookie-consent', applyConsent);
   // Cualquier enlace a WhatsApp cuenta como clic de contacto, sin tocar cada botón.

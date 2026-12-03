@@ -1,4 +1,5 @@
 import { track } from '../lib/analytics';
+import { HOW_FOUND_OPTIONS, attributionNote, suggestedHowFound } from '../lib/attribution';
 import { dateLocale, useLang, useT } from '../lib/i18n';
 import React, { useState, useEffect } from 'react';
 import confetti from 'canvas-confetti';
@@ -201,6 +202,7 @@ export const CustomOrderSection: React.FC<CustomOrderSectionProps> = ({
   const [payChoice, setPayChoice] = useState<PayChoice>('transferencia');
   const [acceptTerms, setAcceptTerms] = useState(false);
   const [acceptData, setAcceptData] = useState(false);
+  const [howFound, setHowFound] = useState(suggestedHowFound);
   const applyAddress = (a: SavedAddress) => {
     setSelectedAddressId(a.id);
     setCustomerName(a.recipientName);
@@ -379,7 +381,7 @@ export const CustomOrderSection: React.FC<CustomOrderSectionProps> = ({
         shippingMapsUrl: mapsUrl,
         deliveryDate,
         deliveryTimeSlot: 'morning',
-        notes: '',
+        notes: attributionNote(howFound).slice(0, 500),
         packaging: 'standard',
         items: fruitSelections.map(item => {
           const fruit = fruits.find(f => f.id === item.fruitId);
@@ -401,7 +403,7 @@ export const CustomOrderSection: React.FC<CustomOrderSectionProps> = ({
       orderId = saved.orderNumber;
       setSavedOrderDocId(saved.id);
       // Pedido creado = contacto de venta; la compra real se mide en /gracias, cuando Wompi devuelve al cliente tras pagar.
-      track('lead', { id: saved.orderNumber, value: grandTotal });
+      track('lead', { id: saved.orderNumber, value: grandTotal, howFound });
       try { sessionStorage.setItem('fp-last-order', JSON.stringify({ id: saved.orderNumber, value: grandTotal, online })); } catch { /* sin almacenamiento */ }
       // El servidor fija el total definitivo; si falla, la firma de pago lo vuelve a calcular antes de cobrar.
       fetch('/api/orders/recalcular', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ orderId: saved.id }) }).catch(() => {});
@@ -789,6 +791,15 @@ export const CustomOrderSection: React.FC<CustomOrderSectionProps> = ({
                 onChange={e => setCustomerEmail(e.target.value)}
               />
               {formErrors.customerEmail && <p className="text-xs text-red-600">{formErrors.customerEmail}</p>}
+              <select
+                className="w-full border border-stone-300 rounded-xl px-3 py-2 text-sm bg-white focus:border-[#7B4382] focus:ring-1 focus:ring-[#7B4382] outline-none"
+                aria-label={t('¿Cómo nos conociste? (opcional)', 'How did you find us? (optional)')}
+                value={howFound}
+                onChange={e => setHowFound(e.target.value)}
+              >
+                <option value="">{t('¿Cómo nos conociste? (opcional)', 'How did you find us? (optional)')}</option>
+                {HOW_FOUND_OPTIONS.map(o => <option key={o.value} value={o.value}>{t(o.es, o.en)}</option>)}
+              </select>
               <p className="text-xs text-stone-500 px-1">{t('📍 Ciudad:', '📍 City:')} <span className="font-semibold text-[#2F183C]">{BOGOTA}</span> {t('· solo entregamos en Bogotá', '· we only deliver in Bogotá')}</p>
               <AddressField
                 value={deliveryAddress}

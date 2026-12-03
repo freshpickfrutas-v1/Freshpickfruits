@@ -33,22 +33,52 @@ Esto quiere decir que **el mensaje de "arándanos para Navidad" solo sirve hasta
 
 ## 2. Público
 
-**Principal: hogares de Bogotá que cuidan lo que comen.**
-> Mujeres y hombres de 28 a 50 años, estratos 4 a 6 (Chapinero, Usaquén, Cedritos, Salitre, Suba alta, Teusaquillo), que ya compran arándanos en el supermercado en clamshell importado o de origen desconocido, y que buscan fruta fresca para el desayuno, los niños o la lonchera. Se enteran por Instagram, por grupos de WhatsApp del conjunto y por recomendación. Les importa que sea fresco, que llegue a tiempo y saber de dónde viene.
+Los arándanos los consumen todas las edades, y en especial **niños y adultos mayores**. La campaña habla a cuatro públicos; los dos primeros son los que más pesan.
 
-**Secundario: quien regala en diciembre.**
-> Personas y pequeñas empresas que buscan un detalle saludable y local para Navidad (canasta de fique, estuches, miel y mermelada).
+### 2.1 Familias con niños (principal)
+> Mamás y papás de 28 a 45 años, estratos 4 a 6 (Chapinero, Usaquén, Cedritos, Salitre, Suba alta, Teusaquillo, Modelia), que buscan una fruta que a los niños les guste, que se coma sin pelar ni picar y que sirva para la lonchera, el desayuno y la merienda. Ya compran arándanos en el supermercado. Se enteran por Instagram, grupos de WhatsApp del conjunto y del colegio, y por recomendación de otras mamás.
 
-**Terciario (siembra para enero): gente con propósito saludable** — deportistas, gimnasios, yoga, pacientes de nutricionistas.
+- **Lo que les importa:** que al niño le guste (sabor dulce, sin acidez), que sea práctica (lista para lavar y comer) y saber de dónde viene.
+- **Ángulo:** "La merienda que los niños sí se comen" · loncheras · recetas fáciles con niños (smoothies, avena, yogur con arándanos; ya están en la biblioteca de recetas).
+- **Piezas propias:** reel de niños comiendo arándanos (solo con autorización escrita de los padres; mejor manos y lonchera que caras), carrusel "5 ideas de lonchera con arándanos".
+- **Cuidado obligatorio:** en menores de 4 años los arándanos enteros pueden causar atragantamiento. Toda pieza dirigida a niños pequeños debe mostrarlos **cortados por la mitad o aplastados**, y nunca un niño pequeño comiendo arándanos enteros solo.
 
-| Dolor / motivación | Cómo responde Fresh Pick |
-|---|---|
-| "En el súper están blandos o vienen de lejos" | Cosechados a mano en Guasca y entregados en días, no semanas. |
-| "No sé de dónde viene la fruta" | Venta directa del productor, con nombre y finca. |
-| "No tengo tiempo de ir a comprar" | Pedido en línea, pago con tarjeta, PSE o Nequi, entrega a domicilio. |
-| "Quiero regalar algo distinto" | Canasta artesanal de fique y productos de la finca. |
+### 2.2 Adultos mayores y quienes les compran (principal)
+Aquí hay **dos públicos distintos**:
 
-Etapa: la mayoría está en **conocimiento** (no sabe que la marca existe). Por eso la campaña combina dar a conocer (semana 1) con un llamado directo a pedir en cada pieza.
+**a) El adulto mayor que compra para sí (60+ años)**
+> Personas de 60 años o más, en casa entre semana, que ya incluyen arándanos en su alimentación diaria (a menudo por recomendación de su médico o nutricionista) y los compran con frecuencia. Prefieren llamar o escribir por WhatsApp antes que comprar en un sitio web. Se informan por Facebook, WhatsApp (familia, parroquia, grupos del barrio) y radio.
+
+**b) Los hijos que les compran (35 a 55 años)**
+> Hijos e hijas que hacen el mercado o los pedidos de sus papás, muchas veces desde otra parte de la ciudad. Les importa que llegue sin que el papá o la mamá tenga que salir, y poder pagar en línea por ellos.
+
+- **Lo que les importa:** fruta fresca y suave de buen sabor, entrega a la puerta, trato amable, poder pedir por WhatsApp o teléfono, que se cobre bien y sin complicaciones.
+- **Ventaja natural:** las entregas son **miércoles y jueves de 8:00 a.m. a 3:00 p.m.**, cuando la mayoría de los adultos mayores está en casa.
+- **Ángulo:** "Fruta fresca de la finca, sin salir de casa" · "Pídeselos a tus papás y llegan a su puerta" (para los hijos: la dirección de entrega puede ser distinta a la de quien paga).
+- **Canales propios:** WhatsApp con atención por mensaje o llamada (pedido asistido: el equipo lo crea como pedido manual en `/admin`), Facebook (más que Instagram), grupos de parroquia, clubes y centros de día del adulto mayor, cajas de compensación, consultorios de nutricionistas y geriatras (tarjeta con QR y número de WhatsApp).
+- **Formato de las piezas:** letra grande, el número de WhatsApp visible, pocos pasos y sin jerga ("pago en línea" → "puede pagar con tarjeta, PSE, Nequi o transferencia").
+- **Producto que encaja:** estuche de 500 g o 1 kg semanal, y luego un **plan mensual** (se adapta bien a quien come arándanos a diario).
+- **Lo que no se dice:** nada de "previene", "mejora la memoria", "controla el azúcar" ni otras promesas de salud. Se puede decir que "muchos los incluyen en su desayuno diario" o que "son una fruta fresca y fácil de comer"; lo que recomiende un médico lo dice el médico, no la marca.
+
+### 2.3 Quien regala en diciembre (secundario)
+> Personas y pequeñas empresas que buscan un detalle saludable y local para Navidad (canasta de fique, estuches, miel y mermelada). Incluye a **hijos y nietos que regalan a los abuelos**.
+
+### 2.4 Gente con propósito saludable (para enero)
+Deportistas, gimnasios, yoga y pacientes de nutricionistas.
+
+### Qué les preocupa y cómo responde Fresh Pick
+
+| Dolor / motivación | Público | Cómo responde Fresh Pick |
+|---|---|---|
+| "En el súper están blandos o vienen de lejos" | Todos | Cosechados a mano en Guasca y entregados en días, no semanas. |
+| "No sé de dónde viene la fruta" | Todos | Venta directa del productor, con nombre y finca. |
+| "Al niño no le gusta la fruta" / "necesito algo para la lonchera" | Familias | Arándanos dulces, sin pelar ni picar, listos para la lonchera. |
+| "Ya no salgo tanto a mercar" / "comprar por internet me complica" | Adultos mayores | Pedido por WhatsApp o llamada, entrega a la puerta entre semana en horario de día. |
+| "Mis papás viven lejos y quiero que coman bien" | Hijos de adultos mayores | Pides y pagas tú; llega a la dirección de ellos. |
+| "No tengo tiempo de ir a comprar" | Familias, hijos | Pedido en línea, pago con tarjeta, PSE o Nequi, entrega a domicilio. |
+| "Quiero regalar algo distinto" | Regalos | Canasta artesanal de fique y productos de la finca. |
+
+Etapa: la mayoría está en **conocimiento** (no sabe que la marca existe). Por eso la campaña combina dar a conocer (semana 1) con un llamado directo a pedir en cada pieza. Los adultos mayores que ya consumen arándanos a diario son los más cercanos a **comprar de forma recurrente**: son el mejor público para los planes mensuales en la semana 4.
 
 ---
 
@@ -172,6 +202,7 @@ Con poco tiempo y sin pauta, **no hace falta usar todas**. El equipo base es:
 | | **Mar 8:** reel "De la finca a tu puerta" (cosecha → entrega) + publicación fija | IG / FB / TikTok | | |
 | | Mié 9: nota de prensa a medios locales | Prensa | | |
 | | Jue 10: carrusel "Cómo pedir en 3 pasos" | IG / FB | | |
+| | Jue 10: pieza "Pide por WhatsApp o llámanos" en letra grande, para adultos mayores | Facebook, WhatsApp | Con número visible | |
 | | Vie 11: historia con encuesta "¿Cómo te gustan los arándanos?" + enlace | IG | | |
 | | Sáb 12: degustación en 1–2 aliados (café o panadería) | Alianzas | Llevar QR con UTM del aliado | |
 | | Dom 13: recordatorio "Último día para Navidad: martes 15" | WhatsApp / IG | | |
@@ -183,13 +214,16 @@ Con poco tiempo y sin pauta, **no hace falta usar todas**. El equipo base es:
 | | Publicaciones de microcreadores | Creadores | | |
 | | Primeras entregas reales (16 y 17 dic) → pedir reseña y foto al cliente | WhatsApp / Google | Al día siguiente de entregar | |
 | | Receta destacada de fin de año (de la biblioteca) | IG / sitio | | |
+| | Carrusel "5 ideas de lonchera y merienda con arándanos" (cortados por la mitad para los más pequeños) | IG / FB | Familias | |
+| | Mensaje para hijos: "Regálale a tus papás fruta de la finca, llega a su puerta" | WhatsApp, FB | Adultos mayores | |
+| | Tarjetas con QR en 3–5 consultorios de nutrición o geriatría, parroquias y clubes del adulto mayor | Alianzas | | |
 | **3 · 22–28 dic: "Para cerrar el año"** | **Mar 22:** "Último día para recibir el 30 de diciembre" | WhatsApp, IG | | |
 | | Reel de clientes reales (con permiso) o "unboxing" | IG / FB | | |
 | | Entregas del 23 dic → reseñas | Google | | |
 | | Pausa de publicaciones el 24 y 25 (saludo de Navidad programado) | Todos | | |
 | | Artículo propio "Cómo conservar arándanos frescos por más tiempo" | Sitio / IG | Pendiente de `KEYWORDS.md` | |
 | **4 · 29 dic – 3 ene: "Año nuevo, buenos hábitos"** | Mensaje "Empieza enero con fruta de la finca: entregas desde el 6 de enero" | WhatsApp, IG | | |
-| | Presentar los planes mensuales a quienes ya compraron | WhatsApp | `/planes-mensuales` | |
+| | Presentar los planes mensuales a quienes ya compraron (empezar por adultos mayores que compran cada semana) | WhatsApp / llamada | `/planes-mensuales` | |
 | | Artículo "Ideas de desayuno con arándanos" (sin promesas de salud) | Sitio / IG | | |
 | | **Dom 3 ene:** cierre, conteo de resultados y decisión de qué sigue | Interno | Ver sección 7 | |
 

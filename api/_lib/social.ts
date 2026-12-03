@@ -45,7 +45,7 @@ export async function esAdmin(req: any): Promise<boolean> {
 
 // ---------- IA ----------
 
-const SYSTEM_PROMPT = `Eres el copywriter senior de Fresh Pick Fruits.
+export const SYSTEM_PROMPT = `Eres el copywriter senior de Fresh Pick Fruits.
 Marca: arándanos premium de alta montaña (Vereda Santa Bárbara, Guasca, Cundinamarca, Colombia, más de 2.800 m.s.n.m.).
 Tono: cercano, optimista, natural, ligeramente juguetón y sensorial. Nunca corporativo ni frío. Español de Colombia.
 Máximo 2-3 emojis por pieza y solo si aportan. No inventes datos, cifras ni beneficios médicos que el contenido no diga. Incluye siempre #FreshPickFruits en los hashtags.
@@ -112,7 +112,7 @@ export function ajustarX(copy: string): string {
   return t;
 }
 
-export async function generarPiezas(input: { tipo: string; title: string; excerpt?: string; url: string }): Promise<Piezas> {
+export async function generarPiezas(input: { tipo: string; title: string; excerpt?: string; url: string }, systemPrompt = SYSTEM_PROMPT): Promise<Piezas> {
   const key = geminiKey();
   if (!key) throw new Error('Falta GEMINI_API_KEY en Vercel');
   const ai = new GoogleGenAI({ apiKey: key });
@@ -124,7 +124,7 @@ export async function generarPiezas(input: { tipo: string; title: string; excerp
     try {
       const r = await ai.models.generateContent({
         model, contents,
-        config: { systemInstruction: SYSTEM_PROMPT, temperature: 0.8, responseMimeType: 'application/json', responseJsonSchema: SCHEMA },
+        config: { systemInstruction: systemPrompt, temperature: 0.8, responseMimeType: 'application/json', responseJsonSchema: SCHEMA },
       });
       if (!r.text) throw new Error('Respuesta vacía');
       const piezas = validarPiezas(JSON.parse(r.text));

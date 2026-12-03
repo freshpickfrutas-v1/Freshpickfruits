@@ -122,9 +122,9 @@ Etapa: la mayoría está en **conocimiento** (no sabe que la marca existe). Por 
 | **Prensa local y comunitaria** | Historia de una finca de Guasca que vende directo en Bogotá. | Nota de prensa a medios locales de Cundinamarca y Bogotá, emisoras comunitarias, boletines de barrio. | Medio |
 | **Ferias y mercados de Navidad** (opcional) | Prueba en persona y venta de regalos. | Stand con degustación y QR al sitio. | Alto |
 
-**Oferta de lanzamiento (sin gastar en pauta):** se recomienda **domicilio gratis en el primer pedido** (cuesta $7.000 por pedido nuevo: unos $280.000 si se cumplen los 40). El sitio no tiene hoy cupones automáticos, así que hay dos opciones: (a) aplicarlo a mano en `/admin` antes de confirmar el pago para pedidos por WhatsApp, o (b) pedir un ajuste en el sitio (campo de código de descuento). Alternativa sin cambios: una mermelada o miel de regalo en el primer pedido de 1 kg o más.
+**Oferta de lanzamiento (sin gastar en pauta):** la regla del sitio es que **no hay domicilio gratis** ($7.000 siempre, `src/lib/pricing.ts`). Por eso la oferta recomendada es **un regalo en el primer pedido de 1 kg o más** (mermelada o miel de la finca), que se agrega a mano al alistar. No requiere cambios en el sitio ni en el cobro.
 
-**Referidos:** "Comparte con un vecino: si pide, tu próximo domicilio es gratis." Se controla con el campo "¿Cómo nos conociste?" → "Recomendación" y el nombre de quien recomendó en las notas.
+**Referidos:** "Comparte con un vecino: si pide, tu próximo pedido lleva un regalo de la finca." Se controla con el campo "¿Cómo nos conociste?" → "Recomendación" y el nombre de quien recomendó en las notas.
 
 ---
 
@@ -137,7 +137,8 @@ Hay **gran variedad de fotos y videos reales** de la finca. Esto es la principal
 | **Pomelli** (Google Labs) | Darle la URL `www.freshpickfruits.com` para que arme el "ADN de marca" (colores, tono, logo) y genere publicaciones y piezas de campaña **a partir de nuestras fotos reales**. Ideal para las piezas de la sección 6: banner, carrusel "Cómo pedir", recordatorios de fecha límite y canasta de regalo. Revisar cada texto con la lista "Lo que NO se dice". |
 | **Gemini** | Variaciones de textos (5 versiones de cada mensaje de WhatsApp o pie de foto), guiones de reels de 30–45 s, adaptar textos a inglés si hace falta, y respuestas rápidas a preguntas de clientes. |
 | **NotebookLM** | Cargar este documento, `PROYECTO.md`, `docs/KEYWORDS.md` y la lista de precios. Sirve como "manual de la campaña" que el equipo consulta ("¿hasta cuándo se puede pedir para Navidad?", "¿qué no podemos decir?") y para crear un resumen en audio para quien atiende WhatsApp y entregas. |
-| **Instagram** (y Meta Business Suite) | Programar reels, historias y publicaciones de las 4 semanas de una vez; usar "Collab" con aliados y creadores; enlace con UTM en la bio. |
+| **Instinct** | Ya envía el video diario por correo y el sitio lo publica solo en la página, Facebook e Instagram (`api/cron/video-diario.ts`). **Durante la campaña cada video cierra automáticamente con el eslogan** y cuenta en GA4 como `lanzamiento-2026`. Tarea extra: pedirle a Instinct videos con los temas de la semana (familias, adultos mayores, regalos). |
+| **Instagram / Facebook** (Meta Business Suite) | Canal de publicación. Las publicaciones de campaña salen desde Admin → Redes; Meta Business Suite queda para historias, respuestas automáticas por palabra clave ("precio", "domicilio", "pedido" → enlace y WhatsApp) y "Collab" con aliados. |
 | **Banco de fotos y videos** | Organizar una carpeta por tema antes del 7 dic: *cosecha*, *finca/paisaje*, *empaque*, *estuches*, *canasta de regalo*, *entrega en Bogotá*, *recetas*. Elegir de ahí las 8–10 fotos para la Ficha de Google (solo fotos reales, no generadas). |
 
 Regla para todo lo generado con IA: puede ayudar a diseñar y redactar, pero **no reemplaza fotos del producto** (la fruta que se ve debe ser la nuestra) y todo texto pasa por la revisión de afirmaciones de la sección 3.
@@ -184,6 +185,39 @@ Con poco tiempo y sin pauta, **no hace falta usar todas**. El equipo base es:
 | Responsable de campaña (dueño) | Revisión del lunes, aprobar piezas, alianzas y creadores |
 | Contenido | Gemini + Pomelli + edición de reels + programación |
 | Atención (WhatsApp) | Mensajes, estados, pedidos de reseña, registrar en el pedido cómo nos conoció |
+
+### Lo que ya está automatizado
+
+| Qué | Cómo funciona | Qué hace la persona |
+|---|---|---|
+| **Publicación de campaña diaria** | Cada mañana (con la tarea del video diario) **Gemini** escribe la publicación del día para Instagram, Facebook y X según el calendario: lunes familias, martes adultos mayores, miércoles frescura de la finca, jueves cómo pedir, viernes regalos, sábado recetas, domingo recordatorio. Calcula sola la fecha límite vigente y "si pides hoy, llega el…". Aplica las reglas de "Lo que NO se dice". Usa una foto real de `public/campana/fotos.json` según el tema del día. Código: `api/_lib/campana.ts`. | Revisar y pulsar **Aprobar y publicar** en Admin → Redes (2 min). X se publica a mano con el botón "Abrir en X". |
+| **Video diario con eslogan** | Instinct → Gmail → sitio → Facebook e Instagram, ahora con el cierre "Arándanos Premium de Sabor Intenso. Pide en freshpickfruits.com" y UTM de la campaña. | Nada. |
+| **Informe del lunes** | Cada lunes llega un correo con pedidos, ventas, clientes nuevos y que repiten, pedidos por canal y avance hacia la meta de 40, más un resumen y 2 acciones sugeridas por Gemini. Código: `api/_lib/informe.ts`. | Leerlo (5 min) y pegarlo como fuente nueva en NotebookLM. |
+| **Botones manuales** | En Admin → Redes: "Preparar la de hoy" y "Enviar informe ahora". | Solo si se quiere adelantar. |
+
+Para activar todo hace falta: (1) fusionar estos cambios a `main`; (2) que ya existan en Vercel `GEMINI_API_KEY`, `META_PAGE_TOKEN`, `META_PAGE_ID`, `META_IG_USER_ID`, `RESEND_API_KEY` y `EMAIL_FROM` (las usa el sitio hoy); (3) opcional: `INFORME_EMAILS` con los correos que reciben el informe (separados por coma); (4) **subir las fotos reales** a `public/campana/` y listarlas en `public/campana/fotos.json`:
+
+```json
+[
+  { "archivo": "/campana/cosecha-01.jpg", "tema": "cosecha", "descripcion": "manos cosechando arándanos en la finca" },
+  { "archivo": "/campana/lonchera-01.jpg", "tema": "lonchera", "descripcion": "lonchera con arándanos y sándwich" }
+]
+```
+
+Temas que usa el calendario: `cosecha`, `finca`, `empaque`, `estuches`, `canasta`, `entrega`, `recetas`, `lonchera`. Formato JPG (lo exige Instagram), horizontal o cuadrado, menos de 8 MB. Sin fotos, la publicación sale solo en Facebook.
+
+### Nuevo reparto de tareas por herramienta
+
+| Herramienta | Automático | Manual (por semana) |
+|---|---|---|
+| **Gemini** | Publicación diaria de campaña, textos del video diario, resumen del informe del lunes. | Gem con las reglas de la campaña para: guiones de reels, respuestas a mensajes difíciles, textos para aliados y prensa. |
+| **Instinct** | Video diario a la página y redes con el eslogan. | Pedirle los temas de la semana según el público (lonchera, abuelos, regalo). |
+| **Pomelli** | — (no tiene conexión automática) | En **una sola sesión el lunes**: carrusel de la semana, historias de fecha límite y piezas para WhatsApp y aliados. Lo bueno que salga se guarda en `public/campana/` para que la publicación diaria lo use. |
+| **NotebookLM** | — (no tiene conexión automática) | Cuaderno de la campaña: este plan + cada informe del lunes. Cada lunes: **resumen en audio** para el equipo (5 min de escucha) y preguntas como "¿qué canal trae más adultos mayores?". También sirve para preparar respuestas frecuentes de WhatsApp. |
+| **Meta Business Suite** | Respuestas automáticas por palabra clave en Instagram y Facebook. | Historias diarias y "Collab" con aliados. |
+| **WhatsApp Business** | Mensaje de bienvenida y de ausencia con el enlace y la fecha límite. | Respuestas rápidas guardadas; pedidos de reseña. |
+
+Con esto el trabajo semanal baja a: **lunes 1–1,5 h** (leer informe, NotebookLM, sesión de Pomelli, subir fotos) + **2 min diarios** para aprobar la publicación.
 
 ---
 
@@ -307,7 +341,7 @@ No hay dinero en anuncios; el gasto real es producto y tiempo:
 
 | Rubro | Estimado |
 |---|---|
-| Domicilio gratis en primer pedido (40 × $7.000) | $280.000 |
+| Regalo en primer pedido de 1 kg+ (≈ 20 × mermelada o miel, a costo) | $150.000 – $250.000 |
 | Producto para microcreadores (5–8 × estuche de 500 g + extra) | $200.000 – $350.000 |
 | Degustaciones en aliados (2–4 jornadas) | $150.000 – $250.000 |
 | Tarjetas con QR impresas (500) | $80.000 – $150.000 |
@@ -333,6 +367,6 @@ No hay dinero en anuncios; el gasto real es producto y tiempo:
 
 1. **Hoy:** confirmar la meta (40) contra la capacidad de poscosecha y el cupo de entrega por día.
 2. **Antes del 7 dic:** pago en línea probado en producción, Ficha de Google publicada, banner en el sitio, pixel de Meta.
-3. **Decidir:** oferta de lanzamiento (domicilio gratis o regalo) y si se abren los martes 22 y 29 dic.
+3. **Decidir:** oferta de lanzamiento (regalo en el primer pedido) y si se abren los martes 22 y 29 dic.
 4. **Aprobar:** los textos de WhatsApp y el reel de lanzamiento.
 5. **8 de diciembre:** lanzar.

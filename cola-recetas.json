@@ -543,7 +543,8 @@
     "titulo": "Parfait de Arándanos, Kumis y Avena",
     "categoria": "desayunos",
     "modo": "automatico",
-    "estado": "pendiente"
+    "estado": "publicado",
+    "fechaPublicacion": "2026-12-02"
   },
   {
     "orden": 61,

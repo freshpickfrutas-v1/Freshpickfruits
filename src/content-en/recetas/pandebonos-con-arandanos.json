@@ -1,0 +1,42 @@
+{
+  "title": "Blueberry Pandebonos",
+  "excerpt": "Enjoy freshly baked Colombian pandebonos with a sweet and juicy touch of Fresh Pick blueberries. The perfect combination of cheese and fruit for your afternoon snack.",
+  "imageAlt": "Golden, fluffy Colombian pandebonos with visible Fresh Pick blueberries in the dough, served on a wooden board.",
+  "ingredients": [
+    {
+      "text": "1 cup cassava starch"
+    },
+    {
+      "text": "1.5 cups grated queso costeño (Colombian Costeño cheese)"
+    },
+    {
+      "text": "3 tablespoons precooked corn flour"
+    },
+    {
+      "text": "1 egg"
+    },
+    {
+      "text": "1 tablespoon softened butter"
+    },
+    {
+      "text": "1/2 cup Fresh Pick blueberries",
+      "freshPick": true
+    },
+    {
+      "text": "2 tablespoons milk (if needed for the dough)"
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 200 °C (400 °F) and prepare a baking sheet with parchment paper or a little grease.",
+    "In a large bowl, mix the cassava starch, precooked corn flour, and grated queso costeño until the dry ingredients are combined.",
+    "Add the egg and butter. Knead firmly with your hands for 5 minutes until you get a smooth, compact dough that does not stick to your fingers (if it feels too dry, add the milk little by little).",
+    "Add the whole Fresh Pick blueberries and gently distribute them into the dough to keep them intact. These high-mountain berries grown in Guasca will add a burst of juiciness when baked.",
+    "Divide the dough into 8 equal portions, roll into balls, and press gently in the center with your thumb to give them their traditional shape.",
+    "Place the pandebonos on the sheet, leaving space between them, and bake for 18 to 20 minutes, until golden brown and fluffy. Serve hot."
+  ],
+  "tips": [
+    "Preserve the freshness of your Fresh Pick blueberries by keeping them refrigerated in their original packaging, and wash them only right before adding them to the dough to protect their natural bloom.",
+    "If you prefer a less salty flavor, you can replace half of the queso costeño with finely ground hard queso campesino (Colombian campesino cheese)."
+  ],
+  "imagenCredit": "Illustrative AI-generated image"
+}

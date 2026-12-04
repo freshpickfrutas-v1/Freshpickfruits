@@ -1,0 +1,58 @@
+{
+  "slug": "pandebonos-con-arandanos",
+  "title": "Pandebonos con Arándanos",
+  "excerpt": "Disfruta de unos pandebonos colombianos recién horneados con un toque dulce y jugoso de arándanos Fresh Pick. La combinación perfecta de queso y fruta para tus onces.",
+  "imageAlt": "Pandebonos colombianos dorados y esponjosos con arándanos Fresh Pick visibles en la masa, servidos sobre una tabla de madera.",
+  "category": "snacks-meriendas",
+  "extraCategories": [
+    "desayunos",
+    "postres-saludables"
+  ],
+  "prepMinutes": 15,
+  "cookMinutes": 20,
+  "difficulty": "Fácil",
+  "servings": 8,
+  "ingredients": [
+    {
+      "text": "1 taza de almidón de yuca"
+    },
+    {
+      "text": "1.5 tazas de queso costeño rallado"
+    },
+    {
+      "text": "3 cucharadas de harina de maíz precocida"
+    },
+    {
+      "text": "1 huevo"
+    },
+    {
+      "text": "1 cucharada de mantequilla blanda"
+    },
+    {
+      "text": "1/2 taza de arándanos Fresh Pick",
+      "freshPick": true
+    },
+    {
+      "text": "2 cucharadas de leche (si es necesario para la masa)"
+    }
+  ],
+  "steps": [
+    "Precalienta el horno a 200 °C (400 °F) y prepara una bandeja para hornear con papel parafina o un poco de grasa.",
+    "En un tazón amplio, mezcla el almidón de yuca, la harina de maíz precocida y el queso costeño rallado hasta que los secos estén integrados.",
+    "Añade el huevo y la mantequilla. Amasa firmemente con las manos durante 5 minutos hasta obtener una masa suave y compacta que no se pegue a los dedos (si la notas muy seca, agrega la leche poco a poco).",
+    "Agrega los arándanos Fresh Pick enteros y distribúyelos con suavidad en la masa para mantenerlos intactos. Estos frutos de alta montaña cultivados en Guasca aportarán una explosión de jugosidad al hornearse.",
+    "Divide la masa en 8 porciones iguales, forma bolitas y hazles una pequeña presión en el centro con el dedo pulgar para darles la forma tradicional.",
+    "Ubica los pandebonos en la bandeja guardando espacio entre ellos y hornea durante 18 a 20 minutos, hasta que se vean dorados y esponjosos. Sirve bien calientes."
+  ],
+  "tips": [
+    "Conserva la frescura de tus arándanos Fresh Pick dejándolos en la nevera en su empaque original y lávalos únicamente justo antes de agregarlos a la masa para proteger su pruina natural.",
+    "Si prefieres un sabor menos salado, puedes sustituir la mitad del queso costeño por queso campesino duro bien molido."
+  ],
+  "date": "2026-12-04",
+  "publicadoEn": "2026-12-04T21:46:08.706Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/pandebonos-con-arandanos.jpg"
+}

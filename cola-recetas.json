@@ -552,7 +552,8 @@
     "titulo": "Panna Cotta de Arándanos",
     "categoria": "postres-saludables",
     "modo": "automatico",
-    "estado": "pendiente"
+    "estado": "publicado",
+    "fechaPublicacion": "2026-12-03"
   },
   {
     "orden": 62,

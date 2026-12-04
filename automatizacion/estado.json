@@ -65,7 +65,10 @@
     "https://pubmed.ncbi.nlm.nih.gov/43089332/",
     "https://pubmed.ncbi.nlm.nih.gov/43103281/",
     "https://pubmed.ncbi.nlm.nih.gov/43110624/",
-    "https://pubmed.ncbi.nlm.nih.gov/43127167/"
+    "https://pubmed.ncbi.nlm.nih.gov/43127167/",
+    "https://pubmed.ncbi.nlm.nih.gov/43109627/",
+    "https://pubmed.ncbi.nlm.nih.gov/43126031/",
+    "https://www.sciencedaily.com/releases/2026/01/260127112125.htm"
   ],
   "historial": [
     {
@@ -714,6 +717,24 @@
       "fecha": "2026-12-03",
       "tipo": "video",
       "slug": "j20sxlKISsA",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-04",
+      "tipo": "receta",
+      "slug": "pandebonos-con-arandanos",
+      "modo": "automatico"
+    },
+    {
+      "fecha": "2026-12-04",
+      "tipo": "noticia",
+      "slug": "extracto-de-arandanos-como-conservante-natural-en-albondigas-refrigeradas",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-04",
+      "tipo": "noticia",
+      "slug": "los-arandanos-y-la-salud-cardiometabolica-segun-la-ciencia",
       "modo": "revision"
     }
   ]

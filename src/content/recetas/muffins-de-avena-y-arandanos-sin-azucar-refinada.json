@@ -1,0 +1,70 @@
+{
+  "slug": "muffins-de-avena-y-arandanos-sin-azucar-refinada",
+  "title": "Muffins de Avena y Arándanos sin Azúcar Refinada",
+  "excerpt": "Muffins esponjosos de avena con explosión de arándanos frescos, perfectos para un desayuno lleno de sabor casero sin necesidad de azúcar refinada.",
+  "imageAlt": "Muffins dorados de avena en pirotines sobre una rejilla, rellenos y decorados con jugosos arándanos enteros.",
+  "category": "desayunos",
+  "extraCategories": [
+    "postres-saludables",
+    "snacks-meriendas"
+  ],
+  "prepMinutes": 15,
+  "cookMinutes": 22,
+  "restMinutes": 10,
+  "difficulty": "Fácil",
+  "servings": 6,
+  "ingredients": [
+    {
+      "text": "1 1/2 tazas de harina de avena"
+    },
+    {
+      "text": "1 taza de arándanos Fresh Pick",
+      "freshPick": true
+    },
+    {
+      "text": "2 huevos"
+    },
+    {
+      "text": "1/2 taza de yogur natural"
+    },
+    {
+      "text": "1/4 taza de miel de abejas"
+    },
+    {
+      "text": "2 cucharadas de aceite de coco derretido"
+    },
+    {
+      "text": "1 cucharadita de polvo de hornear"
+    },
+    {
+      "text": "1/2 cucharadita de canela en polvo"
+    },
+    {
+      "text": "1 cucharadita de esencia de vainilla"
+    },
+    {
+      "text": "1 pizca de sal"
+    }
+  ],
+  "steps": [
+    "Precalienta el horno a 180 °C (350 °F) y alista un molde para 6 muffins con capacitillos de papel o ligeramente engrasado.",
+    "En un tazón grande, mezcla los ingredientes secos: la harina de avena, el polvo de hornear, la canela en polvo y la pizca de sal.",
+    "En otro recipiente, bate los huevos junto con el yogur natural, el aceite de coco, la esencia de vainilla y la miel de abejas. Usamos la mitad del endulzante habitual porque los arándanos Fresh Pick tienen más azúcar natural.",
+    "Vierte la mezcla líquida sobre los ingredientes secos e integra suavemente con una espátula de cocina hasta obtener una masa homogénea.",
+    "Espolvorea una cucharadita de harina de avena sobre los arándanos Fresh Pick, cultivados en las altas montañas de Guasca, e incorpóralos con cuidado a la mezcla guardando unos pocos para colocar en la superficie.",
+    "Reparte la masa en los moldes llenando tres cuartas partes de cada cavidad, acomoda los arándanos reservados encima y hornea durante 20 a 22 minutos hasta que al insertar un palillo salga limpio.",
+    "Retira del horno, deja reposar los muffins 10 minutos en el molde antes de desmoldar y sirve templados."
+  ],
+  "tips": [
+    "Como los arándanos Fresh Pick nacen en las altas montañas de Guasca y alcanzan entre 13° y 15° Brix de dulzor natural, reducen considerablemente la necesidad de miel u otros endulzantes en tus recetas horneadas.",
+    "Pasar los arándanos por harina de avena antes de agregarlos a la masa evita que se vayan al fondo del molde al hornear, logrando que queden distribuidos de manera uniforme.",
+    "Si te sobran muffins, guárdalos en un recipiente hermético dentro de la nevera por 4 días o congélalos individualmente para calentarlos 3 minutos en el horno tostador a la hora del desayuno."
+  ],
+  "date": "2026-12-05",
+  "publicadoEn": "2026-12-05T21:39:53.432Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/muffins-de-avena-y-arandanos-sin-azucar-refinada.jpg"
+}

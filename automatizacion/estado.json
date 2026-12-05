@@ -736,6 +736,18 @@
       "tipo": "noticia",
       "slug": "los-arandanos-y-la-salud-cardiometabolica-segun-la-ciencia",
       "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-05",
+      "tipo": "receta",
+      "slug": "muffins-de-avena-y-arandanos-sin-azucar-refinada",
+      "modo": "automatico"
+    },
+    {
+      "fecha": "2026-12-05",
+      "tipo": "video",
+      "slug": "xK9p7fuMGs8",
+      "modo": "revision"
     }
   ]
 }

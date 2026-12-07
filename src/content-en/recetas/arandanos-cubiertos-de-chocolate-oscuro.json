@@ -1,0 +1,33 @@
+{
+  "title": "Dark Chocolate Covered Blueberries",
+  "excerpt": "Enjoy crunchy dark chocolate bites filled with juicy Fresh Pick blueberries. An easy, delicious homemade dessert to satisfy your sweet craving.",
+  "imageAlt": "Bites of fresh blueberries covered in fine crunchy dark chocolate served on a white plate.",
+  "ingredients": [
+    {
+      "text": "1 cup Fresh Pick blueberries",
+      "freshPick": true
+    },
+    {
+      "text": "100 g dark chocolate 70% cocoa in pieces"
+    },
+    {
+      "text": "1 teaspoon coconut oil"
+    },
+    {
+      "text": "1 pinch flaked sea salt (optional)"
+    }
+  ],
+  "steps": [
+    "Gently wash the Fresh Pick blueberries and dry them thoroughly with paper towels; it is essential that they are completely dry so the chocolate adheres perfectly.",
+    "Melt the dark chocolate along with the coconut oil in a double boiler or in the microwave in 30-second intervals, stirring until you reach a smooth texture.",
+    "Our Fresh Pick blueberries are grown in the high mountains of Guasca at over 2,800 meters above sea level, and their natural sweetness of 13° to 15° Brix creates the perfect contrast with the bitterness of cocoa without the need for additional sweeteners.",
+    "Dip the blueberries into the melted chocolate and, using a fork, remove them forming small clusters or individual pieces onto a tray lined with parchment paper.",
+    "Sprinkle a pinch of flaked sea salt over the bites before the chocolate hardens to enhance the flavors.",
+    "Place the tray in the refrigerator for 20 minutes until the chocolate coating is firm and crunchy."
+  ],
+  "tips": [
+    "Store these bites in an airtight container in the refrigerator for up to 5 days; the chilled texture of the fruit with the crunchy chocolate is irresistible.",
+    "We care for each blueberry plant with spring water irrigation to preserve the fruit's natural bloom, which helps the chocolate adhere better and keeps the fruit fresh."
+  ],
+  "imagenCredit": "Illustrative AI-generated image"
+}

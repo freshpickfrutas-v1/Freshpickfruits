@@ -1,0 +1,50 @@
+{
+  "slug": "arandanos-cubiertos-de-chocolate-oscuro",
+  "title": "Arándanos Cubiertos de Chocolate Oscuro",
+  "excerpt": "Disfruta de unos crocantes bocados de chocolate oscuro rellenos de jugosos arándanos Fresh Pick. Un postre casero, fácil y delicioso para calmar el antojo dulce.",
+  "imageAlt": "Bocados de arándanos frescos cubiertos de fino chocolate oscuro crocante servidos en un plato blanco.",
+  "category": "postres-saludables",
+  "extraCategories": [
+    "snacks-meriendas",
+    "preparaciones-conservas"
+  ],
+  "prepMinutes": 10,
+  "cookMinutes": 5,
+  "restMinutes": 20,
+  "difficulty": "Fácil",
+  "servings": 4,
+  "ingredients": [
+    {
+      "text": "1 taza de arándanos Fresh Pick",
+      "freshPick": true
+    },
+    {
+      "text": "100 g de chocolate oscuro 70% cacao en trozos"
+    },
+    {
+      "text": "1 cucharadita de aceite de coco"
+    },
+    {
+      "text": "1 pizca de sal marina en hojuelas (opcional)"
+    }
+  ],
+  "steps": [
+    "Lava suavemente los arándanos Fresh Pick y sécalos muy bien con papel absorbente; es fundamental que estén totalmente secos para que el chocolate se adhiera perfectamente.",
+    "Derrite el chocolate oscuro junto con el aceite de coco a baño María o en el microondas en tandas de 30 segundos, mezclando hasta lograr una textura fluida.",
+    "Nuestros arándanos Fresh Pick son cultivados en la alta montaña de Guasca a más de 2.800 m.s.n.m., y su dulzor natural de 13° a 15° Brix crea el contraste perfecto con la amargura del cacao sin necesidad de endulzantes adicionales.",
+    "Sumerge los arándanos en el chocolate derretido y, con ayuda de un tenedor, sácalos formando pequeños grupitos o individuales sobre una bandeja con papel mantequilla.",
+    "Espolvorea una pizca de sal marina en hojuelas sobre los bocados antes de que el chocolate se endurezca para realzar los sabores.",
+    "Lleva la bandeja a la nevera durante 20 minutos hasta que la cobertura de chocolate esté firme y crujiente."
+  ],
+  "tips": [
+    "Guarda estos bocaditos en un recipiente hermético dentro de la nevera hasta por 5 días; la textura helada de la fruta con el chocolate crujiente es irresistible.",
+    "Cuidamos cada planta de arándano con riego de agua de manantial para conservar la pruina natural de la fruta, la cual ayuda a que el chocolate se fije mejor y la fruta se mantenga fresca."
+  ],
+  "date": "2026-12-06",
+  "publicadoEn": "2026-12-06T21:35:25.677Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/arandanos-cubiertos-de-chocolate-oscuro.jpg"
+}

@@ -9,6 +9,9 @@
   "readMinutes": 4,
   "author": "Equipo Fresh Pick",
   "imageAlt": "Arándanos frescos y equipo de laboratorio de investigación científica",
+  "video": {
+    "src": "/videos/2026-12-07-nanoparticulas-arandanos.mp4"
+  },
   "blocks": [
     {
       "type": "h2",

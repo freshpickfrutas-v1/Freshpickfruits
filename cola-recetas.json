@@ -561,7 +561,8 @@
     "titulo": "Pandebonos con Arándanos",
     "categoria": "snacks-meriendas",
     "modo": "automatico",
-    "estado": "pendiente"
+    "estado": "publicado",
+    "fechaPublicacion": "2026-12-04"
   },
   {
     "orden": 63,
@@ -569,7 +570,8 @@
     "titulo": "Muffins de Avena y Arándanos sin Azúcar Refinada",
     "categoria": "desayunos",
     "modo": "automatico",
-    "estado": "pendiente"
+    "estado": "publicado",
+    "fechaPublicacion": "2026-12-05"
   },
   {
     "orden": 64,
@@ -577,7 +579,8 @@
     "titulo": "Arándanos Cubiertos de Chocolate Oscuro",
     "categoria": "postres-saludables",
     "modo": "automatico",
-    "estado": "pendiente"
+    "estado": "publicado",
+    "fechaPublicacion": "2026-12-06"
   },
   {
     "orden": 65,

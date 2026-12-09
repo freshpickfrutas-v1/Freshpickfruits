@@ -68,7 +68,9 @@
     "https://pubmed.ncbi.nlm.nih.gov/43127167/",
     "https://pubmed.ncbi.nlm.nih.gov/43109627/",
     "https://pubmed.ncbi.nlm.nih.gov/43126031/",
-    "https://www.sciencedaily.com/releases/2026/01/260127112125.htm"
+    "https://www.sciencedaily.com/releases/2026/01/260127112125.htm",
+    "https://pubmed.ncbi.nlm.nih.gov/43151760/",
+    "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html"
   ],
   "historial": [
     {
@@ -771,6 +773,30 @@
       "fecha": "2026-12-07",
       "tipo": "video",
       "slug": "YVE0fl5sO6U",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-08",
+      "tipo": "receta",
+      "slug": "batido-post-entreno-de-arandanos",
+      "modo": "automatico"
+    },
+    {
+      "fecha": "2026-12-08",
+      "tipo": "noticia",
+      "slug": "genetica-del-arandano-el-secreto-molecular-de-su-firmeza",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-08",
+      "tipo": "noticia",
+      "slug": "un-estudio-asocia-el-consumo-de-arandanos-con-un-mayor-flujo-sanguineo-cerebral",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-08",
+      "tipo": "video",
+      "slug": "4jQZbGstVlE",
       "modo": "revision"
     }
   ]

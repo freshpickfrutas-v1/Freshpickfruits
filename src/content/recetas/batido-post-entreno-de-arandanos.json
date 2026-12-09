@@ -1,0 +1,55 @@
+{
+  "slug": "batido-post-entreno-de-arandanos",
+  "title": "Batido Post-Entreno de Arándanos y Yogur Griego",
+  "excerpt": "Un batido espeso y cremoso que combina el yogur griego con el dulzor natural de nuestros arándanos de alta montaña. Una opción deliciosa y refrescante para recargar energía.",
+  "imageAlt": "Vaso transparente con batido espeso de arándanos y yogur griego, decorado con arándanos enteros encima",
+  "category": "smoothies-batidos",
+  "extraCategories": [
+    "desayunos",
+    "snacks-meriendas"
+  ],
+  "prepMinutes": 5,
+  "cookMinutes": 0,
+  "difficulty": "Fácil",
+  "servings": 1,
+  "ingredients": [
+    {
+      "text": "1 taza de arándanos Fresh Pick",
+      "freshPick": true
+    },
+    {
+      "text": "1/2 taza de yogur griego natural sin azúcar"
+    },
+    {
+      "text": "1/2 taza de leche de almendras o leche de tu preferencia"
+    },
+    {
+      "text": "1/2 cucharada de miel de abejas"
+    },
+    {
+      "text": "1 cucharada de semillas de chía"
+    },
+    {
+      "text": "1/2 taza de hielo en cubitos"
+    }
+  ],
+  "steps": [
+    "Vierte la leche de almendras y el yogur griego en el vaso de la licuadora para crear una base líquida y cremosa.",
+    "Añade los arándanos Fresh Pick, cosechados a mano en la Vereda Santa Bárbara en Guasca a más de 2.800 m.s.n.m., que aportan su color vibrante y frescura de alta montaña.",
+    "Agrega 1/2 cucharada de miel. Usamos la mitad del endulzante habitual porque los arándanos Fresh Pick tienen más azúcar natural.",
+    "Incorpora las semillas de chía y el hielo en cubitos.",
+    "Licúa a velocidad alta durante 1 o 2 minutos hasta obtener una mezcla suave, cremosa y homogénea.",
+    "Sirve de inmediato en tu vaso favorito y disfruta bien frío después de tu actividad del día."
+  ],
+  "tips": [
+    "Nuestras plantas de arándano en Guasca producen frutos con un dulzor natural de 13° a 15° Brix, lo que te permite reducir o prescindir por completo de los endulzantes añadidos en tus recetas.",
+    "Si prefieres una textura aún más cremosa tipo 'smoothie bowl', congela los arándanos Fresh Pick un par de horas antes de licuarlos."
+  ],
+  "date": "2026-12-08",
+  "publicadoEn": "2026-12-09T00:27:43.842Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/batido-post-entreno-de-arandanos.jpg"
+}

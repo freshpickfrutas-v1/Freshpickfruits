@@ -1,0 +1,37 @@
+{
+  "title": "Blueberry and Spearmint Herbal Tea",
+  "excerpt": "A comforting hot blueberry and fresh spearmint herbal tea, perfect for any time of day with the natural sweetness of the Colombian countryside.",
+  "imageAlt": "Glass mug with hot blueberry herbal tea of a deep purple color and fresh spearmint leaves",
+  "ingredients": [
+    {
+      "text": "1 cup Fresh Pick blueberries",
+      "freshPick": true
+    },
+    {
+      "text": "1/2 cup fresh spearmint leaves"
+    },
+    {
+      "text": "4 cups water"
+    },
+    {
+      "text": "1 tablespoon honey or grated panela (unrefined whole cane sugar)"
+    },
+    {
+      "text": "1 teaspoon lemon juice"
+    }
+  ],
+  "steps": [
+    "Bring the 4 cups of water to medium-high heat in a medium saucepan until it comes to a boil.",
+    "Add the Fresh Pick blueberries to the saucepan and press them lightly with a wooden spoon so they release their beautiful purple hue and all their juice.",
+    "Lower the heat to low and let cook gently for 5 minutes so the water absorbs the essence of the fruit.",
+    "Add the honey and mix well. We use half the usual sweetener because Fresh Pick blueberries have higher natural sugar content.",
+    "Turn off the heat, add the fresh spearmint leaves along with the drops of lemon juice, and cover the saucepan.",
+    "Let the infusion steep covered for 3 minutes so the spearmint releases its aroma without turning bitter.",
+    "Strain the infusion when serving into warm mugs, leaving a few blueberries at the bottom and garnishing with a fresh sprig of spearmint."
+  ],
+  "tips": [
+    "Grown in the high mountains of Guasca at over 2,800 meters above sea level, Fresh Pick blueberries reach between 13° and 15° Brix of natural sweetness, allowing you to prepare delicious drinks using half the usual sweetener.",
+    "To keep your blueberries in perfect condition at home, store them in the refrigerator in their original packaging and wash them only right before using them."
+  ],
+  "imagenCredit": "Illustrative AI-generated image"
+}

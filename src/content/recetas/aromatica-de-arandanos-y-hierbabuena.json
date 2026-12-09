@@ -1,0 +1,53 @@
+{
+  "slug": "aromatica-de-arandanos-y-hierbabuena",
+  "title": "Aromática de Arándanos y Hierbabuena",
+  "excerpt": "Una reconfortante aromática caliente de arándanos y hierbabuena fresca, perfecta para cualquier momento del día con el dulzor natural del campo colombiano.",
+  "imageAlt": "Taza de cristal con aromática caliente de arándanos de color morado intenso y hojas frescas de hierbabuena",
+  "category": "bebidas-refrescos",
+  "extraCategories": [
+    "snacks-meriendas"
+  ],
+  "prepMinutes": 5,
+  "cookMinutes": 10,
+  "restMinutes": 3,
+  "difficulty": "Fácil",
+  "servings": 4,
+  "ingredients": [
+    {
+      "text": "1 taza de arándanos Fresh Pick",
+      "freshPick": true
+    },
+    {
+      "text": "1/2 taza de hojas de hierbabuena fresca"
+    },
+    {
+      "text": "4 tazas de agua"
+    },
+    {
+      "text": "1 cucharada de miel de abejas o panela rallada"
+    },
+    {
+      "text": "1 cucharadita de jugo de limón"
+    }
+  ],
+  "steps": [
+    "Lleva las 4 tazas de agua a fuego medio-alto en una olla mediana hasta que comience a hervir.",
+    "Añade los arándanos Fresh Pick a la olla y presiónalos ligeramente con una cuchara de madera para que liberen su hermoso tono morado y todo su jugo.",
+    "Baja la llama a fuego lento y deja cocinar suavemente durante 5 minutos para que el agua absorba la esencia de la fruta.",
+    "Incorpora la miel de abejas y mezcla bien. Usamos la mitad del endulzante habitual porque los arándanos Fresh Pick tienen más azúcar natural.",
+    "Apaga el fuego, agrega las hojas de hierbabuena fresca junto con las gotas de jugo de limón y tapa la olla.",
+    "Deja reposar la infusión tapada durante 3 minutos para que la hierbabuena libere su aroma sin amargar.",
+    "Cuela la preparación al servir en pocillos o mugs calientes, dejando unos cuantos arándanos al fondo y decorando con una ramita fresca de hierbabuena."
+  ],
+  "tips": [
+    "Cultivados en la alta montaña de Guasca a más de 2.800 m.s.n.m., los arándanos Fresh Pick alcanzan entre 13° y 15° Brix de dulzor natural, lo que te permite preparar bebidas deliciosas usando la mitad del endulzante habitual.",
+    "Para conservar tus arándanos en perfecto estado en casa, guárdalos en la nevera dentro de su empaque original y lávalos únicamente justo antes de usarlos."
+  ],
+  "date": "2026-12-07",
+  "publicadoEn": "2026-12-08T03:17:20.809Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/aromatica-de-arandanos-y-hierbabuena.jpg"
+}

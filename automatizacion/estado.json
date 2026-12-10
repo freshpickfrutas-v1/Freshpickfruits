@@ -70,7 +70,8 @@
     "https://pubmed.ncbi.nlm.nih.gov/43126031/",
     "https://www.sciencedaily.com/releases/2026/01/260127112125.htm",
     "https://pubmed.ncbi.nlm.nih.gov/43151760/",
-    "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html"
+    "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+    "https://www.eurekalert.org/news-releases/1114193"
   ],
   "historial": [
     {
@@ -797,6 +798,18 @@
       "fecha": "2026-12-08",
       "tipo": "video",
       "slug": "4jQZbGstVlE",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-09",
+      "tipo": "receta",
+      "slug": "bruschettas-de-arandanos-y-ricotta",
+      "modo": "automatico"
+    },
+    {
+      "fecha": "2026-12-09",
+      "tipo": "video",
+      "slug": "1Y-2Nucg9FM",
       "modo": "revision"
     }
   ]

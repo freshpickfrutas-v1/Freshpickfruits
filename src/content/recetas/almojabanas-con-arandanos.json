@@ -1,0 +1,63 @@
+{
+  "slug": "almojabanas-con-arandanos",
+  "title": "Almojábanas con Arándanos",
+  "excerpt": "Disfruta de las tradicionales almojábanas colombianas repletas de jugosos arándanos Fresh Pick. Una combinación irresistible de queso derretido y dulzor natural de la alta montaña.",
+  "imageAlt": "Almojábanas doradas recién horneadas con arándanos integrados en la masa sobre una tabla de madera.",
+  "category": "desayunos",
+  "extraCategories": [
+    "snacks-meriendas"
+  ],
+  "prepMinutes": 15,
+  "cookMinutes": 20,
+  "difficulty": "Intermedio",
+  "servings": 6,
+  "ingredients": [
+    {
+      "text": "1 taza de cuajada fresca rallada"
+    },
+    {
+      "text": "1/2 taza de harina de maíz precocida"
+    },
+    {
+      "text": "2 cucharadas de almidón de yuca"
+    },
+    {
+      "text": "1 huevo"
+    },
+    {
+      "text": "1 cucharada de mantequilla blanda"
+    },
+    {
+      "text": "1 cucharada de panela molida"
+    },
+    {
+      "text": "1/2 cucharadita de polvo de hornear"
+    },
+    {
+      "text": "1 pizca de sal"
+    },
+    {
+      "text": "1 taza de arándanos Fresh Pick",
+      "freshPick": true
+    }
+  ],
+  "steps": [
+    "Precalentar el horno a 200°C (390°F) y engrasar ligeramente una bandeja para hornear.",
+    "En un tazón grande, integrar la cuajada rallada, la harina de maíz precocida, el almidón de yuca, el polvo de hornear y la pizca de sal.",
+    "Incorporar el huevo, la mantequilla y la panela molida. Usamos la mitad del endulzante habitual porque los arándanos Fresh Pick tienen más azúcar natural y aportan el equilibrio perfecto de dulzor a la masa.",
+    "Macerar suavemente la mitad de los arándanos Fresh Pick para liberar sus jugos e integrarlos a la masa junto con los arándanos enteros restantes. Estos arándanos de alta montaña, cultivados en Guasca, llenarán de color y frescura el interior del panecillo.",
+    "Amasar con delicadeza hasta obtener una textura suave y moldeable. Formar 6 bolitas del mismo tamaño y aplanarlas ligeramente en la bandeja.",
+    "Hornear de 18 a 20 minutos o hasta que las almojábanas estén doradas por fuera y esponjosas por dentro. Servir calientes para disfrutar del queso fundido con los arándanos jugosos."
+  ],
+  "tips": [
+    "Como los arándanos Fresh Pick son más dulces por su origen de alta montaña, no necesitas añadir azúcar extra a la mezcla de cuajada.",
+    "Si te quedan almojábanas horneadas, guárdalas en un recipiente hermético y caliéntalas unos minutos en el horno o freidora de aire para devolverles su exterior crujiente."
+  ],
+  "date": "2026-12-11",
+  "publicadoEn": "2026-12-11T06:53:54.820Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/almojabanas-con-arandanos.jpg"
+}

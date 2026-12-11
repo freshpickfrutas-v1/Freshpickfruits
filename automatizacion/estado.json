@@ -71,7 +71,9 @@
     "https://www.sciencedaily.com/releases/2026/01/260127112125.htm",
     "https://pubmed.ncbi.nlm.nih.gov/43151760/",
     "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-    "https://www.eurekalert.org/news-releases/1114193"
+    "https://www.eurekalert.org/news-releases/1114193",
+    "https://pubmed.ncbi.nlm.nih.gov/43161697/",
+    "https://pubmed.ncbi.nlm.nih.gov/43166358/"
   ],
   "historial": [
     {
@@ -810,6 +812,18 @@
       "fecha": "2026-12-09",
       "tipo": "video",
       "slug": "1Y-2Nucg9FM",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-11",
+      "tipo": "receta",
+      "slug": "almojabanas-con-arandanos",
+      "modo": "automatico"
+    },
+    {
+      "fecha": "2026-12-11",
+      "tipo": "video",
+      "slug": "aDv6angUf4c",
       "modo": "revision"
     }
   ]

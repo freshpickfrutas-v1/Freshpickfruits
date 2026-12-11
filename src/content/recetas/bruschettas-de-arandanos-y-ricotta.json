@@ -1,0 +1,61 @@
+{
+  "slug": "bruschettas-de-arandanos-y-ricotta",
+  "title": "Bruschettas de Arándanos y Ricotta",
+  "excerpt": "Deliciosas bruschettas de pan rústico con crema de ricotta y arándanos tibios glaseados en balsámico. Una entrada fresca y elegante perfecta para compartir.",
+  "imageAlt": "Bruschettas de pan tostado con queso ricotta cremoso, arándanos glaseados y hojas de albahaca fresca",
+  "category": "ensaladas-platos-frescos",
+  "extraCategories": [
+    "snacks-meriendas",
+    "desayunos"
+  ],
+  "prepMinutes": 10,
+  "cookMinutes": 8,
+  "difficulty": "Fácil",
+  "servings": 4,
+  "ingredients": [
+    {
+      "text": "1 baguette o pan rústico, cortado en rodajas"
+    },
+    {
+      "text": "1 taza de arándanos Fresh Pick",
+      "freshPick": true
+    },
+    {
+      "text": "1 taza de queso ricotta fresco"
+    },
+    {
+      "text": "1 cucharada de aceite de oliva"
+    },
+    {
+      "text": "1 cucharada de vinagre balsámico"
+    },
+    {
+      "text": "1 cucharadita de miel de abejas"
+    },
+    {
+      "text": "1 pizca de sal y pimienta negra recién molida"
+    },
+    {
+      "text": "Unas hojas de albahaca fresca"
+    }
+  ],
+  "steps": [
+    "Pincela las rodajas de pan rústico con un poco de aceite de oliva y tuéstalas en una sartén a fuego medio durante 3 minutos por lado hasta que estén bien doradas.",
+    "En una sartén pequeña, cocina los arándanos Fresh Pick con el vinagre balsámico y 1 cucharadita de miel a fuego medio-bajo durante 3 minutos, presionando suavemente algunos frutos para liberar su jugo. Usamos la mitad del endulzante habitual porque los arándanos Fresh Pick tienen más azúcar natural.",
+    "En un tazón pequeño, bate el queso ricotta con una pizca de sal y pimienta negra molida hasta obtener una textura suave y cremosa.",
+    "Unta una capa generosa de la mezcla de ricotta sobre cada rodaja de pan tostado.",
+    "Sirve encima los arándanos tibios con su reducción de balsámico. Estos frutos de alta montaña cultivados en Guasca aportan una frescura única que contrasta perfecto con la ricotta.",
+    "Decora las bruschettas con hojas de albahaca fresca picada y sirve inmediatamente."
+  ],
+  "tips": [
+    "Como las plantas de arándanos Fresh Pick crecen en condiciones ideales de alta montaña y producen frutos con un dulzor natural de 13° a 15° Brix, puedes usar la mitad del endulzante en tus preparaciones tibias o maceradas.",
+    "Para mantener tus arándanos en óptimas condiciones, guárdalos en el cajón de verduras de la nevera en su empaque original sin lavarlos; lávalos con agua fría únicamente justo antes de armar tus bruschettas."
+  ],
+  "date": "2026-12-09",
+  "publicadoEn": "2026-12-10T04:50:09.250Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/bruschettas-de-arandanos-y-ricotta.jpg"
+}

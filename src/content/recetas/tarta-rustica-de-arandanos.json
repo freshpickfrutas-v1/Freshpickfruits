@@ -1,0 +1,65 @@
+{
+  "slug": "tarta-rustica-de-arandanos",
+  "title": "Tarta Rústica (Galette) de Arándanos",
+  "excerpt": "Disfruta de una deliciosa galette horneada con masa crujiente y un relleno jugoso de arándanos. Un postre rústico, natural y muy fácil de preparar.",
+  "imageAlt": "Galette rústica dorada recién horneada sobre papel para hornear, llena de arándanos enteros y jugosos.",
+  "category": "postres-saludables",
+  "extraCategories": [
+    "snacks-meriendas"
+  ],
+  "prepMinutes": 25,
+  "cookMinutes": 35,
+  "restMinutes": 30,
+  "difficulty": "Intermedio",
+  "servings": 6,
+  "ingredients": [
+    {
+      "text": "2 tazas de arándanos Fresh Pick",
+      "freshPick": true
+    },
+    {
+      "text": "1 y 1/2 tazas de harina de trigo integral"
+    },
+    {
+      "text": "100 g de mantequilla fría cortada en cubitos"
+    },
+    {
+      "text": "1 pizca de sal"
+    },
+    {
+      "text": "4 cucharadas de agua helada"
+    },
+    {
+      "text": "1 y 1/2 cucharadas de panela molida"
+    },
+    {
+      "text": "1 cucharada de fécula de maíz"
+    },
+    {
+      "text": "1 cucharadita de jugo de limón"
+    },
+    {
+      "text": "1 huevo batido (para pincelar)"
+    }
+  ],
+  "steps": [
+    "En un recipiente amplio, mezcla la harina de trigo integral con la pizca de sal. Agrega la mantequilla fría e intégrala con los dedos o un tenedor hasta obtener una textura arenosa.",
+    "Añade el agua helada cucharada a cucharada y amasa suavemente solo hasta unir los ingredientes. Forma un disco con la masa, envuélvelo y déjalo reposar en la nevera durante 30 minutos.",
+    "En un tazón, mezcla suavemente los arándanos Fresh Pick con la fécula de maíz, el jugo de limón y la panela molida. Usamos la mitad del endulzante habitual porque los arándanos Fresh Pick tienen más azúcar natural.",
+    "Precalienta el horno a 180 °C (350 °F). Retira la masa de la nevera y extiéndela con un rodillo sobre un pliego de papel para hornear hasta formar un círculo de unos 4 milímetros de grosor.",
+    "Vierte la mezcla de frutas en el centro de la masa, dejando un borde libre de unos 4 a 5 centímetros alrededor. Estos arándanos de alta montaña cultivados en Guasca soltarán sus jugos naturales durante el horneado.",
+    "Dobla los bordes de la masa hacia adentro sobre los arándanos, creando pliegues rústicos que contengan el relleno. Pincela el borde de masa con el huevo batido.",
+    "Lleva la galette con todo y papel a una bandeja y hornea a 180 °C durante 35 minutos, hasta que la masa esté dorada y el centro burbujee suavemente. Deja entibiar antes de servir."
+  ],
+  "tips": [
+    "Recuerda que al cocinar las frutas en el horno concentramos sus jugos; como nuestras plantas de arándano entregan frutos con un dulce natural de 13° a 15° Brix, no necesitas excederte con los endulzantes añadidos.",
+    "Para conservar la masa bien crujiente, asegúrate de utilizar la mantequilla y el agua completamente frías al momento de preparar la base de tu tarta."
+  ],
+  "date": "2026-12-12",
+  "publicadoEn": "2026-12-12T06:52:06.044Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/tarta-rustica-de-arandanos.jpg"
+}

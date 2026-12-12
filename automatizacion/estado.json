@@ -73,7 +73,9 @@
     "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
     "https://www.eurekalert.org/news-releases/1114193",
     "https://pubmed.ncbi.nlm.nih.gov/43161697/",
-    "https://pubmed.ncbi.nlm.nih.gov/43166358/"
+    "https://pubmed.ncbi.nlm.nih.gov/43166358/",
+    "https://pubmed.ncbi.nlm.nih.gov/43172050/",
+    "https://pubmed.ncbi.nlm.nih.gov/43167595/"
   ],
   "historial": [
     {
@@ -824,6 +826,24 @@
       "fecha": "2026-12-11",
       "tipo": "video",
       "slug": "aDv6angUf4c",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-12",
+      "tipo": "receta",
+      "slug": "tarta-rustica-de-arandanos",
+      "modo": "automatico"
+    },
+    {
+      "fecha": "2026-12-12",
+      "tipo": "noticia",
+      "slug": "descodificando-la-genetica-del-arandano-el-pangenoma-de-las-enzimas-ugt",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-12",
+      "tipo": "video",
+      "slug": "Z162Nt7RQjM",
       "modo": "revision"
     }
   ]

@@ -1,0 +1,110 @@
+{
+  "slug": "descodificando-la-genetica-del-arandano-el-pangenoma-de-las-enzimas-ugt",
+  "title": "Descodificando la genética del arándano: el pangenoma de las enzimas UGT",
+  "metaDescription": "Un estudio genómico en 23 cultivares de arándanos revela cómo las enzimas UGT influyen en los flavonoides y la calidad del fruto. Conoce los detalles.",
+  "excerpt": "Investigadores analizaron el pangenoma de la familia de enzimas UGT en 23 cultivares de arándano azul, descubriendo miles de genes clave para la maduración y calidad del fruto.",
+  "category": "nutricion-ciencia",
+  "date": "2026-12-12",
+  "publicadoEn": "2026-12-12T06:52:58.451Z",
+  "readMinutes": 4,
+  "author": "Equipo Fresh Pick",
+  "imageAlt": "Arándanos frescos en la planta mostrando la pulpa y detalles de su desarrollo natural.",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Introducción: la arquitectura genética detrás de los arándanos"
+    },
+    {
+      "type": "p",
+      "text": "El arándano azul (Vaccinium corymbosum) es una de las frutas más apreciadas por su perfil sensorial y sus componentes nutricionales. Entre estos compuestos destacan los antocianos y flavonoles, metabolitos especializados responsables de sus tonalidades distintivas y sus propiedades biológicas. Sin embargo, la maquinaria molecular encargada de modificar y estabilizar estos compuestos ha permanecido durante mucho tiempo envuelta en interrogantes genéticos."
+    },
+    {
+      "type": "p",
+      "text": "Las enzimas UDP-glicosiltransferasas, conocidas popularmente en el ámbito científico como UGT, desempeñan un papel central en este proceso al transferir azúcares a los metabolitos secundarios del fruto. Comprender la diversidad y distribución de estas enzimas a través de diferentes variedades cultivadas resulta esencial para descifrar cómo la genética moldea la composición organoléptica y funcional del fruto a lo largo de las cosechas."
+    },
+    {
+      "type": "h2",
+      "text": "Qué dice la fuente: un pangenoma de 23 cultivares de arándano"
+    },
+    {
+      "type": "p",
+      "text": "Un estudio reciente publicado en BMC Genomics abordó esta brecha de conocimiento mediante la construcción del primer pangenoma de la superfamilia de genes UGT en arándanos. La investigación analizó la información genética de 23 cultivares de arándano azul (highbush), logrando un mapa genómico considerablemente más completo que las referencias anteriores."
+    },
+    {
+      "type": "p",
+      "text": "Anteriormente, el catálogo de genes UGT para esta especie se limitaba a 361 miembros catalogados a partir de un único cultivar de referencia denominado 'Draper'. Con la nueva aproximación pangenómica, los investigadores identificaron un total de 11.696 genes VcUGT organizados en 662 grupos ortólogos (OGGs), demostrando que la estructura genómica del arándano es sumamente abierta y diversa."
+    },
+    {
+      "type": "p",
+      "text": "Entre los principales hallazgos destacados por los autores de la investigación se encuentran los siguientes:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Fracción genómica: El pangenoma se compone de un núcleo compacto de 106 OGGs (que concentra el 57.5% de todas las copias génicas) y una fracción dispensable plástica de 556 OGGs, de los cuales 328 son específicos de cultivares determinados.",
+        "Expansión génica: La subfamilia G (UGT85) mostró una expansión de 18 veces en comparación con la planta modelo Arabidopsis (lo que equivale a aproximadamente 4.5 veces por equivalente haploide en su genoma autotetraploide).",
+        "Contracción de clados: A la par de la expansión de UGT85, los investigadores observaron una contracción recíproca en clados génicos vinculados al estrés y a los esteroles.",
+        "Presión de selección: Los análisis de Ka/Ks y la caja PSPG indicaron la presencia de una selección purificadora constante en el núcleo catalítico de las enzimas, mientras que los pangenes afectados por variaciones estructurales mostraron una mayor divergencia de paralogos por selección relajada.",
+        "Diferencias regionales: Se identificaron 15 grupos ortólogos con sesgo entre cultivares de tipo 'northern' y 'southern', todos ellos confinados a la fracción dispensable del genoma."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Como precisión metodológica, el equipo científico identificó dos modelos génicos SNAP de longitud extrema que fueron clasificados como sospechosos o fusionados, por lo cual fueron excluidos de las interpretaciones mecanicistas hasta que se realice su validación a nivel de transcrito."
+    },
+    {
+      "type": "h2",
+      "text": "Contexto: de un solo genoma al análisis pangenómico"
+    },
+    {
+      "type": "p",
+      "text": "El estudio de la genética vegetal ha evolucionado rápidamente. En años pasados, depender de la secuencia de una sola variedad (como el cultivar 'Draper') ofrecía una visión limitada del potencial de la especie. La adopción de la pangenómica permite capturar la variación genómica total que existe entre diversas líneas de una misma planta."
+    },
+    {
+      "type": "p",
+      "text": "En el caso del arándano azul, saber que la familia UGT contiene componentes 'núcleo' conservados junto con elementos 'dispensables' específicos de cada cultivar ayuda a explicar por qué ciertas variedades presentan matices de sabor o perfiles de antocianinas sutilmente distintos. Asimismo, las discrepancias encontradas entre los cultivares del norte y del sur marcan un hito en la comprensión de las adaptaciones genéticas locales."
+    },
+    {
+      "type": "h2",
+      "text": "Qué significa para ti: aplicación práctica en la agronomía"
+    },
+    {
+      "type": "p",
+      "text": "Aunque se trata de un hallazgo de biología molecular profunda, los resultados tienen implicaciones directas para el futuro del cultivo de arándanos. La identificación de loci específicos asociados con variaciones estructurales abre la puerta a programas de mejoramiento genético asistido por marcadores."
+    },
+    {
+      "type": "p",
+      "text": "Esto significa que los agrónomos e investigadores podrán seleccionar de forma más precisa plantas que expresen perfiles óptimos de metabolitos especializados, mejorando la consistencia y la calidad natural de las bayas que llegan al consumidor sin recurrir a modificaciones genéticas artificiales."
+    },
+    {
+      "type": "h2",
+      "text": "Conclusión: ciencia para comprender la complejidad de la fruta"
+    },
+    {
+      "type": "p",
+      "text": "La caracterización del pangenoma de las enzimas UGT ofrece un marco riguroso para entender los mecanismos genéticos que dictan la riqueza del arándano azul. Al mapear tanto la base genómica común como las variantes únicas de cada cultivar, la ciencia sienta las bases para futuros desarrollos agrícolas más precisos."
+    },
+    {
+      "type": "p",
+      "text": "En Fresh Pick nos apasiona seguir de cerca los avances científicos que permiten valorar el trabajo de la tierra y la complejidad botánica de las plantas de arándano."
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Structural variation and pan-genome dynamics shape the UDP-glycosyltransferase repertoire in highbush blueberry.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167595/",
+      "medio": "PubMed · BMC genomics",
+      "idioma": "en"
+    }
+  ],
+  "relatedRecipes": [
+    "compota-de-arandanos-casera",
+    "jugo-natural-de-arandanos",
+    "smoothie-bowl-de-arandanos"
+  ],
+  "estado": "publicado",
+  "modo": "revision",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/descodificando-la-genetica-del-arandano-el-pangenoma-de-las-enzimas-ugt.jpg"
+}

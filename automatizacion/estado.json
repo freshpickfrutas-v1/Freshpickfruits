@@ -75,7 +75,8 @@
     "https://pubmed.ncbi.nlm.nih.gov/43161697/",
     "https://pubmed.ncbi.nlm.nih.gov/43166358/",
     "https://pubmed.ncbi.nlm.nih.gov/43172050/",
-    "https://pubmed.ncbi.nlm.nih.gov/43167595/"
+    "https://pubmed.ncbi.nlm.nih.gov/43167595/",
+    "https://pubmed.ncbi.nlm.nih.gov/43174953/"
   ],
   "historial": [
     {
@@ -844,6 +845,18 @@
       "fecha": "2026-12-12",
       "tipo": "video",
       "slug": "Z162Nt7RQjM",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-13",
+      "tipo": "receta",
+      "slug": "smoothie-de-arandanos-para-ninos",
+      "modo": "automatico"
+    },
+    {
+      "fecha": "2026-12-13",
+      "tipo": "video",
+      "slug": "9nRICteFCVg",
       "modo": "revision"
     }
   ]

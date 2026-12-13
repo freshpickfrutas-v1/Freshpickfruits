@@ -624,7 +624,8 @@
     "titulo": "Tarta Rústica (Galette) de Arándanos",
     "categoria": "postres-saludables",
     "modo": "automatico",
-    "estado": "pendiente"
+    "estado": "publicado",
+    "fechaPublicacion": "2026-12-12"
   },
   {
     "orden": 70,
@@ -632,7 +633,9 @@
     "titulo": "Arándanos Encurtidos (Pickles Dulces)",
     "categoria": "preparaciones-conservas",
     "modo": "automatico",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "intentos": 1,
+    "ultimoError": "usa otras frutas como ingrediente: manzana"
   },
   {
     "orden": 71,

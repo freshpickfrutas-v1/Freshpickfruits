@@ -76,7 +76,10 @@
     "https://pubmed.ncbi.nlm.nih.gov/43166358/",
     "https://pubmed.ncbi.nlm.nih.gov/43172050/",
     "https://pubmed.ncbi.nlm.nih.gov/43167595/",
-    "https://pubmed.ncbi.nlm.nih.gov/43174953/"
+    "https://pubmed.ncbi.nlm.nih.gov/43174953/",
+    "https://pubmed.ncbi.nlm.nih.gov/43177682/",
+    "https://pubmed.ncbi.nlm.nih.gov/43177524/",
+    "https://pubmed.ncbi.nlm.nih.gov/43177672/"
   ],
   "historial": [
     {
@@ -857,6 +860,30 @@
       "fecha": "2026-12-13",
       "tipo": "video",
       "slug": "9nRICteFCVg",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-13",
+      "tipo": "receta",
+      "slug": "wrap-dulce-de-arandanos-y-mani",
+      "modo": "automatico"
+    },
+    {
+      "fecha": "2026-12-13",
+      "tipo": "noticia",
+      "slug": "peliculas-a-base-de-residuos-de-arandanos-para-su-conservacion",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-13",
+      "tipo": "noticia",
+      "slug": "recubrimiento-de-moringa-y-quitosano-para-conservar-la-calidad-de-los-arandanos",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-13",
+      "tipo": "video",
+      "slug": "wHqQHh8EyIg",
       "modo": "revision"
     }
   ]

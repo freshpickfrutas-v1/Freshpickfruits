@@ -634,7 +634,7 @@
     "categoria": "preparaciones-conservas",
     "modo": "automatico",
     "estado": "pendiente",
-    "intentos": 1,
+    "intentos": 2,
     "ultimoError": "usa otras frutas como ingrediente: manzana"
   },
   {

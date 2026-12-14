@@ -1,0 +1,55 @@
+{
+  "slug": "wrap-dulce-de-arandanos-y-mani",
+  "title": "Wrap Dulce de Arándanos y Mantequilla de Maní",
+  "excerpt": "Disfruta un snack rápido y lleno de sabor combinando la cremosidad de la mantequilla de maní con el dulzor natural de nuestros arándanos entibiados. ¡Ideal para recargar energía!",
+  "imageAlt": "Wrap integral tostado relleno de mantequilla de maní y arándanos entibiados, cortado por la mitad sobre una tabla de madera.",
+  "category": "snacks-meriendas",
+  "extraCategories": [
+    "desayunos",
+    "postres-saludables"
+  ],
+  "prepMinutes": 5,
+  "cookMinutes": 5,
+  "difficulty": "Fácil",
+  "servings": 2,
+  "ingredients": [
+    {
+      "text": "1 taza de arándanos Fresh Pick",
+      "freshPick": true
+    },
+    {
+      "text": "2 tortillas integrales grandes"
+    },
+    {
+      "text": "3 cucharadas de mantequilla de maní natural"
+    },
+    {
+      "text": "1/2 cucharadita de miel o panela en polvo"
+    },
+    {
+      "text": "1/4 cucharadita de canela en polvo"
+    },
+    {
+      "text": "1 cucharadita de semillas de chía (opcional)"
+    }
+  ],
+  "steps": [
+    "Coloca la mitad de los arándanos Fresh Pick en una sartén pequeña a fuego bajo durante 3 minutos, presionando suavemente con un tenedor para que suelten su jugo.",
+    "Añade la miel y la canela a los arándanos tibios. Usamos la mitad del endulzante habitual porque los arándanos Fresh Pick tienen más azúcar natural. Mezcla bien y retira del fuego.",
+    "Extiende las tortillas integrales sobre una superficie limpia y unta una capa uniforme de mantequilla de maní en el centro de cada una.",
+    "Distribuye la compota tibia de arándanos sobre la mantequilla de maní y agrega el resto de los arándanos Fresh Pick enteros y frescos, cultivados con tanto esmero en las montañas de Guasca.",
+    "Espolvorea las semillas de chía si las deseas usar, dobla los bordes laterales de la tortilla hacia adentro y enrolla firmemente para cerrar el wrap.",
+    "Dora los wraps en una sartén antiadherente a fuego medio durante 1 a 2 minutos por lado hasta que estén dorados y crujientes. Corta al sesgo y sirve inmediatamente."
+  ],
+  "tips": [
+    "Nuestras plantas de arándano crecen en la alta montaña a más de 2.800 m.s.n.m., lo que les otorga entre 13° y 15° Brix de dulzor natural; por eso, al entibiar o cocinar la fruta para rellenos, puedes reducir la miel o azúcar a la mitad sin perder sabor.",
+    "Para llevar el wrap al trabajo o de excursión, dóralo en la sartén, déjalo enfriar un minuto y envuélvelo en papel de cocina o aluminio para que conserve su textura crocante."
+  ],
+  "date": "2026-12-13",
+  "publicadoEn": "2026-12-14T04:45:08.392Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/wrap-dulce-de-arandanos-y-mani.jpg"
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Blueberry Smoothie for Kids (No Added Sugar)",
+  "excerpt": "A creamy, fresh, and delicious smoothie for the little ones, 100% naturally sweetened thanks to Fresh Pick blueberries.",
+  "imageAlt": "Two glasses of creamy blueberry smoothie with a paper straw and fresh blueberries on top on a wooden table.",
+  "ingredients": [
+    {
+      "text": "1.5 cups Fresh Pick blueberries",
+      "freshPick": true
+    },
+    {
+      "text": "1 cup whole milk"
+    },
+    {
+      "text": "1/2 cup unsweetened plain yogurt"
+    },
+    {
+      "text": "1/2 teaspoon vanilla extract"
+    },
+    {
+      "text": "1/2 cup ice cubes"
+    }
+  ],
+  "steps": [
+    "Gently wash the Fresh Pick blueberries with cold water.",
+    "Add the whole milk, plain yogurt, vanilla, and Fresh Pick blueberries grown in the mountains of Guasca to the blender.",
+    "It is not necessary to add sugar or additional sweetener, as Fresh Pick blueberries have a natural sweetness of 13° to 15° Brix that gives the drink the ideal touch.",
+    "Add the ice cubes and blend on high speed for 1 to 2 minutes until a smooth and homogeneous texture is obtained.",
+    "Serve immediately in your kids' favorite glasses and garnish the top with a couple of whole blueberries."
+  ],
+  "tips": [
+    "We take advantage of the natural sweetness (13° to 15° Brix) of Fresh Pick blueberries to achieve a delicious flavor without using added sugars or syrups.",
+    "To make the smoothie even creamier like a milkshake, freeze the Fresh Pick blueberries beforehand for two hours and skip the ice cubes."
+  ],
+  "imagenCredit": "Illustrative AI-generated image"
+}

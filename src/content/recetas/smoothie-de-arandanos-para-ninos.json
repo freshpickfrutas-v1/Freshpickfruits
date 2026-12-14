@@ -1,0 +1,51 @@
+{
+  "slug": "smoothie-de-arandanos-para-ninos",
+  "title": "Smoothie de Arándanos para Niños (Sin Azúcar Añadida)",
+  "excerpt": "Un batido cremoso, fresco y delicioso para los más pequeños, endulzado 100% de forma natural gracias a los arándanos Fresh Pick.",
+  "imageAlt": "Dos vasos de smoothie cremoso de arándanos con un pitillo de papel y arándanos frescos encima sobre una mesa de madera.",
+  "category": "smoothies-batidos",
+  "extraCategories": [
+    "desayunos",
+    "snacks-meriendas"
+  ],
+  "prepMinutes": 5,
+  "cookMinutes": 0,
+  "difficulty": "Fácil",
+  "servings": 2,
+  "ingredients": [
+    {
+      "text": "1.5 tazas de arándanos Fresh Pick",
+      "freshPick": true
+    },
+    {
+      "text": "1 taza de leche entera"
+    },
+    {
+      "text": "1/2 taza de yogur natural sin azúcar"
+    },
+    {
+      "text": "1/2 cucharadita de extracto de vainilla"
+    },
+    {
+      "text": "1/2 taza de cubos de hielo"
+    }
+  ],
+  "steps": [
+    "Lava suavemente los arándanos Fresh Pick con agua fría.",
+    "Agrega a la licuadora la leche entera, el yogur natural, la vainilla y los arándanos Fresh Pick cultivados en las montañas de Guasca.",
+    "No es necesario agregar azúcar ni endulzante adicional, ya que los arándanos Fresh Pick cuentan con un dulzor natural de 13° a 15° Brix que le da el toque ideal a la bebida.",
+    "Añade los cubos de hielo y licúa a velocidad alta durante 1 a 2 minutos hasta obtener una textura suave y homogénea.",
+    "Sirve de inmediato en los vasos favoritos de tus niños y decora la superficie con un par de arándanos enteros."
+  ],
+  "tips": [
+    "Aprovechamos el dulzor natural (13° a 15° Brix) de los arándanos Fresh Pick para lograr un sabor riquísimo sin utilizar azúcares ni jarabes añadidos.",
+    "Para que el smoothie quede aún más cremoso tipo malteada, congela los arándanos Fresh Pick previamente durante dos horas y omite los cubos de hielo."
+  ],
+  "date": "2026-12-13",
+  "publicadoEn": "2026-12-13T05:28:01.714Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/smoothie-de-arandanos-para-ninos.jpg"
+}

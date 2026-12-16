@@ -79,7 +79,9 @@
     "https://pubmed.ncbi.nlm.nih.gov/43174953/",
     "https://pubmed.ncbi.nlm.nih.gov/43177682/",
     "https://pubmed.ncbi.nlm.nih.gov/43177524/",
-    "https://pubmed.ncbi.nlm.nih.gov/43177672/"
+    "https://pubmed.ncbi.nlm.nih.gov/43177672/",
+    "https://pubmed.ncbi.nlm.nih.gov/43188394/",
+    "https://pubmed.ncbi.nlm.nih.gov/43187546/"
   ],
   "historial": [
     {
@@ -890,6 +892,24 @@
       "fecha": "2026-12-15",
       "tipo": "video",
       "slug": "z7dcS6rA090",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-16",
+      "tipo": "receta",
+      "slug": "agua-de-panela-fria-con-arandanos",
+      "modo": "automatico"
+    },
+    {
+      "fecha": "2026-12-16",
+      "tipo": "noticia",
+      "slug": "empaques-biodegradables-con-mentol-una-alternativa-para-conservar-arandanos",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-16",
+      "tipo": "noticia",
+      "slug": "luz-led-verde-tecnologia-para-preservar-la-calidad-de-los-arandanos",
       "modo": "revision"
     }
   ]

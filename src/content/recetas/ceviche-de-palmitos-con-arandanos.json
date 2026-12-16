@@ -1,0 +1,65 @@
+{
+  "slug": "ceviche-de-palmitos-con-arandanos",
+  "title": "Ceviche de Palmitos con Arándanos",
+  "excerpt": "Un ceviche vegetariano fresco y colorido que combina palmitos suaves, aguacate cremoso y la dulzura natural de los arándanos Fresh Pick en un marinado cítrico irresistible.",
+  "imageAlt": "Cazón de madera con ceviche de palmitos, arándanos enteros, cebolla morada, maíz tierno y aguacate decorado con cilantro.",
+  "category": "ensaladas-platos-frescos",
+  "extraCategories": [
+    "snacks-meriendas",
+    "preparaciones-conservas"
+  ],
+  "prepMinutes": 15,
+  "cookMinutes": 0,
+  "restMinutes": 15,
+  "difficulty": "Fácil",
+  "servings": 4,
+  "ingredients": [
+    {
+      "text": "1 1/2 tazas de palmitos en conserva, escurridos y cortados en rodajas"
+    },
+    {
+      "text": "1 taza de arándanos Fresh Pick",
+      "freshPick": true
+    },
+    {
+      "text": "1/2 cebolla morada picada en plumas finas"
+    },
+    {
+      "text": "1 aguacate mediano cortado en cubos"
+    },
+    {
+      "text": "1/2 taza de maíz tierno cocido"
+    },
+    {
+      "text": "1/4 taza de cilantro fresco finamente picado"
+    },
+    {
+      "text": "1/4 taza de jugo de limón recién exprimido"
+    },
+    {
+      "text": "1/2 cucharadita de miel de abejas"
+    },
+    {
+      "text": "1 pizca de sal y pimienta al gusto"
+    }
+  ],
+  "steps": [
+    "En un tazón grande, coloca la cebolla morada picada en plumas y cúbrela con agua fría por 5 minutos para suavizar su sabor; luego escurre muy bien.",
+    "En un recipiente pequeño, machaca ligeramente un cuarto de taza de arándanos Fresh Pick e intégralos con el jugo de limón, la miel, la sal y la pimienta. Usamos la mitad del endulzante habitual porque los arándanos Fresh Pick tienen más azúcar natural.",
+    "En el tazón principal, mezcla los palmitos en rodajas, el maíz tierno y el resto de los arándanos Fresh Pick enteros. Nuestros arándanos de alta montaña cultivados en Guasca aportan una textura firme y un balance dulce irresistible.",
+    "Vierte el aderezo cítrico de arándanos sobre la mezcla de palmitos y revuelve con delicadeza para impregnar todos los sabores.",
+    "Incorpora los cubos de aguacate y el cilantro fresco picado, mezclando suavemente para mantener la textura entera del aguacate.",
+    "Deja reposar en la nevera durante 15 minutos para que el ceviche tome buen frío y sirve acompañado de chips de plátano o tostadas de maíz."
+  ],
+  "tips": [
+    "Gracias al dulzor natural de 13° a 15° Brix de los arándanos Fresh Pick, solo necesitas una pizca de miel para equilibrar la acidez del limón sin opacar el frescor del plato.",
+    "Para conservar intacta la capa natural de pruina y la frescura de tus arándanos en la nevera, guárdalos en su empaque original sin lavar y lávalos únicamente justo antes de preparar la receta."
+  ],
+  "date": "2026-12-16",
+  "publicadoEn": "2026-12-16T21:59:38.626Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/ceviche-de-palmitos-con-arandanos.jpg"
+}

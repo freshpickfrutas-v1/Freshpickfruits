@@ -911,6 +911,18 @@
       "tipo": "noticia",
       "slug": "luz-led-verde-tecnologia-para-preservar-la-calidad-de-los-arandanos",
       "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-16",
+      "tipo": "receta",
+      "slug": "ceviche-de-palmitos-con-arandanos",
+      "modo": "automatico"
+    },
+    {
+      "fecha": "2026-12-16",
+      "tipo": "video",
+      "slug": "N3Rtc03QBIE",
+      "modo": "revision"
     }
   ]
 }

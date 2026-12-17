@@ -1,0 +1,88 @@
+{
+  "title": "Biodegradable packaging with menthol: an alternative for preserving blueberries",
+  "metaDescription": "A study analyzes how biodegradable packaging with menthol and microfibers extends blueberry freshness and reduces fungal decay.",
+  "excerpt": "Researchers evaluated biodegradable packaging reinforced with banana microfibers and menthol, successfully extending blueberry shelf life compared to conventional plastic containers.",
+  "imageAlt": "Bioplastic packaging trays with fresh blueberries on a laboratory surface.",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Introduction: the search for sustainable packaging for fresh fruit"
+    },
+    {
+      "type": "p",
+      "text": "Currently, the food industry is moving toward a circular economy aiming to gradually replace single-use containers made from petroleum-derived polymers. Fresh and highly perishable fruits, such as blueberries, require packaging conditions that maintain their integrity and organoleptic quality throughout the transport and storage chain. However, traditional polyethylene terephthalate (PET) plastic packaging generates a significant volume of non-biodegradable waste."
+    },
+    {
+      "type": "p",
+      "text": "Facing this challenge, food science research explores the development of semi-rigid trays made from potentially biodegradable materials and incorporating active compounds of natural origin. The main purpose is to find packaging technologies that protect fruit quality, extend commercial shelf life, and reduce the proliferation of microorganisms such as molds and yeasts without relying exclusively on petrochemical inputs."
+    },
+    {
+      "type": "h2",
+      "text": "What the source says: active bioplastic technology with menthol and banana fiber"
+    },
+    {
+      "type": "p",
+      "text": "A study published in the Journal of Food Science evaluated the performance of semi-rigid trays composed of a blend of polylactic acid (PLA) and polybutylene adipate-co-terephthalate (PBAT) in an 85/15 ratio (weight/weight), reinforced with banana microfibers and added with 5% menthol as an active antimicrobial agent."
+    },
+    {
+      "type": "p",
+      "text": "In the experimental trial, active composite trays (with menthol) and inert composite trays (without menthol), both fitted with PLA lids, were compared against commercial micro-perforated and macro-perforated PET trays. Researchers evaluated the preservation of blueberry (Vaccinium corymbosum) and agraz (Andean blueberry, Vaccinium meridionale Swartz) fruits under refrigerated storage conditions at 4 °C followed by a stage at 12 °C."
+    },
+    {
+      "type": "p",
+      "text": "During monitoring, physicochemical properties, deterioration rate, and mold and yeast counts were evaluated. The main findings revealed that:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Active trays recorded the lowest final deterioration rate (between 15% and 19%), while the other configurations showed a final deterioration of 24% to 33%.",
+        "Final mold and yeast counts were lower in the active bioplastic packaging at the end of the storage period.",
+        "Deterioration kinetics were described using a mathematical Gompertz model (with an adjusted R² of 0.86 to 0.97), setting the shelf-life limit upon reaching 10% deterioration.",
+        "For blueberries, estimated shelf life in active trays reached 24 to 25 days, compared to 22 to 23 days observed in inert bioplastic trays and PET packaging.",
+        "For agraz, estimated shelf life increased significantly in active trays compared to macro-perforated PET trays, going from 17 to 22 days (p < 0.02)."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Likewise, the study indicated that future research needs to verify effective biodegradability, environmental performance under real conditions, and potential effects on the sensory properties of the packaged fruit."
+    },
+    {
+      "type": "h2",
+      "text": "Context: the importance of packaging in blueberry postharvest"
+    },
+    {
+      "type": "p",
+      "text": "Blueberry postharvest is a critical stage due to the fragility of their structure and their susceptibility to dehydration and phytopathogenic fungal attack. Historically, the use of rigid PET containers with perforations has been the commercial standard to allow fruit respiration and prevent excessive moisture accumulation."
+    },
+    {
+      "type": "p",
+      "text": "The inclusion of compostable polymers and agro-industrial waste—such as banana fiber—along with volatile antimicrobials of plant origin represents an advance in active packaging design. These technologies not only provide physical protection, but also actively intervene by slowing down biological decomposition processes during marketing."
+    },
+    {
+      "type": "h2",
+      "text": "What it means for you: applications in managing perishable fruit"
+    },
+    {
+      "type": "p",
+      "text": "For consumers and retailers, advances in active biodegradable packaging offer a clear perspective on the future of fresh fruit storage. The ability to extend fruit shelf life reduces commercial losses and promotes efficient resource utilization."
+    },
+    {
+      "type": "p",
+      "text": "Although these trays are currently in the study phase and require additional verification at an industrial scale, they demonstrate that integrating materials science and natural compounds helps maintain berry quality for a longer time."
+    },
+    {
+      "type": "h2",
+      "text": "Conclusion: innovation for natural preservation"
+    },
+    {
+      "type": "p",
+      "text": "Bioplastic PLA/PBAT trays reinforced with banana fibers and menthol have proven effective in mitigating deterioration and controlling microbial load in blueberries, extending their preservation compared to traditional PET plastic alternatives."
+    },
+    {
+      "type": "p",
+      "text": "At Fresh Pick, we value scientific contributions that drive the development of sustainable solutions to preserve the quality of freshly harvested fruit."
+    }
+  ],
+  "author": "Fresh Pick Team",
+  "imagenCredit": "Illustrative AI-generated image"
+}

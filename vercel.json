@@ -183,6 +183,86 @@
       "destination": "/app-shell.html"
     },
     {
+      "source": "/la-finca",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/en/la-finca",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/certificaciones",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/en/certificaciones",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/como-conservar-arandanos",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/en/como-conservar-arandanos",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/precios",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/en/precios",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/calidad",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/en/calidad",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/arandanos-colombianos-o-importados",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/en/arandanos-colombianos-o-importados",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/como-pedir",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/en/como-pedir",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/suscripcion",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/en/suscripcion",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/garantia",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/en/garantia",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/que-hacer-con-500-gramos",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/en/que-hacer-con-500-gramos",
+      "destination": "/app-shell.html"
+    },
+    {
       "source": "/mayoristas",
       "destination": "/app-shell.html"
     },

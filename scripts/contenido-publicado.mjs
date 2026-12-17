@@ -72,7 +72,9 @@ export function hubsOf({ recetas, noticias }) {
   const withBase = (base, hubs) => hubs.map(h => ({ ...h, path: `${base}${h.path}`, base }));
   return [
     ...withBase('/recetas', archiveHubs(recetas, recipeCategoryIds, recipeTagIds)),
-    ...withBase('/noticias', archiveHubs(noticias, n => [n.category], articleTagIds))
+    ...withBase('/noticias', archiveHubs(noticias, n => [n.category], articleTagIds)),
+    ...withBase('/el-arandano', archiveHubs(noticias.filter(n => n.audiencia === 'arandano'), n => [n.category], articleTagIds)),
+    ...withBase('/ciencia', archiveHubs(noticias.filter(n => n.audiencia === 'ciencia'), n => [n.category], articleTagIds))
   ];
 }
 
@@ -94,6 +96,14 @@ export function prerenderPaths(content) {
       paths.push(hub.path, ...paginationPaths(hub.path, hub.items.length));
     }
     for (const item of list) paths.push(`${detail}/${item.slug}`);
+  }
+  // Hubs por público: listado, paginación y archivos (el detalle ya está en /noticias/<slug>).
+  for (const [base, aud] of [['/el-arandano', 'arandano'], ['/ciencia', 'ciencia']]) {
+    const list = content.noticias.filter(n => n.audiencia === aud);
+    paths.push(base, ...paginationPaths(base, list.length));
+    for (const hub of hubsOf(content).filter(h => h.base === base)) {
+      paths.push(hub.path, ...paginationPaths(hub.path, hub.items.length));
+    }
   }
   // Páginas legales: contenido completo en el HTML (Google las revisa para verificar la marca).
   paths.push('/privacidad', '/terminos', '/cookies');

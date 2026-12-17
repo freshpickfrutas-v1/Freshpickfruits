@@ -294,6 +294,42 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.freshpickfruits.com/el-arandano</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/el-arandano</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/ciencia</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/ciencia</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.freshpickfruits.com/privacidad</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/privacidad"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/privacidad"/>
@@ -1297,6 +1333,546 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/noticias/etiqueta/vitaminas-y-minerales"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/noticias/etiqueta/vitaminas-y-minerales"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/noticias/etiqueta/vitaminas-y-minerales"/>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/el-arandano/2026</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/2026"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/2026"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/2026"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/el-arandano/2026</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/2026"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/2026"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/2026"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/el-arandano/2026/09</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/2026/09"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/2026/09"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/2026/09"/>
+    <lastmod>2026-09-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/el-arandano/2026/09</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/2026/09"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/2026/09"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/2026/09"/>
+    <lastmod>2026-09-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/el-arandano/2026/10</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/2026/10"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/2026/10"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/2026/10"/>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/el-arandano/2026/10</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/2026/10"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/2026/10"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/2026/10"/>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/el-arandano/2026/11</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/2026/11"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/2026/11"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/2026/11"/>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/el-arandano/2026/11</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/2026/11"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/2026/11"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/2026/11"/>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/el-arandano/2026/12</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/2026/12"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/2026/12"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/2026/12"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/el-arandano/2026/12</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/2026/12"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/2026/12"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/2026/12"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/el-arandano/categoria/beneficios-arandanos</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/categoria/beneficios-arandanos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/categoria/beneficios-arandanos"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/categoria/beneficios-arandanos"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/el-arandano/categoria/beneficios-arandanos</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/categoria/beneficios-arandanos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/categoria/beneficios-arandanos"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/categoria/beneficios-arandanos"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/el-arandano/categoria/cultivo-origen</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/categoria/cultivo-origen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/categoria/cultivo-origen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/categoria/cultivo-origen"/>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/el-arandano/categoria/cultivo-origen</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/categoria/cultivo-origen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/categoria/cultivo-origen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/categoria/cultivo-origen"/>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/el-arandano/categoria/estilo-vida-saludable</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/categoria/estilo-vida-saludable"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/categoria/estilo-vida-saludable"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/categoria/estilo-vida-saludable"/>
+    <lastmod>2026-09-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/el-arandano/categoria/estilo-vida-saludable</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/categoria/estilo-vida-saludable"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/categoria/estilo-vida-saludable"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/categoria/estilo-vida-saludable"/>
+    <lastmod>2026-09-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/el-arandano/categoria/nutricion-ciencia</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/categoria/nutricion-ciencia"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/categoria/nutricion-ciencia"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/categoria/nutricion-ciencia"/>
+    <lastmod>2026-09-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/el-arandano/categoria/nutricion-ciencia</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/categoria/nutricion-ciencia"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/categoria/nutricion-ciencia"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/categoria/nutricion-ciencia"/>
+    <lastmod>2026-09-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/el-arandano/categoria/salud-digestiva-bienestar</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/categoria/salud-digestiva-bienestar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/categoria/salud-digestiva-bienestar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/categoria/salud-digestiva-bienestar"/>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/el-arandano/categoria/salud-digestiva-bienestar</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/categoria/salud-digestiva-bienestar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/categoria/salud-digestiva-bienestar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/categoria/salud-digestiva-bienestar"/>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/el-arandano/etiqueta/antioxidantes</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/etiqueta/antioxidantes"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/etiqueta/antioxidantes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/etiqueta/antioxidantes"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/el-arandano/etiqueta/antioxidantes</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/etiqueta/antioxidantes"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/etiqueta/antioxidantes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/etiqueta/antioxidantes"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/el-arandano/etiqueta/cultivo</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/etiqueta/cultivo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/etiqueta/cultivo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/etiqueta/cultivo"/>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/el-arandano/etiqueta/cultivo</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/etiqueta/cultivo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/etiqueta/cultivo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/etiqueta/cultivo"/>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/el-arandano/etiqueta/estudios</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/etiqueta/estudios"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/etiqueta/estudios"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/etiqueta/estudios"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/el-arandano/etiqueta/estudios</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/etiqueta/estudios"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/etiqueta/estudios"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/etiqueta/estudios"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/el-arandano/etiqueta/habitos</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/etiqueta/habitos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/etiqueta/habitos"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/etiqueta/habitos"/>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/el-arandano/etiqueta/habitos</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/etiqueta/habitos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/etiqueta/habitos"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/etiqueta/habitos"/>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/el-arandano/etiqueta/salud-digestiva</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/etiqueta/salud-digestiva"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/etiqueta/salud-digestiva"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/etiqueta/salud-digestiva"/>
+    <lastmod>2026-09-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/el-arandano/etiqueta/salud-digestiva</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/el-arandano/etiqueta/salud-digestiva"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/el-arandano/etiqueta/salud-digestiva"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/el-arandano/etiqueta/salud-digestiva"/>
+    <lastmod>2026-09-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/ciencia/2026</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/2026"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/2026"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/2026"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/ciencia/2026</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/2026"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/2026"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/2026"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/ciencia/2026/09</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/2026/09"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/2026/09"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/2026/09"/>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/ciencia/2026/09</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/2026/09"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/2026/09"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/2026/09"/>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/ciencia/2026/10</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/2026/10"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/2026/10"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/2026/10"/>
+    <lastmod>2026-10-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/ciencia/2026/10</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/2026/10"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/2026/10"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/2026/10"/>
+    <lastmod>2026-10-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/ciencia/2026/11</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/2026/11"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/2026/11"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/2026/11"/>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/ciencia/2026/11</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/2026/11"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/2026/11"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/2026/11"/>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/ciencia/2026/12</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/2026/12"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/2026/12"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/2026/12"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/ciencia/2026/12</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/2026/12"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/2026/12"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/2026/12"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/ciencia/categoria/nutricion-ciencia</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/categoria/nutricion-ciencia"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/categoria/nutricion-ciencia"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/categoria/nutricion-ciencia"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/ciencia/categoria/nutricion-ciencia</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/categoria/nutricion-ciencia"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/categoria/nutricion-ciencia"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/categoria/nutricion-ciencia"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/ciencia/etiqueta/antioxidantes</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/etiqueta/antioxidantes"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/etiqueta/antioxidantes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/etiqueta/antioxidantes"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/ciencia/etiqueta/antioxidantes</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/etiqueta/antioxidantes"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/etiqueta/antioxidantes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/etiqueta/antioxidantes"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/ciencia/etiqueta/cerebro-y-memoria</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/etiqueta/cerebro-y-memoria"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/etiqueta/cerebro-y-memoria"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/etiqueta/cerebro-y-memoria"/>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/ciencia/etiqueta/cerebro-y-memoria</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/etiqueta/cerebro-y-memoria"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/etiqueta/cerebro-y-memoria"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/etiqueta/cerebro-y-memoria"/>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/ciencia/etiqueta/cultivo</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/etiqueta/cultivo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/etiqueta/cultivo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/etiqueta/cultivo"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/ciencia/etiqueta/cultivo</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/etiqueta/cultivo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/etiqueta/cultivo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/etiqueta/cultivo"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/ciencia/etiqueta/estudios</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/etiqueta/estudios"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/etiqueta/estudios"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/etiqueta/estudios"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/ciencia/etiqueta/estudios</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/etiqueta/estudios"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/etiqueta/estudios"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/etiqueta/estudios"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/ciencia/etiqueta/genetica</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/etiqueta/genetica"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/etiqueta/genetica"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/etiqueta/genetica"/>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/ciencia/etiqueta/genetica</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/etiqueta/genetica"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/etiqueta/genetica"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/etiqueta/genetica"/>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/ciencia/etiqueta/maduracion</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/etiqueta/maduracion"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/etiqueta/maduracion"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/etiqueta/maduracion"/>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/ciencia/etiqueta/maduracion</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/etiqueta/maduracion"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/etiqueta/maduracion"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/etiqueta/maduracion"/>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/ciencia/etiqueta/poscosecha</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/etiqueta/poscosecha"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/etiqueta/poscosecha"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/etiqueta/poscosecha"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/ciencia/etiqueta/poscosecha</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/etiqueta/poscosecha"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/etiqueta/poscosecha"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/etiqueta/poscosecha"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/ciencia/etiqueta/salud-digestiva</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/etiqueta/salud-digestiva"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/etiqueta/salud-digestiva"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/etiqueta/salud-digestiva"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/ciencia/etiqueta/salud-digestiva</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/etiqueta/salud-digestiva"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/etiqueta/salud-digestiva"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/etiqueta/salud-digestiva"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/ciencia/etiqueta/vitaminas-y-minerales</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/etiqueta/vitaminas-y-minerales"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/etiqueta/vitaminas-y-minerales"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/etiqueta/vitaminas-y-minerales"/>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/ciencia/etiqueta/vitaminas-y-minerales</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/ciencia/etiqueta/vitaminas-y-minerales"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/ciencia/etiqueta/vitaminas-y-minerales"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/ciencia/etiqueta/vitaminas-y-minerales"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>

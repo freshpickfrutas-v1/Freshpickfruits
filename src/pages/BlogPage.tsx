@@ -25,15 +25,17 @@ import {
 } from '../lib/library';
 import { usePageMeta } from '../lib/seo';
 
-const BASE = '/noticias';
+/** Ruta de cada hub por público. Sin público, es el archivo completo en /noticias. */
+const HUB_BASE = { arandano: '/el-arandano', ciencia: '/ciencia' } as const;
 
-export default function BlogPage() {
+export default function BlogPage({ audiencia }: { audiencia?: 'arandano' | 'ciencia' } = {}) {
   const t = useT();
   const lang = useLang();
   const BLOG_CATEGORIES = blogCategoriesFor(lang);
+  const BASE = audiencia ? HUB_BASE[audiencia] : '/noticias';
   const lib = useLibraryState(BASE);
   const { state } = lib;
-  const index = articleIndex();
+  const index = articleIndex().filter(a => !audiencia || a.audiencia === audiencia);
   const ARTICLE_ENTRIES = articleEntries(index);
 
   const facets = useMemo(() => computeFacets(ARTICLE_ENTRIES, state), [state, ARTICLE_ENTRIES]);
@@ -53,7 +55,11 @@ export default function BlogPage() {
   const pageSuffix = page.page > 1 ? t(` (página ${page.page})`, ` (page ${page.page})`) : '';
   usePageMeta({
     title: isDefault && page.page === 1
-      ? t('Noticias de Arándanos | Fresh Pick', 'Blueberry News | Fresh Pick')
+      ? (audiencia === 'arandano'
+        ? t('Noticias de arándanos para quien compra | Fresh Pick', 'Blueberry news for buyers | Fresh Pick')
+        : audiencia === 'ciencia'
+          ? t('Noticias científicas sobre arándanos | Fresh Pick', 'Scientific blueberry news | Fresh Pick')
+          : t('Noticias de Arándanos | Fresh Pick', 'Blueberry News | Fresh Pick'))
       : `${heading} – ${t('Noticias de Arándanos', 'Blueberry News')}${pageSuffix} | Fresh Pick`,
     description: filterParts.length === 0 || !indexable
       ? t('Noticias de arándanos al día: nuevos estudios de salud y nutrición, cosechas, mercado y exportación, y el cultivo de arándanos de alta montaña en Guasca, Colombia.', 'Up-to-date blueberry news: new health and nutrition studies, harvests, markets and export, and high-mountain blueberry growing in Guasca, Colombia.')
@@ -83,13 +89,25 @@ export default function BlogPage() {
           <div className="max-w-3xl mt-6">
             <div className="fp-pill text-xs shadow-sm">
               <Newspaper className="w-3.5 h-3.5 text-[#7B4382]" />
-              <span>{t(`Biblioteca de noticias · ${ARTICLE_ENTRIES.length} artículos`, `News library · ${ARTICLE_ENTRIES.length} articles`)}</span>
+              <span>{audiencia === 'ciencia'
+                ? t(`Noticias científicas · ${ARTICLE_ENTRIES.length} artículos`, `Scientific news · ${ARTICLE_ENTRIES.length} articles`)
+                : audiencia === 'arandano'
+                  ? t(`Para quien compra · ${ARTICLE_ENTRIES.length} artículos`, `For buyers · ${ARTICLE_ENTRIES.length} articles`)
+                  : t(`Biblioteca de noticias · ${ARTICLE_ENTRIES.length} artículos`, `News library · ${ARTICLE_ENTRIES.length} articles`)}</span>
             </div>
             <h1 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight font-display leading-tight">
-              {t('Salud, nutrición y todo sobre los arándanos', 'Health, nutrition and everything about blueberries')}
+              {audiencia === 'ciencia'
+                ? t('Estudios científicos sobre arándanos', 'Scientific studies on blueberries')
+                : audiencia === 'arandano'
+                  ? t('Salud, sabor y cómo disfrutar los arándanos', 'Health, flavor and how to enjoy blueberries')
+                  : t('Salud, nutrición y todo sobre los arándanos', 'Health, nutrition and everything about blueberries')}
             </h1>
             <p className="mt-3 text-base sm:text-lg text-stone-700 leading-relaxed">
-              {t('Todo lo que hemos publicado, siempre disponible. Busca por tema o explora por fecha, categoría y etiquetas.', 'Everything we have published, always available. Search by topic or browse by date, category and tags.')}
+              {audiencia === 'ciencia'
+                ? t('Resúmenes de investigaciones sobre poscosecha, nutrición y genética del arándano. Busca por tema o explora por fecha y categoría.', 'Summaries of research on postharvest, nutrition and blueberry genetics. Search by topic or browse by date and category.')
+                : audiencia === 'arandano'
+                  ? t('Lo que conviene saber antes de comprar: beneficios, conservación y el origen de la fruta de Guasca.', 'What is worth knowing before you buy: benefits, storage and the origin of the Guasca fruit.')
+                  : t('Todo lo que hemos publicado, siempre disponible. Busca por tema o explora por fecha, categoría y etiquetas.', 'Everything we have published, always available. Search by topic or browse by date, category and tags.')}
             </p>
           </div>
 

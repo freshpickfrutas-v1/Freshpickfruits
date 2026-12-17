@@ -120,8 +120,18 @@ export const Footer: React.FC = () => {
                 </a>
               </li>
               <li>
+                <a href="/el-arandano" className="hover:text-[#DDA83A] transition-colors">
+                  {t('Noticias para quien compra', 'News for buyers')}
+                </a>
+              </li>
+              <li>
+                <a href="/ciencia" className="hover:text-[#DDA83A] transition-colors">
+                  {t('Noticias científicas', 'Scientific news')}
+                </a>
+              </li>
+              <li>
                 <a href="/noticias" className="hover:text-[#DDA83A] transition-colors">
-                  {t('Noticias de arándanos', 'Blueberry news')}
+                  {t('Archivo completo de noticias', 'Full news archive')}
                 </a>
               </li>
               <li>

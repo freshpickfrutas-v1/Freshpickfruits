@@ -72,5 +72,6 @@
   "modo": "revision",
   "imagenTipo": "generada",
   "imagenCredit": "Imagen ilustrativa generada con IA",
-  "image": "/img/generadas/impacto-del-procesamiento-termico-frente-a-la-alta-presion-en-los-arandanos.jpg"
+  "image": "/img/generadas/impacto-del-procesamiento-termico-frente-a-la-alta-presion-en-los-arandanos.jpg",
+  "audiencia": "ciencia"
 }

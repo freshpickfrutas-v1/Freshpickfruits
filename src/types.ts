@@ -195,9 +195,14 @@ export type BlogBlock =
   | { type: 'quote'; text: string }
   | { type: 'table'; headers: string[]; rows: string[][]; caption?: string };
 
+/** Público de una noticia: 'arandano' (quien compra, /el-arandano) o 'ciencia' (quien investiga, /ciencia). */
+export type NewsAudience = 'arandano' | 'ciencia';
+
 export interface BlogArticle extends ContentWorkflow {
   /** URL slug: /noticias/<slug> */
   slug: string;
+  /** Hub al que pertenece: /el-arandano o /ciencia. Las noticias sin valor aparecen solo en /noticias. */
+  audiencia?: NewsAudience;
   title: string;
   /** Used for <meta name="description"> (ideally 140–160 characters). */
   metaDescription: string;

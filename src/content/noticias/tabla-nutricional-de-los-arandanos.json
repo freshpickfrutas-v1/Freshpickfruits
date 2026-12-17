@@ -128,5 +128,6 @@
   "modo": "revision",
   "image": "/img/generadas/tabla-nutricional-de-los-arandanos.jpg",
   "imagenTipo": "generada",
-  "imagenCredit": "Imagen ilustrativa generada con IA"
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "audiencia": "arandano"
 }

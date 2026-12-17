@@ -92,5 +92,6 @@
   "modo": "revision",
   "imagenTipo": "generada",
   "imagenCredit": "Imagen ilustrativa generada con IA",
-  "image": "/img/generadas/la-ciencia-de-la-maduracion-como-cambian-los-nutrientes-del-arandano.jpg"
+  "image": "/img/generadas/la-ciencia-de-la-maduracion-como-cambian-los-nutrientes-del-arandano.jpg",
+  "audiencia": "ciencia"
 }

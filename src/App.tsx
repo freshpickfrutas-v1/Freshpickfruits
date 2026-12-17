@@ -45,7 +45,7 @@ function renderRoute(pathname: string) {
   switch (route?.type) {
     case 'recetas-biblioteca': return <RecipesPage />;
     case 'recetas-detalle': return <RecipeDetailPage slug={route.slug} />;
-    case 'noticias-biblioteca': return <BlogPage />;
+    case 'noticias-biblioteca': return <BlogPage audiencia={route.audiencia} />;
     case 'noticias-detalle': return <BlogArticlePage slug={route.slug} />;
     default: return <PublicHome />;
   }

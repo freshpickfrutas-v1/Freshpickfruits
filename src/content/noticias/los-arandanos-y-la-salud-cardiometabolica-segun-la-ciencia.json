@@ -88,5 +88,6 @@
   "modo": "revision",
   "imagenTipo": "generada",
   "imagenCredit": "Imagen ilustrativa generada con IA",
-  "image": "/img/generadas/los-arandanos-y-la-salud-cardiometabolica-segun-la-ciencia.jpg"
+  "image": "/img/generadas/los-arandanos-y-la-salud-cardiometabolica-segun-la-ciencia.jpg",
+  "audiencia": "ciencia"
 }

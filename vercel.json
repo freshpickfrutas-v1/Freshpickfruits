@@ -111,6 +111,38 @@
       "destination": "/app-shell.html"
     },
     {
+      "source": "/el-arandano",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/el-arandano/(.*)",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/en/el-arandano",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/en/el-arandano/(.*)",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/ciencia",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/ciencia/(.*)",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/en/ciencia",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/en/ciencia/(.*)",
+      "destination": "/app-shell.html"
+    },
+    {
       "source": "/noticias",
       "destination": "/app-shell.html"
     },

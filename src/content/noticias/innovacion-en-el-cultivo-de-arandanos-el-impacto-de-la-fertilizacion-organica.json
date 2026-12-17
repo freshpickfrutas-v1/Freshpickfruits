@@ -72,5 +72,6 @@
   "modo": "automatico",
   "imagenTipo": "generada",
   "imagenCredit": "Imagen ilustrativa generada con IA",
-  "image": "/img/generadas/innovacion-en-el-cultivo-de-arandanos-el-impacto-de-la-fertilizacion-organica.jpg"
+  "image": "/img/generadas/innovacion-en-el-cultivo-de-arandanos-el-impacto-de-la-fertilizacion-organica.jpg",
+  "audiencia": "arandano"
 }

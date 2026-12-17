@@ -76,5 +76,6 @@
   "modo": "revision",
   "imagenTipo": "generada",
   "imagenCredit": "Imagen ilustrativa generada con IA",
-  "image": "/img/generadas/impacto-del-procesamiento-termico-y-el-almacenamiento-en-los-arandanos.jpg"
+  "image": "/img/generadas/impacto-del-procesamiento-termico-y-el-almacenamiento-en-los-arandanos.jpg",
+  "audiencia": "ciencia"
 }

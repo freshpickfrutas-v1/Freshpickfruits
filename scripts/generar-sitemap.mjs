@@ -26,6 +26,8 @@ const urls = [
   ...GUIDE_PATHS.map(loc => ({ loc, lastmod: '2026-12-18', changefreq: 'monthly', priority: '0.7' })),
   { loc: '/recetas', lastmod: newest(recetas), changefreq: 'daily', priority: '0.8' },
   { loc: '/noticias', lastmod: newest(noticias), changefreq: 'daily', priority: '0.8' },
+  { loc: '/el-arandano', lastmod: newest(noticias.filter(n => n.audiencia === 'arandano')), changefreq: 'weekly', priority: '0.8' },
+  { loc: '/ciencia', lastmod: newest(noticias.filter(n => n.audiencia === 'ciencia')), changefreq: 'weekly', priority: '0.8' },
   { loc: '/privacidad', lastmod: HOME_LASTMOD, changefreq: 'yearly', priority: '0.3' },
   { loc: '/terminos', lastmod: HOME_LASTMOD, changefreq: 'yearly', priority: '0.3' },
   { loc: '/cookies', lastmod: HOME_LASTMOD, changefreq: 'yearly', priority: '0.2' },

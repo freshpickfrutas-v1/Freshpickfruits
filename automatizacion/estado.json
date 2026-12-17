@@ -81,7 +81,8 @@
     "https://pubmed.ncbi.nlm.nih.gov/43177524/",
     "https://pubmed.ncbi.nlm.nih.gov/43177672/",
     "https://pubmed.ncbi.nlm.nih.gov/43188394/",
-    "https://pubmed.ncbi.nlm.nih.gov/43187546/"
+    "https://pubmed.ncbi.nlm.nih.gov/43187546/",
+    "https://pubmed.ncbi.nlm.nih.gov/43177684/"
   ],
   "historial": [
     {
@@ -922,6 +923,24 @@
       "fecha": "2026-12-16",
       "tipo": "video",
       "slug": "N3Rtc03QBIE",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-17",
+      "tipo": "receta",
+      "slug": "relleno-de-arandanos-para-tortas",
+      "modo": "automatico"
+    },
+    {
+      "fecha": "2026-12-17",
+      "tipo": "noticia",
+      "slug": "gen-z-y-el-consumo-de-arandanos-el-peso-de-la-inocuidad-y-la-salud",
+      "modo": "automatico"
+    },
+    {
+      "fecha": "2026-12-17",
+      "tipo": "video",
+      "slug": "U5tc-N4qy1Q",
       "modo": "revision"
     }
   ]

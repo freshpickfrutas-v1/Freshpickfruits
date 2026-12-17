@@ -661,9 +661,10 @@
     "titulo": "Agua de Panela Fría con Arándanos",
     "categoria": "bebidas-refrescos",
     "modo": "automatico",
-    "estado": "pendiente",
+    "estado": "publicado",
     "intentos": 1,
-    "ultimoError": "no se consiguió una imagen aprobada: intento 1: rechazada: Presenta artefactos visuales poco naturales, como hielo de color rosado brillante y distorsiones en el asa de la jarra. | intento 2: rechazada: La imagen presenta físicas antinaturales, con arándanos suspendidos de forma irreal en el líquido de la jarra y distorsiones en el hielo. | intento 3: rechazada: La imagen presenta artefactos visuales poco naturales, especialmente la rodaja de limón fusionada de manera irreal con el asa de la jarra."
+    "ultimoError": "no se consiguió una imagen aprobada: intento 1: rechazada: Presenta artefactos visuales poco naturales, como hielo de color rosado brillante y distorsiones en el asa de la jarra. | intento 2: rechazada: La imagen presenta físicas antinaturales, con arándanos suspendidos de forma irreal en el líquido de la jarra y distorsiones en el hielo. | intento 3: rechazada: La imagen presenta artefactos visuales poco naturales, especialmente la rodaja de limón fusionada de manera irreal con el asa de la jarra.",
+    "fechaPublicacion": "2026-12-16"
   },
   {
     "orden": 74,
@@ -671,7 +672,8 @@
     "titulo": "Ceviche de Palmitos con Arándanos",
     "categoria": "ensaladas-platos-frescos",
     "modo": "automatico",
-    "estado": "pendiente"
+    "estado": "publicado",
+    "fechaPublicacion": "2026-12-16"
   },
   {
     "orden": 75,

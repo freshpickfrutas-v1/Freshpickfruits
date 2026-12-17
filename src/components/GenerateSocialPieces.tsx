@@ -85,18 +85,28 @@ export function GenerateSocialPieces({ content, initialPieces, onClose, onSaved 
     try {
       const token = await getIdToken();
       if (!token) throw new Error('No hay sesión');
-      const res = await fetch('/api/admin/publish-social', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
-        body: JSON.stringify({
-          facebook: { message: pieces.facebook.copy, link },
-          ...(conIg ? { instagram: { caption: `${pieces.instagram.copy}\n\n${pieces.instagram.hashtags.join(' ')}`, imageUrl: content.imageUrl } } : {}),
-        }),
-      });
-      const data = await res.json().catch(() => ({}));
-      if (!res.ok) throw new Error(data.error || `Error ${res.status}`);
-      const r = data.resultados as Record<string, { ok: boolean; error?: string }>;
-      setPublishMsg(Object.entries(r).map(([k, v]) => `${k === 'facebook' ? 'Facebook' : 'Instagram'}: ${v.ok ? 'publicado' : `falló (${v.error})`}`).join(' · '));
+      const enviar = async (forzar: boolean) => {
+        const res = await fetch('/api/admin/publish-social', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
+          body: JSON.stringify({
+            facebook: { message: pieces.facebook.copy, link },
+            ...(conIg ? { instagram: { caption: `${pieces.instagram.copy}\n\n${pieces.instagram.hashtags.join(' ')}`, imageUrl: content.imageUrl } } : {}),
+            ...(forzar ? { forzar: true } : {}),
+          }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) throw new Error(data.error || `Error ${res.status}`);
+        return data.resultados as Record<string, { ok: boolean; error?: string; duplicado?: boolean }>;
+      };
+      let r = await enviar(false);
+      // El servidor avisa si el texto ya salió (aquí o desde la cola de borradores): solo se repite si se confirma.
+      const repetidos = Object.entries(r).filter(([, v]) => v.duplicado);
+      if (repetidos.length && window.confirm(`${repetidos.map(([, v]) => v.error).join('\n')}\n\n¿Quieres publicarlo de nuevo igualmente?`)) {
+        const segundo = await enviar(true);
+        r = { ...r, ...Object.fromEntries(repetidos.map(([k]) => [k, segundo[k]])) };
+      }
+      setPublishMsg(Object.entries(r).map(([k, v]) => `${k === 'facebook' ? 'Facebook' : 'Instagram'}: ${v.ok ? 'publicado' : v.duplicado ? `no se repitió (${v.error})` : `falló (${v.error})`}`).join(' · '));
     } catch (err: unknown) {
       setError(err instanceof Error ? err.message : 'No se pudo publicar');
     } finally {

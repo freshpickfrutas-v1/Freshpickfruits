@@ -183,6 +183,14 @@
       "destination": "/app-shell.html"
     },
     {
+      "source": "/preguntas-frecuentes",
+      "destination": "/app-shell.html"
+    },
+    {
+      "source": "/en/preguntas-frecuentes",
+      "destination": "/app-shell.html"
+    },
+    {
       "source": "/la-finca",
       "destination": "/app-shell.html"
     },

@@ -10,6 +10,7 @@ import WholesalePage from './pages/WholesalePage';
 import BogotaPage, { BOGOTA_PATH } from './pages/BogotaPage';
 import PlansPage, { PLANS_PATH } from './pages/PlansPage';
 import GuidePage from './pages/GuidePage';
+import FaqPage, { FAQ_PATH } from './pages/FaqPage';
 import { GUIDE_PATHS } from './data/guias';
 import { useHiddenContent } from './lib/hiddenContent';
 import { CartProvider } from './context/CartContext';
@@ -35,6 +36,7 @@ function renderRoute(pathname: string) {
   if (pathname === '/gracias') return <ThankYouPage />;
   if (pathname === BOGOTA_PATH) return <BogotaPage />;
   if (pathname === PLANS_PATH) return <PlansPage />;
+  if (pathname === FAQ_PATH) return <FaqPage />;
   if (GUIDE_PATHS.includes(pathname)) return <GuidePage path={pathname} />;
   // Una sola sección: en español es la venta nacional y en inglés la internacional. Las rutas viejas siguen mostrándola.
   if (pathname === '/mayoristas' || pathname.startsWith('/mayoristas/')) return <WholesalePage />;

@@ -60,6 +60,24 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.freshpickfruits.com/preguntas-frecuentes</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/preguntas-frecuentes"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/preguntas-frecuentes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/preguntas-frecuentes"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.freshpickfruits.com/en/preguntas-frecuentes</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/preguntas-frecuentes"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/preguntas-frecuentes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.freshpickfruits.com/preguntas-frecuentes"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.freshpickfruits.com/la-finca</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.freshpickfruits.com/la-finca"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.freshpickfruits.com/en/la-finca"/>

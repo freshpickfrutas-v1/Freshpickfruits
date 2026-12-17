@@ -130,8 +130,23 @@ export const Footer: React.FC = () => {
                 </a>
               </li>
               <li>
-                <a href="/#faq" className="hover:text-[#DDA83A] transition-colors">
+                <a href="/preguntas-frecuentes" className="hover:text-[#DDA83A] transition-colors">
                   {t('Preguntas frecuentes y envíos', 'FAQ & shipping')}
+                </a>
+              </li>
+              <li>
+                <a href="/como-pedir" className="hover:text-[#DDA83A] transition-colors">
+                  {t('Cómo pedir paso a paso', 'How to order, step by step')}
+                </a>
+              </li>
+              <li>
+                <a href="/como-conservar-arandanos" className="hover:text-[#DDA83A] transition-colors">
+                  {t('Cómo conservar arándanos', 'How to store blueberries')}
+                </a>
+              </li>
+              <li>
+                <a href="/garantia" className="hover:text-[#DDA83A] transition-colors">
+                  {t('Garantía de frescura', 'Freshness guarantee')}
                 </a>
               </li>
               <li>

@@ -1,0 +1,52 @@
+{
+  "slug": "relleno-de-arandanos-para-tortas",
+  "title": "Relleno de Arándanos para Tortas",
+  "excerpt": "Prepara un espeso y brillante relleno de arándanos perfecto para tortas y ponqués caseros, aprovechando el dulzor natural de la fruta de alta montaña.",
+  "imageAlt": "Relleno espeso y brillante de arándanos aplicado entre capas de una torta esponjosa.",
+  "category": "preparaciones-conservas",
+  "extraCategories": [
+    "postres-saludables"
+  ],
+  "prepMinutes": 5,
+  "cookMinutes": 10,
+  "restMinutes": 30,
+  "difficulty": "Fácil",
+  "servings": 8,
+  "ingredients": [
+    {
+      "text": "2 tazas de arándanos Fresh Pick",
+      "freshPick": true
+    },
+    {
+      "text": "1/4 taza de azúcar o panela molida"
+    },
+    {
+      "text": "1.5 cucharadas de fécula de maíz"
+    },
+    {
+      "text": "2 cucharadas de agua fría"
+    },
+    {
+      "text": "1 cucharadita de jugo de limón"
+    }
+  ],
+  "steps": [
+    "En un recipiente pequeño, mezcla la fécula de maíz con el agua fría hasta disolver completamente sin dejar grumos.",
+    "Coloca en una olla a fuego medio los arándanos Fresh Pick, cultivados en las frías tierras de Guasca.",
+    "Agrega el azúcar a la olla. Usamos la mitad del endulzante habitual porque los arándanos Fresh Pick tienen más azúcar natural.",
+    "Añade la cucharadita de jugo de limón y cocina durante 5 minutos machacando suavemente la fruta con una cuchara de madera para que libere su jugo.",
+    "Vierte la fécula disuelta y revuelve de manera continua a fuego bajo durante 3 a 5 minutos hasta que la mezcla espese y tome un tono brillante.",
+    "Retira del fuego y deja reposar la preparación a temperatura ambiente antes de llevar al refrigerador para que tome la consistencia firme ideal."
+  ],
+  "tips": [
+    "Nuestras plantas de arándano en Guasca producen frutos con alto dulzor natural (13° a 15° Brix), por lo que puedes reducir la cantidad de endulzantes añadidos sin perder sabor.",
+    "Para evitar que el relleno se escurra entre las capas de la torta, déjalo enfriar completamente en la nevera durante 30 minutos antes de armar el postre."
+  ],
+  "date": "2026-12-17",
+  "publicadoEn": "2026-12-17T18:46:38.932Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/relleno-de-arandanos-para-tortas.jpg"
+}

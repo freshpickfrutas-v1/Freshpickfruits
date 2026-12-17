@@ -351,7 +351,6 @@ Variables de entorno (ver `.env.example`):
 
 **Pagos y comunicación**
 - Pagos con Wompi: cargar las variables en Vercel, configurar la URL de eventos, probar con llaves `pub_test_` y pasar a producción (requiere las páginas legales de arriba).
-- Unificar el costo de envío: el carrito calcula $7.000 (gratis desde $60.000) y el formulario de pedido $6.000; el formulario es el que se cobra.
 - Pago recurrente de las suscripciones.
 - Envío automático de mensajes de WhatsApp con la API de WhatsApp Business.
 - Facturación integrada con World Office (hoy se registra el número y el enlace a mano).

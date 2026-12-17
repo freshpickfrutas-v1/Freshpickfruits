@@ -1,0 +1,82 @@
+{
+  "title": "Green LED light: technology to preserve blueberry quality",
+  "metaDescription": "A study analyzes how green LED light reduces moisture loss and preserves antioxidants in refrigerated blueberries and other berries.",
+  "excerpt": "Researchers evaluated the application of green LED light during cold storage of berries, observing significant improvements in moisture and antioxidant retention.",
+  "imageAlt": "Fresh blueberries and berries stored under laboratory lighting",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Light and innovation in berry preservation"
+    },
+    {
+      "type": "p",
+      "text": "Postharvest handling represents one of the most significant challenges for the fresh fruit industry. Berries, such as blueberries, strawberries, raspberries, and blackberries, are highly perishable due to their high respiration rate and rapid water loss after being harvested. Maintaining their appearance, texture, and nutritional richness throughout transport and cold storage is vital to avoiding food waste and ensuring consumers receive a product in optimal condition."
+    },
+    {
+      "type": "p",
+      "text": "Facing this challenge, agri-food research has begun exploring non-invasive techniques to optimize preservation in cold rooms. One of the most promising alternatives is postharvest illumination using light-emitting diodes (LEDs). A recent study published in the Journal of Food Science analyzed how different wavelengths of green LED light influence postharvest quality and the preservation of antioxidant compounds in four berry species during cold storage."
+    },
+    {
+      "type": "h2",
+      "text": "What the study revealed about green LED lighting"
+    },
+    {
+      "type": "p",
+      "text": "The research compared the effects of green LED lights with peaks at 500 nm and 530 nm, white LED light, a combination of two green wavelengths (500 nm and 530 nm, termed \"2 greens\"), and traditional storage in complete darkness. The trial was conducted at a constant temperature of 4 °C, with a relative humidity between 92% and 98%, a light intensity of 10 µmol m⁻² s⁻¹, and a 12-hour daily photoperiod, evaluating the fruits over periods ranging from 12 to 40 days. For each treatment, the researchers used three clamshell packages per experimental series, repeating the process across three independent runs."
+    },
+    {
+      "type": "p",
+      "text": "The results demonstrated that the effects of light depend directly on the species evaluated and the wavelength used. In the case of blueberries, scientists observed that 500 nm light reduced moisture loss by 9.9% compared to storage in the dark, in addition to increasing total phenol content by 9.4%."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "In blackberries, 500 nm light reduced moisture loss by 45.2%, increased total phenols by 119.2%, and increased total flavonoids by 25.3% compared to darkness.",
+        "In strawberries, the \"2 greens\" combination reduced moisture loss by 69.1% compared to darkness and extended commercial shelf life by 10 days relative to darkness and by 8 days relative to white light. The 500 nm light increased phenols by 10.8% and flavonoids by 67.5%.",
+        "In raspberries, the \"2 greens\" treatment reduced dehydration loss by 72.4%, increased phenols by 20.6%, and flavonoids by 47.5%, extending commercial shelf life by at least 4 additional days."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "As a limitation of the study, the authors noted that the results are confined to controlled laboratory conditions and that not all green lights generate the same impact on each fruit, meaning illumination must be tailored specifically for each species."
+    },
+    {
+      "type": "h2",
+      "text": "Context in postharvest handling of blueberries"
+    },
+    {
+      "type": "p",
+      "text": "Traditional storage of blueberries and other soft fruits has historically relied on strict control of temperature and humidity in the dark to slow physiological deterioration. However, this finding provides solid evidence on how specific light stimulation during cold storage can activate biological mechanisms in fruit tissues."
+    },
+    {
+      "type": "p",
+      "text": "In the context of blueberries, water retention and the stability of phenolic compounds are essential to preserving fruit firmness and natural properties. Understanding that certain green wavelengths help limit dehydration and preserve antioxidants opens new opportunities for developing technologically advanced packaging and refrigerated storage facilities."
+    },
+    {
+      "type": "h2",
+      "text": "Practical application and what it represents for consumers"
+    },
+    {
+      "type": "p",
+      "text": "For the end consumer, this type of scientific research underscores the importance of maintaining a proper cold chain and constant humidity when storing blueberries at home. Although tailored LED spectrum technology is aimed at the industrial and commercial sectors, the resulting knowledge reaffirms that dehydration is the main enemy of freshness."
+    },
+    {
+      "type": "p",
+      "text": "When buying fresh blueberries, keeping them refrigerated inside their original packaging helps minimize moisture loss and preserve their natural qualities for longer, allowing consumers to make the most of their properties in daily recipes or direct consumption."
+    },
+    {
+      "type": "h2",
+      "text": "Technological innovation at the service of freshness"
+    },
+    {
+      "type": "p",
+      "text": "The published evidence highlights that customized LED lighting during refrigeration represents a promising tool to reduce postharvest deterioration and extend the commercial quality of fruits without the need for aggressive chemical treatments."
+    },
+    {
+      "type": "p",
+      "text": "At Fresh Pick, we are passionate about closely following advances that support fruit care, maintaining our commitment to the superior quality of our plants in Guasca to bring a fresh and natural product to your table."
+    }
+  ],
+  "author": "Fresh Pick Team",
+  "imagenCredit": "Illustrative AI-generated image"
+}

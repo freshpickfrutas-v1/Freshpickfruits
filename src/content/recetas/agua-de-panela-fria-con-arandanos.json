@@ -1,0 +1,52 @@
+{
+  "slug": "agua-de-panela-fria-con-arandanos",
+  "title": "Agua de Panela Fría con Arándanos",
+  "excerpt": "Una versión ultra refrescante de nuestra tradicional aguapanela colombiana, infusionada con el dulzor natural de los arándanos Fresh Pick y un toque cítrico de limón.",
+  "imageAlt": "Jarra de cristal con agua de panela fría teñida de morado claro con arándanos flotando y hielo",
+  "category": "bebidas-refrescos",
+  "extraCategories": [
+    "snacks-meriendas"
+  ],
+  "prepMinutes": 10,
+  "cookMinutes": 10,
+  "restMinutes": 30,
+  "difficulty": "Fácil",
+  "servings": 4,
+  "ingredients": [
+    {
+      "text": "4 tazas de agua"
+    },
+    {
+      "text": "50 g de panela rallada"
+    },
+    {
+      "text": "1 taza de arándanos Fresh Pick",
+      "freshPick": true
+    },
+    {
+      "text": "1 cucharada de jugo de limón"
+    },
+    {
+      "text": "Hielo al gusto"
+    }
+  ],
+  "steps": [
+    "En una olla, calienta 2 tazas de agua junto con la panela rallada a fuego medio hasta que se disuelva totalmente. Usamos la mitad del endulzante habitual porque los arándanos Fresh Pick tienen más azúcar natural.",
+    "Agrega los arándanos Fresh Pick a la olla y aplástalos suavemente con un tenedor para que suelten todo su jugo y le den un hermoso tono rubí al agua de panela.",
+    "Deja cocinar a fuego bajo durante 5 minutos para que se concentren los aromas de estos arándanos de alta montaña cultivados en Guasca.",
+    "Retira del fuego, vierte las 2 tazas de agua fría restantes y añade el jugo de limón para equilibrar el dulzor con un toque fresco.",
+    "Deja reposar a temperatura ambiente hasta que entibie y luego refrigera durante 30 minutos.",
+    "Sirve bien fría en vasos altos cargados de hielo y decora con unos arándanos enteros."
+  ],
+  "tips": [
+    "Gracias a los 13° a 15° Brix de dulzor natural de los arándanos Fresh Pick, puedes usar menos panela de lo habitual y lograr un balance perfecto sin empalagar.",
+    "Para conservar tus arándanos impecables por más tiempo en casa, mantenlos en la nevera dentro de su empaque ventilado y lávalos únicamente justo antes de consumir."
+  ],
+  "date": "2026-12-16",
+  "publicadoEn": "2026-12-16T06:52:24.289Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/agua-de-panela-fria-con-arandanos.jpg"
+}

@@ -23,11 +23,11 @@ const PUBLICO_POR_DIA: Record<number, Publico> = {
   1: { clave: 'familias', nombre: 'Familias con niños', temaFoto: ['lonchera', 'recetas', 'estuches'],
     enfoque: 'Mamás y papás en Bogotá. "La merienda que los niños sí se comen": lonchera, desayuno, merienda. Arándanos dulces, sin pelar ni picar. Si mencionas niños pequeños (menores de 4 años), di que se sirven cortados por la mitad.' },
   2: { clave: 'adultos-mayores', nombre: 'Adultos mayores y sus hijos', temaFoto: ['entrega', 'estuches', 'finca'],
-    enfoque: 'Personas de 60+ y los hijos que les compran. "Fruta fresca de la finca, sin salir de casa". Pedido fácil por WhatsApp o llamada; entrega a la puerta miércoles o jueves de 8:00 a.m. a 3:00 p.m.; quien paga puede pedir para la dirección de sus papás. Frases cortas y claras, sin jerga. Menciona el WhatsApp.' },
+    enfoque: 'Personas de 60+ y los hijos que les compran. "Fruta fresca de la finca, sin salir de casa". Pedido fácil por WhatsApp o llamada; entrega a la puerta martes o miércoles de 8:00 a.m. a 3:00 p.m.; quien paga puede pedir para la dirección de sus papás. Frases cortas y claras, sin jerga. Menciona el WhatsApp.' },
   3: { clave: 'frescura', nombre: 'Frescura de la finca', temaFoto: ['cosecha', 'finca'],
     enfoque: 'Todos. Cosechados a mano en Guasca a más de 2.800 m.s.n.m., de la planta a tu puerta en pocos días. Directo del productor, sin intermediarios.' },
   4: { clave: 'como-pedir', nombre: 'Cómo pedir', temaFoto: ['estuches', 'empaque'],
-    enfoque: 'Todos. Pedir es fácil: elige tu estuche (125 g, 250 g o 500 g; mínimo 500 g en total), elige la fecha y paga con tarjeta, PSE, Nequi o transferencia. Entrega miércoles o jueves en Bogotá.' },
+    enfoque: 'Todos. Pedir es fácil: elige tu estuche (125 g, 250 g o 500 g; mínimo 500 g en total), elige la fecha y paga con tarjeta, PSE, Nequi o transferencia. Entrega martes o miércoles en Bogotá.' },
   5: { clave: 'regalos', nombre: 'Regalos y detalles', temaFoto: ['canasta', 'estuches'],
     enfoque: 'Quien regala: detalle saludable y local, canasta artesanal de fique con arándanos, miel y mermelada. Incluye a hijos y nietos que regalan a los abuelos.' },
   6: { clave: 'recetas', nombre: 'Ideas para comerlos', temaFoto: ['recetas', 'lonchera'],
@@ -40,7 +40,7 @@ const PUBLICO_POR_DIA: Record<number, Publico> = {
 function etapa(hoy: string): { nombre: string; mensaje: string } {
   if (hoy <= '2026-12-15') return { nombre: 'Ya llegamos (Navidad)', mensaje: 'Lanzamiento: ya se puede pedir en línea. Para recibir antes de Navidad hay que pedir a más tardar el martes 15 de diciembre (se entrega el miércoles 23).' };
   if (hoy <= '2026-12-22') return { nombre: 'Para cerrar el año', mensaje: 'Ya no alcanza para Navidad. Pidiendo a más tardar el martes 22 de diciembre se entrega el miércoles 30 de diciembre, para fin de año. No menciones entregas el 24, 25 ni 31.' };
-  return { nombre: 'Año nuevo, buenos hábitos', mensaje: 'Empieza enero con fruta de la finca: las entregas se reanudan el miércoles 6 de enero. Puedes mencionar los planes mensuales (/planes-mensuales) para quien quiere arándanos cada semana.' };
+  return { nombre: 'Año nuevo, buenos hábitos', mensaje: 'Empieza enero con fruta de la finca: las entregas se reanudan el martes 5 de enero. Puedes mencionar los planes mensuales (/planes-mensuales) para quien quiere arándanos cada semana.' };
 }
 
 /** Fecha de hoy en Bogotá (YYYY-MM-DD) y día de la semana. */
@@ -53,7 +53,7 @@ export const campanaActiva = (fecha: string) => fecha >= CAMPANA.inicio && fecha
 
 const PROMPT_CAMPANA = (p: Publico, e: { nombre: string; mensaje: string }, siPidesHoy: string) => `Eres el copywriter senior de Fresh Pick Fruits. Español de Colombia.
 Estamos en la campaña de lanzamiento de la tienda en línea. ESLOGAN OBLIGATORIO (tal cual, una vez en cada red): "${CAMPANA.eslogan}".
-Marca: arándanos de alta montaña cosechados a mano en la Vereda Santa Bárbara, Guasca (Cundinamarca), a más de 2.800 m.s.n.m. Venta directa del productor con entrega a domicilio solo en Bogotá D.C., miércoles y jueves de 8:00 a.m. a 3:00 p.m. Domicilio $7.000. Precios: 125 g $8.000, 250 g $15.000, 500 g $30.000. Pedido mínimo 500 g. WhatsApp ${CAMPANA.whatsapp}.
+Marca: arándanos de alta montaña cosechados a mano en la Vereda Santa Bárbara, Guasca (Cundinamarca), a más de 2.800 m.s.n.m. Venta directa del productor con entrega a domicilio solo en Bogotá D.C., martes y miércoles de 8:00 a.m. a 3:00 p.m. Domicilio $7.000. Precios: 125 g $8.000, 250 g $15.000, 500 g $30.000. Pedido mínimo 500 g. WhatsApp ${CAMPANA.whatsapp}.
 Tono: cercano, optimista, sensorial. Nunca corporativo. Máximo 2-3 emojis por pieza.
 ${REGLA_VOCABULARIO}
 

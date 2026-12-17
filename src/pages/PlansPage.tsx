@@ -52,7 +52,7 @@ export default function PlansPage() {
     },
     {
       q: t('¿Cuándo y dónde entregan los planes?', 'When and where are plans delivered?'),
-      a: t('Entregamos en Bogotá D.C. los miércoles y jueves de 8:00 a.m. a 3:00 p.m., con frecuencia semanal o quincenal según el plan.', 'We deliver in Bogotá D.C. on Wednesdays and Thursdays from 8:00 a.m. to 3:00 p.m., weekly or bi-weekly depending on the plan.')
+      a: t('Entregamos en Bogotá D.C. los martes y miércoles de 8:00 a.m. a 3:00 p.m., con frecuencia semanal o quincenal según el plan.', 'We deliver in Bogotá D.C. on Tuesdays and Wednesdays from 8:00 a.m. to 3:00 p.m., weekly or bi-weekly depending on the plan.')
     }
   ];
 

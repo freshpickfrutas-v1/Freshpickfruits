@@ -44,14 +44,14 @@ export async function recalcOrder(orderId: string) {
     return { total: Number(order.total), changed: false };
   }
 
-  // Reglas de entrega: solo Bogotá y solo miércoles o jueves (el formulario ya las aplica; aquí no se confía en él).
+  // Reglas de entrega: solo Bogotá y solo martes o miércoles (el formulario ya las aplica; aquí no se confía en él).
   if (!/bogot/i.test(String(order.shippingCity ?? ''))) throw new OrderError('Solo entregamos en Bogotá');
   if (order.deliveryDate) {
     const day = new Date(`${order.deliveryDate}T12:00:00`).getDay();
-    // Pedidos creados antes del cambio de días (3 dic 2026) conservan su fecha de martes; los nuevos solo miércoles o jueves.
+    // Pedidos creados antes del cambio a martes y miércoles (18 dic 2026) conservan su fecha de jueves; los nuevos solo martes o miércoles.
     if (isClosedDate(String(order.deliveryDate))) throw new OrderError('Ese día estamos cerrados; elige otra fecha de entrega');
-    const anterior = String(order.createdAt ?? '') < '2026-12-04';
-    if (day !== 3 && day !== 4 && !(anterior && day === 2)) throw new OrderError('Las entregas son solo miércoles y jueves');
+    const anterior = String(order.createdAt ?? '') < '2026-12-18';
+    if (day !== 2 && day !== 3 && !(anterior && day === 4)) throw new OrderError('Las entregas son solo martes y miércoles');
   }
 
   const catalog = await loadCatalog();

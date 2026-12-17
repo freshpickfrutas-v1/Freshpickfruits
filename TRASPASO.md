@@ -30,7 +30,7 @@ Rama `claude/nice-meitner-kl0vja` (commits `9996344` y `ce66da0`):
 - Dirección de la finca: **oculta** en la Ficha de Google (negocio de área de servicio, zona Bogotá D.C.).
 - Nombre de marca: **Fresh Pick Fruits**.
 - **Horario de atención y ventas:** lunes 7:00–11:00 a.m.; martes a viernes 7:00 a.m.–3:00 p.m.; sábado 7:00–11:00 a.m.; domingo cerrado.
-- **Entregas únicamente miércoles y jueves**, 8:00 a.m.–3:00 p.m., primera fecha 8 días después del pedido, domicilio $7.000, solo Bogotá D.C.
+- **Entregas únicamente martes y miércoles**, 8:00 a.m.–3:00 p.m., primera fecha 8 días después del pedido, domicilio $7.000, solo Bogotá D.C.
 - Cierres: 24, 25 y 31 de diciembre y 1 de enero.
 
 ## 3. Pendientes inmediatos
@@ -41,8 +41,8 @@ Rama `claude/nice-meitner-kl0vja` (commits `9996344` y `ce66da0`):
 5. **Search Console** (el usuario pidió hacerlo después de las fechas): enviar `sitemap.xml` en la propiedad `www.freshpickfruits.com`; solicitar indexación de `/` y `/arandanos-a-domicilio-bogota` (mejor **después** del despliegue del PR); opcional `/en/arandanos-a-domicilio-bogota`. Cuenta: `freshpickfrutas@gmail.com`.
 
 ## 4. Pendientes del lado del usuario (no los puede hacer Claude)
-- **#5 Ficha de Google:** aplicar el borrador. Nombre `Fresh Pick Fruits`; sitio web `https://www.freshpickfruits.com/arandanos-a-domicilio-bogota`; teléfono +57 317 893 1026; dirección oculta y zona de servicio Bogotá D.C.; horario y cierres de arriba; categoría (p. ej. tienda de frutas y verduras); 8–10 fotos reales. **Descripción** (ajustada a miércoles y jueves):
-  > Arándanos frescos de alta montaña, cosechados a mano en nuestra finca en Guasca (Cundinamarca), a más de 2.800 m.s.n.m., y entregados en Bogotá D.C. Venta directa del productor en estuches de 125 g, 250 g y 500 g. Hacemos entregas a domicilio los miércoles y jueves de 8:00 a.m. a 3:00 p.m.; la primera fecha disponible es 8 días después de hacer el pedido. Domicilio: $7.000. Pedidos por WhatsApp o en nuestro sitio web.
+- **#5 Ficha de Google:** aplicar el borrador. Nombre `Fresh Pick Fruits`; sitio web `https://www.freshpickfruits.com/arandanos-a-domicilio-bogota`; teléfono +57 317 893 1026; dirección oculta y zona de servicio Bogotá D.C.; horario y cierres de arriba; categoría (p. ej. tienda de frutas y verduras); 8–10 fotos reales. **Descripción** (ajustada a martes y miércoles):
+  > Arándanos frescos de alta montaña, cosechados a mano en nuestra finca en Guasca (Cundinamarca), a más de 2.800 m.s.n.m., y entregados en Bogotá D.C. Venta directa del productor en estuches de 125 g, 250 g y 500 g. Hacemos entregas a domicilio los martes y miércoles de 8:00 a.m. a 3:00 p.m.; la primera fecha disponible es 8 días después de hacer el pedido. Domicilio: $7.000. Pedidos por WhatsApp o en nuestro sitio web.
 - **#6 Reseñas:** enviar el mensaje de reseñas (2 o 3 por semana, sin incentivos ni filtrar clientes) y reportar la reseña de ANDEAN FRUIT COMPANY SAS (los dueños no pueden borrarla).
 - **#8 Verificación en dos pasos** en `info@freshpickfruits.com` y `freshpickfrutas@gmail.com` (guardar códigos de respaldo; no cambiar contraseñas, para no revocar el acceso de Gmail del video diario).
 - **#7** Confirmar entregas y cierres de diciembre (ver pregunta 3 de la sección 3).

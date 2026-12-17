@@ -62,10 +62,10 @@ export function suggestDispatchDate(order: Pick<FirestoreOrder, 'deliveryDate'>)
   return localDay(d);
 }
 
-/** Deliveries are made on Wednesdays and Thursdays. */
+/** Deliveries are made on Tuesdays and Wednesdays. */
 export function isDeliveryDay(isoDay: string): boolean {
   const wd = new Date(isoDay + 'T12:00:00').getDay();
-  return wd === 3 || wd === 4;
+  return wd === 2 || wd === 3;
 }
 
 export function normalizeStatus(status: string): OrderStatus {

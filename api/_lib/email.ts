@@ -65,7 +65,7 @@ export function plantilla(opts: { titulo: string; preheader: string; cuerpo: str
       </td></tr>
       <tr><td style="background:${MARCA.claro};border-top:1px solid ${MARCA.borde};padding:18px 24px;font-family:Arial,sans-serif;font-size:12px;line-height:1.6;color:#6B5A73;text-align:center">
         <strong style="color:${MARCA.morado}">${esc(MARCA.eslogan)}</strong><br>
-        Cultivados a más de 2.800 m.s.n.m. en Guasca, Cundinamarca · Entregas en Bogotá D.C., miércoles y jueves<br>
+        Cultivados a más de 2.800 m.s.n.m. en Guasca, Cundinamarca · Entregas en Bogotá D.C., martes y miércoles<br>
         <a href="${MARCA.whatsappLink}" style="color:${MARCA.morado}">WhatsApp ${MARCA.whatsapp}</a> · <a href="${SITIO}" style="color:${MARCA.morado}">freshpickfruits.com</a> · <a href="mailto:${MARCA.correo}" style="color:${MARCA.morado}">${MARCA.correo}</a>
       </td></tr>
     </table>
@@ -112,7 +112,7 @@ export async function sendOrderReceived(order: Record<string, any>): Promise<'se
       ['Pedido', `<strong>${esc(order.orderNumber)}</strong>`],
       ['Productos', listaProductos(order)],
       ['Total', `<strong>${esc(cop(Number(order.total)))}</strong> (domicilio incluido)`],
-      ['Entrega', esc(order.deliveryDate || 'Miércoles o jueves, 8:00 a.m. a 3:00 p.m.')],
+      ['Entrega', esc(order.deliveryDate || 'Martes o miércoles, 8:00 a.m. a 3:00 p.m.')],
       ['Dirección', esc(order.shippingAddress)],
     ]),
     parrafo(online
@@ -136,7 +136,7 @@ export async function sendPaymentConfirmed(order: Record<string, any>, amount: n
       ['Pedido', `<strong>${esc(order.orderNumber)}</strong>`],
       ['Pagado', `<strong>${esc(cop(amount))}</strong>`],
       ['Productos', listaProductos(order)],
-      ['Entrega', esc(order.deliveryDate || 'Miércoles o jueves, 8:00 a.m. a 3:00 p.m.')],
+      ['Entrega', esc(order.deliveryDate || 'Martes o miércoles, 8:00 a.m. a 3:00 p.m.')],
       ['Dirección', esc(order.shippingAddress)],
     ]),
     parrafo('<strong>Consejo:</strong> guárdalos en la nevera sin lavar y lávalos justo antes de comerlos; así se conservan más días.'),
@@ -177,7 +177,7 @@ export async function sendPaymentReminder(order: Record<string, any>): Promise<'
       ['Pedido', `<strong>${esc(order.orderNumber)}</strong>`],
       ['Productos', listaProductos(order)],
       ['Total', `<strong>${esc(cop(Number(order.total)))}</strong>`],
-      ['Entrega', esc(order.deliveryDate || 'Miércoles o jueves, 8:00 a.m. a 3:00 p.m.')],
+      ['Entrega', esc(order.deliveryDate || 'Martes o miércoles, 8:00 a.m. a 3:00 p.m.')],
     ]),
     parrafo(online
       ? 'Puedes completar el pago en línea (tarjeta, PSE o Nequi) desde <strong>Mi cuenta</strong>.'
@@ -203,7 +203,7 @@ export async function sendWelcome(user: { email: string; displayName?: string; u
     parrafo('Somos una familia que cultiva arándanos a más de 2.800 metros en Guasca, Cundinamarca. Los cosechamos a mano y los llevamos directo a tu puerta en Bogotá, sin intermediarios.'),
     recuadro([
       ['Estuches', '125 g $8.000 · 250 g $15.000 · 500 g $30.000'],
-      ['Entregas', 'Miércoles y jueves, 8:00 a.m. a 3:00 p.m., en Bogotá D.C.'],
+      ['Entregas', 'Martes y miércoles, 8:00 a.m. a 3:00 p.m., en Bogotá D.C.'],
       ['Domicilio', '$7.000'],
       ['Pago', 'Tarjeta, PSE, Nequi, transferencia o Bre-B'],
     ]),

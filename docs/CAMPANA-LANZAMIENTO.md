@@ -15,17 +15,17 @@
 | **Objetivos secundarios** | 15 clientes que repiten en la ventana · 10 reseñas reales en Google · 300 contactos nuevos en la lista de difusión de WhatsApp · 5 solicitudes de plan mensual. |
 | **Código de campaña (UTM)** | `utm_campaign=lanzamiento-2026` |
 
-La meta de 40 es una base razonable sin pauta (≈10 por semana). Antes de arrancar, ajustarla con: (a) los pedidos de las últimas 4 semanas en `/admin` y (b) cuántos kilos puede alistar poscosecha por miércoles y jueves.
+La meta de 40 es una base razonable sin pauta (≈10 por semana). Antes de arrancar, ajustarla con: (a) los pedidos de las últimas 4 semanas en `/admin` y (b) cuántos kilos puede alistar poscosecha por martes y miércoles.
 
 ### Fechas que mandan la campaña
 
-Con las reglas actuales (`src/lib/pricing.ts`: entrega mínimo 8 días hábiles después, solo miércoles y jueves, cerrado 24, 25 y 31 dic y 1 ene):
+Con las reglas actuales (`src/lib/pricing.ts`: entrega mínimo 8 días hábiles después, solo martes y miércoles, cerrado 24, 25 y 31 dic y 1 ene):
 
 | Pedido hecho | Primera entrega posible |
 |---|---|
 | hasta el **martes 15 dic** | miércoles 23 dic (última antes de Navidad) |
-| 16 – 22 dic | miércoles 30 dic (última del año) |
-| 23 dic – 29 dic | miércoles 6 / jueves 7 ene |
+| 16 – 21 dic | martes 29 dic (22 dic: miércoles 30, última del año) |
+| 23 – 28 dic | martes 5 ene; 29 dic: miércoles 6 ene |
 
 Esto quiere decir que **el mensaje de "arándanos para Navidad" solo sirve hasta el 15 de diciembre**. Desde el 16 el mensaje pasa a "fin de año" y desde el 23 a "propósitos de año nuevo". (Si se decide abrir los martes 22 y 29 dic como excepción, pendiente del traspaso, cambia esta tabla.)
 
@@ -53,7 +53,7 @@ Aquí hay **dos públicos distintos**:
 > Hijos e hijas que hacen el mercado o los pedidos de sus papás, muchas veces desde otra parte de la ciudad. Les importa que llegue sin que el papá o la mamá tenga que salir, y poder pagar en línea por ellos.
 
 - **Lo que les importa:** fruta fresca y suave de buen sabor, entrega a la puerta, trato amable, poder pedir por WhatsApp o teléfono, que se cobre bien y sin complicaciones.
-- **Ventaja natural:** las entregas son **miércoles y jueves de 8:00 a.m. a 3:00 p.m.**, cuando la mayoría de los adultos mayores está en casa.
+- **Ventaja natural:** las entregas son **martes y miércoles de 8:00 a.m. a 3:00 p.m.**, cuando la mayoría de los adultos mayores está en casa.
 - **Ángulo:** "Fruta fresca de la finca, sin salir de casa" · "Pídeselos a tus papás y llegan a su puerta" (para los hijos: la dirección de entrega puede ser distinta a la de quien paga).
 - **Canales propios:** WhatsApp con atención por mensaje o llamada (pedido asistido: el equipo lo crea como pedido manual en `/admin`), Facebook (más que Instagram), grupos de parroquia, clubes y centros de día del adulto mayor, cajas de compensación, consultorios de nutricionistas y geriatras (tarjeta con QR y número de WhatsApp).
 - **Formato de las piezas:** letra grande, el número de WhatsApp visible, pocos pasos y sin jerga ("pago en línea" → "puede pagar con tarjeta, PSE, Nequi o transferencia").
@@ -94,7 +94,7 @@ Etapa: la mayoría está en **conocimiento** (no sabe que la marca existe). Por 
 | **Frescos de verdad:** de la planta a tu casa en pocos días. | Fotos y videos de la cosecha (video diario ya activo); fecha de cosecha en la publicación. |
 | **Directo del productor:** sin intermediarios, precio justo. | 500 g a $30.000 COP ($60/g); tabla de precios en `/arandanos-a-domicilio-bogota`. |
 | **Cultivados con estándares:** a más de 2.800 m.s.n.m., polinización natural, sin ceras artificiales. | Certificaciones GLOBALG.A.P., GRASP e ICA (mostrar el certificado o número). |
-| **Fácil de pedir:** en línea, pago seguro y entrega miércoles o jueves. | Recorrido de pedido en 3 pasos (video de pantalla). |
+| **Fácil de pedir:** en línea, pago seguro y entrega martes o miércoles. | Recorrido de pedido en 3 pasos (video de pantalla). |
 
 **Llamado a la acción:** "Haz tu pedido en freshpickfruits.com" (o "Escríbenos por WhatsApp").
 
@@ -287,7 +287,7 @@ Dependencias clave: el **pago en línea en producción** y la **Ficha de Google*
 
 ### Borrador: mensaje de lanzamiento (WhatsApp)
 
-> ¡Hola, [nombre]! 🫐 *Fresh Pick Fruits: Arándanos Premium de Sabor Intenso.* Te cuento algo que nos tiene muy contentos: ya puedes pedir nuestros arándanos de la finca en Guasca **en línea**, con entrega a domicilio en Bogotá los miércoles y jueves.
+> ¡Hola, [nombre]! 🫐 *Fresh Pick Fruits: Arándanos Premium de Sabor Intenso.* Te cuento algo que nos tiene muy contentos: ya puedes pedir nuestros arándanos de la finca en Guasca **en línea**, con entrega a domicilio en Bogotá los martes y miércoles.
 >
 > Los cosechamos a mano a más de 2.800 metros y te llegan directo, sin intermediarios. El estuche de 500 g cuesta $30.000.
 >

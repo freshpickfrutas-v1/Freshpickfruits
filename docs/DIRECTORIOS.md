@@ -12,7 +12,7 @@ Datos listos para copiar al registrarse en directorios del sector. Mantener igua
 | Actividad | Cultivo y venta directa de arándanos frescos (productor) |
 | Producto | Arándano (blueberry) fresco: estuches de 125 g, 250 g y 500 g; venta al por mayor por pallet |
 | Ubicación del cultivo | Vereda Santa Bárbara, Guasca, Cundinamarca (a más de 2.800 m.s.n.m.). Sin dirección exacta (decisión: no publicarla) |
-| Zona de entrega | Bogotá D.C. (domicilio miércoles y jueves, 8:00 a.m. – 3:00 p.m.) |
+| Zona de entrega | Bogotá D.C. (domicilio martes y miércoles, 8:00 a.m. – 3:00 p.m.) |
 | Teléfono / WhatsApp | +57 317 893 1026 |
 | Correo | info@freshpickfruits.com |
 | Correo mayoristas | gerencia@naugroupsas.com |
@@ -33,7 +33,7 @@ Datos listos para copiar al registrarse en directorios del sector. Mantener igua
 
 ## Descripción larga
 
-> Fresh Pick Fruits cultiva arándanos de alta montaña en la Vereda Santa Bárbara, Guasca (Cundinamarca), a más de 2.800 m.s.n.m. Cosechamos a mano, directo de la planta, con polinización natural y sin ceras artificiales, y contamos con certificación GLOBALG.A.P. Vendemos directo del productor en estuches de 125 g, 250 g y 500 g, con entrega a domicilio en Bogotá los miércoles y jueves, planes mensuales y venta al por mayor por pallet. Pedidos en freshpickfruits.com o por WhatsApp al +57 317 893 1026.
+> Fresh Pick Fruits cultiva arándanos de alta montaña en la Vereda Santa Bárbara, Guasca (Cundinamarca), a más de 2.800 m.s.n.m. Cosechamos a mano, directo de la planta, con polinización natural y sin ceras artificiales, y contamos con certificación GLOBALG.A.P. Vendemos directo del productor en estuches de 125 g, 250 g y 500 g, con entrega a domicilio en Bogotá los martes y miércoles, planes mensuales y venta al por mayor por pallet. Pedidos en freshpickfruits.com o por WhatsApp al +57 317 893 1026.
 
 Reglas: decir "planta", nunca "arbusto"; no decir "orgánico" ni "sin pesticidas"; sin promesas de salud.
 

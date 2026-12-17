@@ -23,7 +23,7 @@ export default function PublicHome() {
   const lang = useLang();
   usePageMeta({
     title: t('Fresh Pick | Arándanos frescos a domicilio en Bogotá, de la finca', 'Fresh Pick | Fresh blueberries delivered in Bogotá, from the farm'),
-    description: t('Arándanos de alta montaña (+2.800 m) cosechados a mano en Guasca, sin ceras ni químicos. Entrega a domicilio en Bogotá miércoles y jueves. Pide por WhatsApp.', 'High-mountain blueberries (2,800 m+) hand-picked in Guasca, Colombia, with no waxes or chemicals. Home delivery in Bogotá on Wednesdays and Thursdays. Order on WhatsApp.'),
+    description: t('Arándanos de alta montaña (+2.800 m) cosechados a mano en Guasca, sin ceras ni químicos. Entrega a domicilio en Bogotá martes y miércoles. Pide por WhatsApp.', 'High-mountain blueberries (2,800 m+) hand-picked in Guasca, Colombia, with no waxes or chemicals. Home delivery in Bogotá on Tuesdays and Wednesdays. Order on WhatsApp.'),
     path: '/',
   });
   const { addToCart } = useCart();

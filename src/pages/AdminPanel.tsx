@@ -1,7 +1,8 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import {
   LayoutDashboard, Package, Users, ShoppingBag, ArrowLeft, Leaf,
-  TrendingUp, Clock, AlertCircle, Box, Pencil, Trash2, Plus, X, Loader2, LogOut, UserCog, Repeat, Newspaper, ClipboardCheck, Share2
+  TrendingUp, Clock, AlertCircle, Box, Pencil, Trash2, Plus, X, Loader2, LogOut, UserCog, Repeat, Newspaper, ClipboardCheck, Share2,
+  Wrench, ExternalLink, ShieldCheck, QrCode
 } from 'lucide-react';
 import {
   subscribeProducts, addProduct, updateProduct, deleteProduct,
@@ -217,7 +218,7 @@ function ProductFormModal({
   );
 }
 
-type AdminTab = 'resumen' | 'pedidos' | 'suscripciones' | 'productos' | 'aprobaciones' | 'contenido' | 'redes' | 'clientes' | 'equipo';
+type AdminTab = 'resumen' | 'pedidos' | 'suscripciones' | 'productos' | 'aprobaciones' | 'contenido' | 'redes' | 'clientes' | 'equipo' | 'danos';
 
 /** Which team roles can open each tab. Phase 2 refines this per workflow step. */
 const TAB_ROLES: Record<AdminTab, UserRole[]> = {
@@ -230,6 +231,7 @@ const TAB_ROLES: Record<AdminTab, UserRole[]> = {
   redes: ['admin'],
   clientes: ['admin', 'contabilidad'],
   equipo: ['admin'],
+  danos: ['admin'],
 };
 
 function SubscriptionsTab({ role, email }: { role: UserRole | null; email: string }) {
@@ -251,6 +253,55 @@ function SubscriptionsTab({ role, email }: { role: UserRole | null; email: strin
       )}
       <SubscriptionsBoard items={items} loading={loading} role={role} userEmail={email} />
     </>
+  );
+}
+
+/** App de mantenimiento de la finca (Andean Fruit Company): se abre desde aquí. */
+const DAMAGES_APP_URL = 'https://gestion-danos-locativos.vercel.app';
+
+function DamagesAppTab({ email }: { email: string }) {
+  return (
+    <div className="space-y-4">
+      <h1 className="text-2xl font-black tracking-tight text-[#2F183C] font-display">Gestión de daños locativos</h1>
+      <p className="text-sm text-stone-600">
+        Reportes de daños en la finca, asignación de cuadrillas, verificación de arreglos y carnets del personal de campo de Andean Fruit Company.
+      </p>
+
+      <div className="bg-white rounded-2xl border border-[#EADBEE] shadow-xs p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center gap-5">
+        <div className="w-14 h-14 rounded-2xl bg-[#F5ECF9] border border-[#DFCEE6] text-[#2F183C] flex items-center justify-center shrink-0">
+          <Wrench className="w-7 h-7" />
+        </div>
+        <div className="flex-1 min-w-0 space-y-1">
+          <p className="font-bold text-[#2F183C]">Panel de mantenimiento de la finca</p>
+          <p className="text-sm text-stone-600">
+            Se abre en una pestaña nueva. Entra con tu cuenta de Google autorizada{email ? <> (<span className="font-semibold">{email}</span>)</> : null}.
+          </p>
+        </div>
+        <a
+          href={DAMAGES_APP_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#2F183C] text-white text-sm font-bold hover:bg-[#432356] shrink-0"
+        >
+          Abrir gestión de daños <ExternalLink className="w-4 h-4" />
+        </a>
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div className="bg-white rounded-2xl border border-[#EADBEE] p-4 flex gap-3">
+          <ShieldCheck className="w-5 h-5 text-[#2F183C] shrink-0 mt-0.5" />
+          <p className="text-sm text-stone-600">
+            <span className="font-semibold text-[#2F183C]">Administración, gerencia y supervisión</span> entran con Google. Los correos se autorizan en esa app, en <span className="font-semibold">Equipo y roles</span>.
+          </p>
+        </div>
+        <div className="bg-white rounded-2xl border border-[#EADBEE] p-4 flex gap-3">
+          <QrCode className="w-5 h-5 text-[#2F183C] shrink-0 mt-0.5" />
+          <p className="text-sm text-stone-600">
+            <span className="font-semibold text-[#2F183C]">Operarios de campo</span> entran desde el celular con su carnet (QR) y su cédula.
+          </p>
+        </div>
+      </div>
+    </div>
   );
 }
 
@@ -946,6 +997,7 @@ function AdminPanelInner() {
             { id: 'redes' as const, label: 'Redes sociales', icon: Share2 },
             { id: 'clientes' as const, label: 'Clientes', icon: Users },
             { id: 'equipo' as const, label: 'Equipo', icon: UserCog },
+            { id: 'danos' as const, label: 'Gestión de daños locativos', icon: Wrench },
           ]).filter(item => allowedTabs.includes(item.id)).map(item => (
             <button
               key={item.id}
@@ -964,6 +1016,8 @@ function AdminPanelInner() {
 
         <main className="lg:col-span-10 space-y-6">
           {tab === 'equipo' && user && <TeamTab currentUid={user.uid} />}
+
+          {tab === 'danos' && <DamagesAppTab email={user?.email ?? ''} />}
 
           {tab === 'aprobaciones' && <ReviewTab />}
 

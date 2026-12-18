@@ -82,7 +82,9 @@
     "https://pubmed.ncbi.nlm.nih.gov/43177672/",
     "https://pubmed.ncbi.nlm.nih.gov/43188394/",
     "https://pubmed.ncbi.nlm.nih.gov/43187546/",
-    "https://pubmed.ncbi.nlm.nih.gov/43177684/"
+    "https://pubmed.ncbi.nlm.nih.gov/43177684/",
+    "https://pubmed.ncbi.nlm.nih.gov/43208313/",
+    "https://pubmed.ncbi.nlm.nih.gov/43206430/"
   ],
   "historial": [
     {
@@ -941,6 +943,30 @@
       "fecha": "2026-12-17",
       "tipo": "video",
       "slug": "U5tc-N4qy1Q",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-18",
+      "tipo": "receta",
+      "slug": "lassi-de-arandanos",
+      "modo": "automatico"
+    },
+    {
+      "fecha": "2026-12-18",
+      "tipo": "noticia",
+      "slug": "impacto-de-las-coberturas-de-suelo-en-la-calidad-del-arandano",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-18",
+      "tipo": "noticia",
+      "slug": "dataset-spec-2b-espectroscopia-vis-nir-para-la-evaluacion-de-madurez-en",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-18",
+      "tipo": "video",
+      "slug": "yyPkL1E_HIo",
       "modo": "revision"
     }
   ]

@@ -1,0 +1,39 @@
+{
+  "title": "Blueberry Cardamom Lassi",
+  "excerpt": "Enjoy a creamy Fresh Pick blueberry lassi with an aromatic touch of cardamom. A refreshing and smooth beverage with the natural sweetness of fruits from our land.",
+  "imageAlt": "Tall glass with creamy violet-colored blueberry lassi, garnished with ground cardamom and fresh blueberries.",
+  "ingredients": [
+    {
+      "text": "1 cup Fresh Pick blueberries",
+      "freshPick": true
+    },
+    {
+      "text": "1 cup unsweetened plain yogurt"
+    },
+    {
+      "text": "1/2 cup cold water or crushed ice"
+    },
+    {
+      "text": "1 tablespoon honey"
+    },
+    {
+      "text": "1/4 teaspoon ground cardamom"
+    },
+    {
+      "text": "1 teaspoon lemon juice"
+    }
+  ],
+  "steps": [
+    "In a blender pitcher, add the cup of plain yogurt and the cold water.",
+    "Add the Fresh Pick blueberries. These high-mountain blueberries, grown in Guasca, will give the preparation a beautiful violet hue and a silky texture.",
+    "Add the honey. We use half the usual sweetener because Fresh Pick blueberries have more natural sugar.",
+    "Add the ground cardamom and the teaspoon of lemon juice to enhance the spiced aromas.",
+    "Blend on high speed for 1 to 2 minutes until you get a smooth, frothy, and completely homogeneous mixture.",
+    "Serve immediately in two chilled glasses and garnish the top with whole blueberries."
+  ],
+  "tips": [
+    "Remember that when blending Fresh Pick blueberries, you do not need to overdo the sweetener; their high natural sugar content (13° to 15° Brix) allows you to reduce the honey by half compared to traditional recipes.",
+    "To keep the natural bloom and maximum freshness of your blueberries intact at home, store them refrigerated in their packaging and wash them only right before blending them."
+  ],
+  "imagenCredit": "Illustrative AI-generated image"
+}

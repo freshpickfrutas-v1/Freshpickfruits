@@ -1,0 +1,69 @@
+{
+  "slug": "pan-de-avena-y-arandanos",
+  "title": "Pan de Avena y Arándanos",
+  "excerpt": "Un pan esponjoso de avena y arándanos frescos, perfecto para tajadas nutritivas en los desayunos o meriendas del hogar.",
+  "imageAlt": "Rebanada de pan de avena casero horneado con jugosos arándanos incrustados en una tabla de madera.",
+  "category": "desayunos",
+  "extraCategories": [
+    "postres-saludables",
+    "snacks-meriendas"
+  ],
+  "prepMinutes": 15,
+  "cookMinutes": 45,
+  "restMinutes": 10,
+  "difficulty": "Fácil",
+  "servings": 8,
+  "ingredients": [
+    {
+      "text": "1 1/2 tazas de arándanos Fresh Pick",
+      "freshPick": true
+    },
+    {
+      "text": "2 tazas de harina de avena"
+    },
+    {
+      "text": "2 huevos"
+    },
+    {
+      "text": "1/4 taza de miel de abejas"
+    },
+    {
+      "text": "1/2 taza de leche entera o vegetal"
+    },
+    {
+      "text": "1/4 taza de aceite de coco derretido o de girasol"
+    },
+    {
+      "text": "1 cucharadita de polvo de hornear"
+    },
+    {
+      "text": "1/2 cucharadita de canela en polvo"
+    },
+    {
+      "text": "1 cucharadita de esencia de vainilla"
+    },
+    {
+      "text": "1 pizca de sal"
+    }
+  ],
+  "steps": [
+    "Precalienta el horno a 180 °C (350 °F) y engrasa un molde rectangular para pan.",
+    "En un tazón grande, mezcla la harina de avena, el polvo de hornear, la canela y la pizca de sal.",
+    "En otro recipiente, bate los huevos junto con la leche, el aceite, la vainilla y la miel. Usamos la mitad del endulzante habitual porque los arándanos Fresh Pick tienen más azúcar natural.",
+    "Vierte los ingredientes líquidos sobre los secos y mezcla suavemente con una espátula hasta integrar.",
+    "Agrega con delicadeza una taza de arándanos Fresh Pick, cultivados en las altas montañas de Guasca, cuidando de no romper la fruta para conservar sus jugos.",
+    "Pasa la mezcla al molde, distribuye la media taza restante de arándanos en la superficie y hornea entre 40 y 45 minutos hasta que al insertar un palillo salga limpio.",
+    "Deja reposar el pan en el molde durante 10 minutos antes de desmoldar sobre una rejilla para tajearlo con facilidad."
+  ],
+  "tips": [
+    "Al usar arándanos Fresh Pick en repostería, recuerda que su dulzor natural entre 13° y 15° Brix te permite reducir a la mitad la cantidad de miel o azúcar de tus recetas.",
+    "Espolvorear una cucharadita de harina de avena sobre los arándanos enteros antes de añadirlos a la masa evitará que se vayan al fondo del molde durante el horneado."
+  ],
+  "date": "2026-12-19",
+  "publicadoEn": "2026-12-19T17:59:59.789Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/pan-de-avena-y-arandanos.jpg"
+}

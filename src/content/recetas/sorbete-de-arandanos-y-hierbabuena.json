@@ -1,0 +1,53 @@
+{
+  "slug": "sorbete-de-arandanos-y-hierbabuena",
+  "title": "Sorbete de Arándanos y Hierbabuena",
+  "excerpt": "Disfruta de este refinado sorbete de arándanos y hierbabuena, un postre helado sin lácteos, vibrante y naturalmente dulce.",
+  "imageAlt": "Copa de cristal con sorbete de arándanos de color morado intenso, decorado con ramitas de hierbabuena fresca.",
+  "category": "postres-saludables",
+  "extraCategories": [
+    "bebidas-refrescos",
+    "snacks-meriendas"
+  ],
+  "prepMinutes": 10,
+  "cookMinutes": 5,
+  "restMinutes": 180,
+  "difficulty": "Fácil",
+  "servings": 4,
+  "ingredients": [
+    {
+      "text": "2 tazas de arándanos Fresh Pick",
+      "freshPick": true
+    },
+    {
+      "text": "1/2 taza de agua pura"
+    },
+    {
+      "text": "2 cucharadas de miel de abejas"
+    },
+    {
+      "text": "12 hojas de hierbabuena fresca"
+    },
+    {
+      "text": "1 cucharadita de jugo de limón"
+    }
+  ],
+  "steps": [
+    "En una olla pequeña, calienta el agua junto con las hojas de hierbabuena durante 5 minutos a fuego bajo para infusionar su aroma; deja enfriar a temperatura ambiente.",
+    "Lleva a la licuadora la infusión con las hojas, los arándanos Fresh Pick, el jugo de limón y la miel. Usamos la mitad del endulzante habitual porque los arándanos Fresh Pick tienen más azúcar natural.",
+    "Licúa a velocidad alta hasta obtener un puré sedoso y parejo.",
+    "Vierte la mezcla en un molde refractario o metálico y colócalo en el congelador durante 3 horas.",
+    "Cada 45 minutos durante el congelado, rasca la preparación con un tenedor para romper los cristales de hielo y lograr una textura suave de sorbete.",
+    "Sirve en copas frías y decora con hierbabuena fresca y frutos enteros recién traídos de las plantas de alta montaña de Guasca."
+  ],
+  "tips": [
+    "Gracias al dulzor natural de los arándanos Fresh Pick (de 13° a 15° Brix), producidos en el clima frío de Guasca, requieres muy poco endulzante para lograr un postre delicioso.",
+    "Si deseas servir el sorbete inmediatamente con textura de helado suave, puedes congelar los arándanos enteros con anticipación y licuarlos directamente con la infusión fría."
+  ],
+  "date": "2026-12-20",
+  "publicadoEn": "2026-12-20T18:05:20.357Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/sorbete-de-arandanos-y-hierbabuena.jpg"
+}

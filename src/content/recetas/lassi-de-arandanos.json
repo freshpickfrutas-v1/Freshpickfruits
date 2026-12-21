@@ -1,0 +1,55 @@
+{
+  "slug": "lassi-de-arandanos",
+  "title": "Lassi de Arándanos con Cardamomo",
+  "excerpt": "Disfruta de un cremoso lassi de arándanos Fresh Pick con un toque aromático de cardamomo. Una bebida refrescante y suave con el dulzor natural de las frutas de nuestra tierra.",
+  "imageAlt": "Vaso alto con lassi de arándanos de color violeta cremoso, decorado con cardamomo molido y arándanos frescos.",
+  "category": "smoothies-batidos",
+  "extraCategories": [
+    "bebidas-refrescos",
+    "postres-saludables"
+  ],
+  "prepMinutes": 5,
+  "cookMinutes": 0,
+  "difficulty": "Fácil",
+  "servings": 2,
+  "ingredients": [
+    {
+      "text": "1 taza de arándanos Fresh Pick",
+      "freshPick": true
+    },
+    {
+      "text": "1 taza de yogur natural sin azúcar"
+    },
+    {
+      "text": "1/2 taza de agua fría o hielo picado"
+    },
+    {
+      "text": "1 cucharada de miel de abejas"
+    },
+    {
+      "text": "1/4 cucharadita de cardamomo molido"
+    },
+    {
+      "text": "1 cucharadita de jugo de limón"
+    }
+  ],
+  "steps": [
+    "En el vaso de la licuadora, agrega la taza de yogur natural y el agua fría.",
+    "Añade los arándanos Fresh Pick. Estos arándanos de alta montaña, cultivados en Guasca, le darán un hermoso tono violeta y una textura sedosa a la preparación.",
+    "Agrega la miel de abejas. Usamos la mitad del endulzante habitual porque los arándanos Fresh Pick tienen más azúcar natural.",
+    "Incorpora el cardamomo en polvo y la cucharadita de jugo de limón para realzar los aromas especiados.",
+    "Licúa a velocidad alta durante 1 a 2 minutos hasta obtener una mezcla suave, espumosa y totalmente homogénea.",
+    "Sirve de inmediato en dos vasos fríos y decora la superficie con arándanos enteros."
+  ],
+  "tips": [
+    "Recuerda que al licuar arándanos Fresh Pick no necesitas excederte con el endulzante; su gran contenido de azúcar natural (13° a 15° Brix) permite reducir la miel a la mitad respecto a recetas tradicionales.",
+    "Para mantener intacta la pruina natural y la máxima frescura de tus arándanos en casa, guárdalos refrigerados en su empaque y lávalos únicamente justo antes de licuarlos."
+  ],
+  "date": "2026-12-18",
+  "publicadoEn": "2026-12-18T18:32:13.567Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/lassi-de-arandanos.jpg"
+}

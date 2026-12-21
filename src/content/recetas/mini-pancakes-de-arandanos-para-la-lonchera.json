@@ -1,0 +1,65 @@
+{
+  "slug": "mini-pancakes-de-arandanos-para-la-lonchera",
+  "title": "Mini Pancakes de Arándanos para la Lonchera",
+  "excerpt": "Mini pancakes esponjosos y doraditos con jugosos arándanos Fresh Pick, la opción ideal para empacar en la lonchera o disfrutar como merienda rápida.",
+  "imageAlt": "Mini pancakes dorados repletos de arándanos enteros servidos en un plato de madera.",
+  "category": "snacks-meriendas",
+  "extraCategories": [
+    "desayunos",
+    "postres-saludables"
+  ],
+  "prepMinutes": 10,
+  "cookMinutes": 10,
+  "difficulty": "Fácil",
+  "servings": 3,
+  "ingredients": [
+    {
+      "text": "1 taza de harina de trigo"
+    },
+    {
+      "text": "1 cucharadita de polvo de hornear"
+    },
+    {
+      "text": "1 pizca de sal"
+    },
+    {
+      "text": "1 cucharada de panela molida"
+    },
+    {
+      "text": "1 huevo grande"
+    },
+    {
+      "text": "3/4 de taza de leche entera o vegetal"
+    },
+    {
+      "text": "1 cucharadita de esencia de vainilla"
+    },
+    {
+      "text": "1 cucharada de mantequilla derretida"
+    },
+    {
+      "text": "1 taza de arándanos Fresh Pick",
+      "freshPick": true
+    }
+  ],
+  "steps": [
+    "En un tazón, mezcla la harina, el polvo de hornear y la sal. Agrega la panela molida; usamos la mitad del endulzante habitual porque los arándanos Fresh Pick tienen más azúcar natural.",
+    "En otro recipiente, bate el huevo junto con la leche, la mantequilla derretida y la esencia de vainilla hasta integrar completamente.",
+    "Vierte los ingredientes líquidos sobre los secos y mezcla con paciencia usando un batidor de mano solo hasta incorporar todo.",
+    "Incorpora con movimientos suaves los arándanos Fresh Pick, cosechados a mano en las altas montañas de Guasca, procurando dejarlos enteros para que liberen su jugo al cocinarse.",
+    "Engrasa ligeramente una sartén antiadherente con un poco de mantequilla y caliéntala a fuego medio-bajo.",
+    "Con ayuda de una cucharada sopera, vierte pequeñas porciones de la mezcla en la sartén formando disquitos de unos 4 a 5 cm.",
+    "Cocina por 2 minutos hasta que aparezcan pequeñas burbujas en la superficie, voltea cada mini pancake y cocina por 1 minuto adicional hasta que estén dorados."
+  ],
+  "tips": [
+    "Como los arándanos Fresh Pick cuentan con un dulzor natural de 13° a 15° Brix, puedes reducir el azúcar o panela a la mitad en la masa de tus panqueques sin perder el toque dulce perfecto.",
+    "Para llevar a la lonchera, deja enfriar los mini pancakes por completo sobre una rejilla antes de guardarlos en el recipiente; así evitarás que el vapor los humedezca."
+  ],
+  "date": "2026-12-21",
+  "publicadoEn": "2026-12-21T21:54:53.073Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/mini-pancakes-de-arandanos-para-la-lonchera.jpg"
+}

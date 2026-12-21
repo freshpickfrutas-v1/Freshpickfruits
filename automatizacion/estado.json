@@ -84,7 +84,8 @@
     "https://pubmed.ncbi.nlm.nih.gov/43187546/",
     "https://pubmed.ncbi.nlm.nih.gov/43177684/",
     "https://pubmed.ncbi.nlm.nih.gov/43208313/",
-    "https://pubmed.ncbi.nlm.nih.gov/43206430/"
+    "https://pubmed.ncbi.nlm.nih.gov/43206430/",
+    "https://pubmed.ncbi.nlm.nih.gov/43217661/"
   ],
   "historial": [
     {
@@ -991,6 +992,24 @@
       "fecha": "2026-12-20",
       "tipo": "video",
       "slug": "nWyj9IA_NM8",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-21",
+      "tipo": "receta",
+      "slug": "mini-pancakes-de-arandanos-para-la-lonchera",
+      "modo": "automatico"
+    },
+    {
+      "fecha": "2026-12-21",
+      "tipo": "noticia",
+      "slug": "investigacion-explora-nanovehiculos-de-la-planta-de-arandano-para-el-ojo-seco",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-21",
+      "tipo": "video",
+      "slug": "phTaIoCjngw",
       "modo": "revision"
     }
   ]

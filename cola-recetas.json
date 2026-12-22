@@ -725,7 +725,9 @@
     "titulo": "Quinua con Leche y Arándanos",
     "categoria": "desayunos",
     "modo": "automatico",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "intentos": 1,
+    "ultimoError": "usa otras frutas como ingrediente: naranja"
   },
   {
     "orden": 81,

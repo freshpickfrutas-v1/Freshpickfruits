@@ -85,7 +85,8 @@
     "https://pubmed.ncbi.nlm.nih.gov/43177684/",
     "https://pubmed.ncbi.nlm.nih.gov/43208313/",
     "https://pubmed.ncbi.nlm.nih.gov/43206430/",
-    "https://pubmed.ncbi.nlm.nih.gov/43217661/"
+    "https://pubmed.ncbi.nlm.nih.gov/43217661/",
+    "https://pubmed.ncbi.nlm.nih.gov/43227630/"
   ],
   "historial": [
     {
@@ -1022,6 +1023,24 @@
       "fecha": "2026-12-22",
       "tipo": "video",
       "slug": "xQghcm7VRjU",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-23",
+      "tipo": "receta",
+      "slug": "quinua-con-leche-y-arandanos",
+      "modo": "automatico"
+    },
+    {
+      "fecha": "2026-12-23",
+      "tipo": "noticia",
+      "slug": "estudio-analiza-el-piceatannol-y-el-envejecimiento-timico-en-laboratorio",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-23",
+      "tipo": "video",
+      "slug": "gAa1HsGOUIY",
       "modo": "revision"
     }
   ]

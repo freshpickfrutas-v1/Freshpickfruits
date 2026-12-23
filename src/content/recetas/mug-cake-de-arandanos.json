@@ -1,0 +1,58 @@
+{
+  "slug": "mug-cake-de-arandanos",
+  "title": "Mug Cake de Arándanos en 3 Minutos",
+  "excerpt": "Un mug cake esponjoso y rápido preparado en el microondas, perfecto para calmar un antojo dulce en minutos con el dulzor natural de los arándanos Fresh Pick.",
+  "imageAlt": "Mug cake esponjoso de arándanos servido en una taza de cerámica blanca con arándanos frescos encima",
+  "category": "postres-saludables",
+  "extraCategories": [
+    "snacks-meriendas",
+    "desayunos"
+  ],
+  "prepMinutes": 2,
+  "cookMinutes": 1,
+  "restMinutes": 1,
+  "difficulty": "Fácil",
+  "servings": 1,
+  "ingredients": [
+    {
+      "text": "4 cucharadas de harina de avena"
+    },
+    {
+      "text": "1/2 cucharadita de polvo de hornear"
+    },
+    {
+      "text": "1/2 cucharada de miel de abejas o panela molida"
+    },
+    {
+      "text": "3 cucharadas de leche"
+    },
+    {
+      "text": "1 cucharadita de aceite de coco o mantequilla derretida"
+    },
+    {
+      "text": "1/4 cucharadita de extracto de vainilla"
+    },
+    {
+      "text": "2 cucharadas de arándanos Fresh Pick",
+      "freshPick": true
+    }
+  ],
+  "steps": [
+    "En una taza alta apta para microondas, mezcla la harina de avena y el polvo de hornear con ayuda de un tenedor.",
+    "Agrega la leche, el aceite de coco, la vainilla y la miel. Usamos la mitad del endulzante habitual porque los arándanos Fresh Pick tienen más azúcar natural. Integra muy bien hasta lograr una mezcla uniforme.",
+    "Incorpora con cuidado los arándanos Fresh Pick enteros. Al cocinarse, estos frutos de alta montaña cultivados en Guasca soltarán su jugo dulce y jugoso en cada bocado.",
+    "Lleva la taza al microondas a potencia alta durante 60 a 70 segundos. Verás cómo la masa crece y la superficie queda firme pero esponjosa.",
+    "Deja reposar la taza durante 1 minuto fuera del microondas para que el mug cake tome cuerpo y no te quemes al disfrutarlo."
+  ],
+  "tips": [
+    "Como los arándanos Fresh Pick alcanzan de 13° a 15° Brix de dulzura natural en nuestras plantas, siempre puedes reducir la cantidad de azúcar o miel a la mitad en este tipo de postres individuales.",
+    "Para mantener la frescura de tus arándanos Fresh Pick en casa, guárdalos en la nevera sin lavar dentro de su empaque para conservar intacta su capa protectora natural."
+  ],
+  "date": "2026-12-22",
+  "publicadoEn": "2026-12-22T20:07:18.632Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/mug-cake-de-arandanos.jpg"
+}

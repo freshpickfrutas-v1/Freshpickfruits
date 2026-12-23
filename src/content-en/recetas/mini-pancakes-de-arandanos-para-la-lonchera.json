@@ -1,0 +1,49 @@
+{
+  "title": "Blueberry Mini Pancakes for the Lunchbox",
+  "excerpt": "Fluffy, golden mini pancakes filled with juicy Fresh Pick blueberries, the ideal option to pack in lunchboxes or enjoy as a quick snack.",
+  "imageAlt": "Golden mini pancakes packed with whole blueberries served on a wooden plate.",
+  "ingredients": [
+    {
+      "text": "1 cup wheat flour"
+    },
+    {
+      "text": "1 teaspoon baking powder"
+    },
+    {
+      "text": "1 pinch of salt"
+    },
+    {
+      "text": "1 tablespoon ground panela (unrefined cane sugar)"
+    },
+    {
+      "text": "1 large egg"
+    },
+    {
+      "text": "3/4 cup whole or plant-based milk"
+    },
+    {
+      "text": "1 teaspoon vanilla extract"
+    },
+    {
+      "text": "1 tablespoon melted butter"
+    },
+    {
+      "text": "1 cup Fresh Pick blueberries",
+      "freshPick": true
+    }
+  ],
+  "steps": [
+    "In a bowl, mix the flour, baking powder, and salt. Add the ground panela; we use half the usual sweetener because Fresh Pick blueberries have more natural sugar.",
+    "In another container, whisk the egg together with the milk, melted butter, and vanilla extract until fully combined.",
+    "Pour the liquid ingredients over the dry ones and gently mix using a hand whisk just until incorporated.",
+    "Gently fold in the Fresh Pick blueberries, hand-picked in the high mountains of Guasca, making sure to keep them whole so they release their juice as they cook.",
+    "Lightly grease a non-stick skillet with a little butter and heat it over medium-low heat.",
+    "Using a tablespoon, pour small portions of the batter into the skillet, forming little disks about 4 to 5 cm in size.",
+    "Cook for 2 minutes until small bubbles appear on the surface, flip each mini pancake, and cook for an additional minute until golden."
+  ],
+  "tips": [
+    "Since Fresh Pick blueberries feature a natural sweetness of 13° to 15° Brix, you can cut the sugar or panela in half in your pancake batter without losing the perfect sweet touch.",
+    "To pack for the lunchbox, let the mini pancakes cool completely on a wire rack before storing them in the container; this prevents steam from making them soggy."
+  ],
+  "imagenCredit": "Illustrative AI-generated image"
+}

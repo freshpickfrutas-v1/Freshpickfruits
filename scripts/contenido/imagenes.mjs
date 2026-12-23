@@ -80,7 +80,7 @@ const ESQUEMA_REVISION = {
  * Returns { archivo: { nombre, buffer }, url }, or { fallo: "motivos" } when every attempt fails (the piece stays a draft).
  */
 export async function crearImagen({ slug, promptImagen, queDebeMostrar }) {
-  const prompt = `${promptImagen}. Professional food photography, natural soft daylight, shallow depth of field, fresh blueberries clearly visible, appetizing, realistic, high detail, no text, no letters, no watermark, no logo.`;
+  const prompt = `${promptImagen}. Professional food photography, natural soft daylight, shallow depth of field, fresh blueberries clearly visible, appetizing, realistic, high detail, no text, no letters, no watermark, no logo, each object appears exactly once and is physically coherent (for example, each popsicle has exactly one stick, no duplicated or extra parts).`;
 
   const motivos = [];
   for (let intento = 1; intento <= INTENTOS_IMAGEN; intento++) {
@@ -110,6 +110,7 @@ Apruébala SOLO si se cumplen TODAS estas condiciones:
 1. Se ven arándanos (bayas azul oscuro/morado con corona en estrella), no uvas, moras ni otras frutas como protagonistas.
 2. Corresponde al tema indicado (el plato, bebida o escena).
 3. Parece una fotografía real y apetitosa: sin deformaciones, sin manos o dedos extraños, sin objetos derretidos o imposibles.
+   Cuenta los objetos repetidos y verifica que cada uno sea físicamente coherente: cada paleta o helado con UN solo palo (nunca palos extra, ni uno en cada extremo ni sobresaliendo por detrás de otra pieza), cada vaso con una sola base, cada cuchara con un solo mango, cada pieza con las partes que le corresponden (sin partes duplicadas, fusionadas, cortadas ni flotando). Si algo está duplicado, de más o fuera de lugar, rechaza la imagen.
 4. No contiene texto, letras, logos ni marcas de agua.
 Responde en español con {"aprobada": true/false, "motivo": "explicación breve"}.`
     }).catch(err => {

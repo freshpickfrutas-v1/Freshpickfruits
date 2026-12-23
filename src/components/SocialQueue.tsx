@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Loader2, Copy, ExternalLink } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import type { SocialPieces } from './GenerateSocialPieces';
@@ -44,7 +44,7 @@ export function SocialQueue() {
       body: body ? JSON.stringify(body) : undefined,
     });
     const json = await res.json().catch(() => ({}));
-    if (!res.ok) throw new Error(json.error || `Error ${res.status}`);
+    if (!res.ok) throw Object.assign(new Error(json.error || `Error ${res.status}`), { incierto: Array.isArray(json.incierto) });
     return json;
   }
 
@@ -87,19 +87,33 @@ export function SocialQueue() {
   const piezasDe = (it: QueueItem) => edits[it.id] ?? it.pieces;
   const editar = (it: QueueItem, cambio: Partial<SocialPieces>) => setEdits(e => ({ ...e, [it.id]: { ...piezasDe(it), ...cambio } }));
 
-  async function publicar(it: QueueItem) {
+  // Ids que ya se están publicando: un doble clic no manda dos peticiones.
+  const publicando = useRef(new Set<string>());
+
+  async function publicar(it: QueueItem, reintentarIncierto = false) {
     const conIg = !!it.imageUrl;
-    if (!window.confirm(`¿Aprobar y publicar "${it.title}" en Facebook${conIg ? ' e Instagram' : ''}? Se verá público de inmediato.`)) return;
+    if (publicando.current.has(it.id)) return;
+    if (!reintentarIncierto && !window.confirm(`¿Aprobar y publicar "${it.title}" en Facebook${conIg ? ' e Instagram' : ''}? Se verá público de inmediato.`)) return;
+    publicando.current.add(it.id);
     setBusy(it.id); setError(''); setMsg('');
     try {
-      const r = await call({ accion: 'publicar', id: it.id, pieces: piezasDe(it) });
+      const r = await call({ accion: 'publicar', id: it.id, pieces: piezasDe(it), ...(reintentarIncierto ? { reintentarIncierto: true } : {}) });
       const partes = Object.entries(r.resultados as Record<string, Resultado>).map(([k, v]) => `${REDES[k as keyof typeof REDES] ?? k}: ${v.ok ? 'publicado' : `falló (${v.error})`}`);
       setMsg(partes.join(' · '));
       setMsgOk(Object.values(r.resultados as Record<string, Resultado>).every(v => v.ok));
       await load();
     } catch (err) {
-      setError(err instanceof Error ? err.message : 'No se pudo publicar.');
-    } finally { setBusy(''); }
+      const mensaje = err instanceof Error ? err.message : 'No se pudo publicar.';
+      // Un intento anterior se cortó: puede que la red sí haya publicado. Solo se repite si el administrador lo confirma.
+      if (!reintentarIncierto && (err as { incierto?: boolean })?.incierto) {
+        publicando.current.delete(it.id);
+        setBusy('');
+        if (window.confirm(`${mensaje}\n\n¿Ya revisaste y quieres publicar de nuevo?`)) await publicar(it, true);
+        else setError(mensaje);
+        return;
+      }
+      setError(mensaje);
+    } finally { publicando.current.delete(it.id); setBusy(''); }
   }
 
   async function rechazar(it: QueueItem) {

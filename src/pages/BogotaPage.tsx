@@ -243,6 +243,10 @@ export default function BogotaPage() {
               <a href={withLang('/#faq', lang)} className="font-semibold text-[#7B4382] underline">{t('preguntas frecuentes', 'frequently asked questions')}</a>
               {t(' o escríbenos por WhatsApp.', ' or message us on WhatsApp.')}
             </p>
+            <p className="mt-2 text-sm text-stone-600">
+              {t('¿Quieres saber cómo elegir y conservar los arándanos? Lee la ', 'Want to know how to choose and store blueberries? Read the ')}
+              <a href={withLang('/arandanos-bogota', lang)} className="font-semibold text-[#7B4382] underline">{t('guía de arándanos en Bogotá', 'blueberries in Bogotá guide')}</a>.
+            </p>
           </div>
         </div>
       </section>

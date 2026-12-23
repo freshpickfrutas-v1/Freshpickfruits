@@ -13,6 +13,8 @@ export const BOGOTA_PATH = '/arandanos-a-domicilio-bogota';
 
 /** Página de planes mensuales (src/pages/PlansPage.tsx). */
 export const PLANS_PATH = '/planes-mensuales';
+/** Guía "arándanos Bogotá" (src/pages/ArandanosBogotaPage.tsx). */
+export const ARANDANOS_BOGOTA_PATH = '/arandanos-bogota';
 
 export const root = path.resolve(import.meta.dirname, '..');
 
@@ -91,7 +93,7 @@ export function prerenderPaths(content) {
   // Páginas mayoristas.
   paths.push(...WHOLESALE_PATHS);
   // Página de arándanos a domicilio en Bogotá.
-  paths.push(BOGOTA_PATH, PLANS_PATH);
+  paths.push(BOGOTA_PATH, ARANDANOS_BOGOTA_PATH, PLANS_PATH);
   // Mismas páginas en inglés bajo /en.
   return [...paths, ...paths.map(p => (p === '/' ? '/en' : `/en${p}`))];
 }

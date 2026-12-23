@@ -97,6 +97,11 @@ export const Footer: React.FC = () => {
                 </a>
               </li>
               <li>
+                <a href="/arandanos-bogota" className="hover:text-[#DDA83A] transition-colors">
+                  {t('Arándanos en Bogotá: guía', 'Blueberries in Bogotá: guide')}
+                </a>
+              </li>
+              <li>
                 <a href="/planes-mensuales" className="hover:text-[#DDA83A] transition-colors">
                   {t('Planes mensuales', 'Monthly plans')}
                 </a>

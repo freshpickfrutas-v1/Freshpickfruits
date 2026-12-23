@@ -27,7 +27,7 @@ export default function BogotaPage() {
   const fruits = localizeList(FRUITS_DATA, FRUITS_EN, lang);
 
   usePageMeta({
-    title: t('Arándanos a domicilio en Bogotá, de la finca | Fresh Pick', 'Fresh blueberries delivered in Bogotá, straight from the farm | Fresh Pick'),
+    title: t('Arándanos a domicilio en Bogotá | Fresh Pick', 'Fresh blueberries delivered in Bogotá | Fresh Pick'),
     description: t(
       'Arándanos de alta montaña cosechados en Guasca y entregados en Bogotá. Estuches de 125 g a 500 g desde $8.000, domicilio $7.000, miércoles y jueves.',
       'High-mountain blueberries picked in Guasca and delivered in Bogotá. Boxes of 125 g to 500 g from COP 8,000, delivery COP 7,000, Wednesdays and Thursdays.'

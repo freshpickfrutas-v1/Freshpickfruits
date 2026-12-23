@@ -2,6 +2,7 @@
 // La cola de revisión vive en Firestore: colección social_queue (solo se toca desde el servidor).
 import { GoogleGenAI } from '@google/genai';
 import { adminDb } from './admin.js';
+import { FieldValue } from 'firebase-admin/firestore';
 import firebaseConfig from '../../firebase-applet-config.json' with { type: 'json' };
 import { REGLA_VOCABULARIO, sinArbustoEn } from '../../src/lib/vocabulario.mjs';
 
@@ -23,7 +24,8 @@ export type Piezas = {
   facebook: { copy: string };
   x: { copy: string };
 };
-export type Resultado = { ok: boolean; id?: string; error?: string };
+/** `intentando` queda guardado mientras se publica; si la función se corta, no se sabe si la red llegó a publicar. */
+export type Resultado = { ok: boolean; id?: string; error?: string; intentando?: string };
 
 // ---------- Autenticación ----------
 
@@ -215,6 +217,27 @@ export async function publicarContenedor(id: string): Promise<{ id: string }> {
   const r = await graph(`/${limpio(process.env.META_IG_USER_ID)}/media_publish`, { creation_id: id });
   return { id: String(r.id) };
 }
+
+/**
+ * Candado para publicar una pieza: solo una petición a la vez (doble clic, reintento del navegador o dos ejecuciones del cron).
+ * Devuelve false si otra ya lo tiene. El candado caduca solo a los `minutos` por si la función se corta.
+ */
+export async function tomarCandado(ref: FirebaseFirestore.DocumentReference, minutos = 5, campo = 'publicando'): Promise<boolean> {
+  return adminDb().runTransaction(async tx => {
+    const snap = await tx.get(ref);
+    const desde = Date.parse(String((snap.data() as any)?.[campo] ?? ''));
+    if (Number.isFinite(desde) && Date.now() - desde < minutos * 60_000) return false;
+    tx.set(ref, { [campo]: new Date().toISOString() }, { merge: true });
+    return true;
+  });
+}
+
+export async function soltarCandado(ref: FirebaseFirestore.DocumentReference, campo = 'publicando'): Promise<void> {
+  await ref.update({ [campo]: FieldValue.delete() }).catch(err => console.error('soltarCandado', err));
+}
+
+/** Enlace sin parámetros (UTM, #): así se reconoce la misma pieza aunque el enlace lleve seguimiento. */
+export const enlaceBase = (url: string) => String(url ?? '').split('#')[0].split('?')[0].replace(/\/+$/, '');
 
 export async function intentar(fn: () => Promise<{ id: string }>): Promise<Resultado> {
   try { return { ok: true, ...(await fn()) }; }

@@ -13,7 +13,7 @@
 import { adminDb } from '../_lib/admin.js';
 import {
   SITIO, conUtm, crearBorradores, faltanVariablesMeta, generarPiezas, intentar, publicarFacebookVideo,
-  crearContenedorReel, estadoContenedor, publicarContenedor, type Piezas,
+  crearContenedorReel, estadoContenedor, publicarContenedor, soltarCandado, tomarCandado, type Piezas,
 } from '../_lib/social.js';
 import { buscarCorreosConVideo, descargarVideo, faltanVariablesGmail, gmailConfigurado } from '../_lib/gmail.js';
 import { subirVideo, type EntradaVideo } from '../_lib/repo.js';
@@ -83,7 +83,7 @@ async function faseCorreo(db: FirebaseFirestore.Firestore, simular: boolean): Pr
 // ---------------------------------------------------------------------------------------------------------------
 // Fase 2: de la página a Facebook e Instagram
 // ---------------------------------------------------------------------------------------------------------------
-async function fasePublicar(db: FirebaseFirestore.Firestore, simular: boolean): Promise<any> {
+async function fasePublicar(db: FirebaseFirestore.Firestore, simular: boolean, forzar = false): Promise<any> {
   const faltan = faltanVariablesMeta(true, true);
   if (faltan.length && !simular) return { error: `Faltan variables en Vercel: ${faltan.join(', ')}` };
 
@@ -100,58 +100,86 @@ async function fasePublicar(db: FirebaseFirestore.Firestore, simular: boolean): 
   for (const v of lista) {
     if (!v?.id || !v.archivo) continue;
     const ref = col.doc(v.id);
-    const est: any = (await ref.get()).data() ?? {};
-    if (est.facebook?.ok && est.instagram?.ok) { resultados.push({ id: v.id, estado: 'ya publicado' }); continue; }
-
-    const url = `${SITIO}${v.archivo}`;
-    const head = await fetch(url, { method: 'HEAD' }).catch(() => null);
-    if (!head?.ok) { resultados.push({ id: v.id, estado: `el archivo aún no está disponible (${url}); se reintenta en la próxima llamada` }); continue; }
-
-    const enlaceNoticia = v.noticiaSlug ? `${SITIO}/noticias/${v.noticiaSlug}` : SITIO;
+    // Candado: dos ejecuciones a la vez (cron repetido, llamada manual) no publican el mismo video dos veces.
+    if (!simular && !(await tomarCandado(ref, 10))) { resultados.push({ id: v.id, estado: 'otra ejecución lo está publicando; se omite' }); continue; }
     try {
-      if (!est.piezas) est.piezas = await generarPiezas({ tipo: 'video', title: v.titulo, excerpt: v.descripcion, url: enlaceNoticia });
-    } catch (err: any) {
-      resultados.push({ id: v.id, estado: `no se pudieron escribir los textos: ${String(err?.message ?? err).slice(0, 160)}` });
-      continue;
-    }
-    const piezas: Piezas = est.piezas;
-    // Durante la campaña de lanzamiento, el video cierra con el eslogan y cuenta para la campaña en GA4.
-    const hoy = hoyBogota().fecha;
-    const cierre = cierreCampana(hoy);
-    const utmVideo = campanaActiva(hoy) ? CAMPANA.id : 'video-diario';
-    const textoFacebook = `${piezas.facebook.copy}${cierre ? `\n\n${cierre}` : ''}\n\n${conUtm(enlaceNoticia, 'facebook', utmVideo)}`;
-    const textoInstagram = `${piezas.instagram.copy}${cierre ? `\n\n${cierre}` : ''}\n\n${piezas.instagram.hashtags.join(' ')}`.slice(0, 2200);
+      const est: any = (await ref.get()).data() ?? {};
+      if (est.facebook?.ok && est.instagram?.ok) { resultados.push({ id: v.id, estado: 'ya publicado' }); continue; }
 
-    if (simular) {
-      resultados.push({ id: v.id, estado: 'simulación: todo listo, no se publicó nada', archivo: url, bytes: Number(head.headers.get('content-length') ?? 0), textoFacebook, textoInstagram });
-      continue;
-    }
+      const url = `${SITIO}${v.archivo}`;
+      const head = await fetch(url, { method: 'HEAD' }).catch(() => null);
+      if (!head?.ok) { resultados.push({ id: v.id, estado: `el archivo aún no está disponible (${url}); se reintenta en la próxima llamada` }); continue; }
 
-    // Facebook: Meta descarga el video desde la dirección pública.
-    if (!est.facebook?.ok) est.facebook = await intentar(() => publicarFacebookVideo(url, textoFacebook, v.titulo));
-
-    // Instagram (Reel): se crea el contenedor, se espera a que Meta procese el video y se publica.
-    // Si tarda más de lo que permite la función, el contenedor queda guardado y la próxima llamada continúa.
-    if (!est.instagram?.ok) {
-      const ig: any = { ...(est.instagram ?? {}), ok: false };
+      const enlaceNoticia = v.noticiaSlug ? `${SITIO}/noticias/${v.noticiaSlug}` : SITIO;
       try {
-        if (!ig.containerId) ig.containerId = await crearContenedorReel(url, textoInstagram);
-        for (let i = 0; i < 8; i++) {
-          const e = await estadoContenedor(ig.containerId);
-          if (e.codigo === 'FINISHED') { ig.id = (await publicarContenedor(ig.containerId)).id; ig.ok = true; delete ig.error; delete ig.pendiente; break; }
-          if (e.codigo === 'ERROR' || e.codigo === 'EXPIRED') { ig.error = `Instagram no pudo procesar el video (${e.detalle ?? e.codigo})`; delete ig.containerId; break; }
-          await esperar(5000);
-        }
-        if (!ig.ok && !ig.error) ig.pendiente = 'Instagram sigue procesando el video; se publicará en la próxima llamada';
+        if (!est.piezas) est.piezas = await generarPiezas({ tipo: 'video', title: v.titulo, excerpt: v.descripcion, url: enlaceNoticia });
       } catch (err: any) {
-        console.error('video-diario instagram', err);
-        ig.error = String(err?.message ?? err).slice(0, 300);
+        resultados.push({ id: v.id, estado: `no se pudieron escribir los textos: ${String(err?.message ?? err).slice(0, 160)}` });
+        continue;
       }
-      est.instagram = ig;
-    }
+      const piezas: Piezas = est.piezas;
+      // Durante la campaña de lanzamiento, el video cierra con el eslogan y cuenta para la campaña en GA4.
+      const hoy = hoyBogota().fecha;
+      const cierre = cierreCampana(hoy);
+      const utmVideo = campanaActiva(hoy) ? CAMPANA.id : 'video-diario';
+      const textoFacebook = `${piezas.facebook.copy}${cierre ? `\n\n${cierre}` : ''}\n\n${conUtm(enlaceNoticia, 'facebook', utmVideo)}`;
+      const textoInstagram = `${piezas.instagram.copy}${cierre ? `\n\n${cierre}` : ''}\n\n${piezas.instagram.hashtags.join(' ')}`.slice(0, 2200);
 
-    await ref.set({ ...est, titulo: v.titulo, archivo: v.archivo, actualizadoEn: new Date().toISOString() }, { merge: true });
-    resultados.push({ id: v.id, facebook: est.facebook, instagram: est.instagram });
+      if (simular) {
+        resultados.push({ id: v.id, estado: 'simulación: todo listo, no se publicó nada', archivo: url, bytes: Number(head.headers.get('content-length') ?? 0), textoFacebook, textoInstagram });
+        continue;
+      }
+
+      // Facebook: Meta descarga el video desde la dirección pública.
+      // Un intento anterior que se cortó deja `intentando`: no se sabe si Facebook llegó a publicar. No se repite sin &forzar=1.
+      if (!est.facebook?.ok) {
+        if (est.facebook?.intentando && !forzar) {
+          est.facebook = { ...est.facebook, error: 'Un intento anterior se cortó y no se sabe si se publicó; revisa Facebook. Para reintentar: &forzar=1' };
+        } else {
+          await ref.update({ facebook: { ok: false, intentando: new Date().toISOString() } });
+          est.facebook = await intentar(() => publicarFacebookVideo(url, textoFacebook, v.titulo));
+          await ref.update({ facebook: est.facebook });
+        }
+      }
+
+      // Instagram (Reel): se crea el contenedor, se espera a que Meta procese el video y se publica.
+      // Si tarda más de lo que permite la función, el contenedor queda guardado y la próxima llamada continúa.
+      if (!est.instagram?.ok && est.instagram?.intentando && !forzar) {
+        est.instagram = { ...est.instagram, error: 'Un intento anterior se cortó y no se sabe si se publicó; revisa Instagram. Para reintentar: &forzar=1' };
+      } else if (!est.instagram?.ok) {
+        const ig: any = { ...(est.instagram ?? {}), ok: false };
+        delete ig.intentando;
+        try {
+          if (!ig.containerId) {
+            ig.containerId = await crearContenedorReel(url, textoInstagram);
+            await ref.update({ instagram: ig }); // el contenedor queda guardado: si la función se corta, no se crea otro
+          }
+          for (let i = 0; i < 8; i++) {
+            const e = await estadoContenedor(ig.containerId);
+            if (e.codigo === 'FINISHED') {
+              ig.intentando = new Date().toISOString();
+              await ref.update({ instagram: ig }); // marca antes de publicar: si se corta, no se publica por segunda vez sin confirmar
+              ig.id = (await publicarContenedor(ig.containerId)).id; ig.ok = true; delete ig.error; delete ig.pendiente; delete ig.intentando; break;
+            }
+            if (e.codigo === 'ERROR' || e.codigo === 'EXPIRED') { ig.error = `Instagram no pudo procesar el video (${e.detalle ?? e.codigo})`; delete ig.containerId; break; }
+            await esperar(5000);
+          }
+          if (!ig.ok && !ig.error) ig.pendiente = 'Instagram sigue procesando el video; se publicará en la próxima llamada';
+        } catch (err: any) {
+          console.error('video-diario instagram', err);
+          ig.error = String(err?.message ?? err).slice(0, 300);
+        }
+        est.instagram = ig;
+      }
+
+      // facebook e instagram se reemplazan enteros (update): con merge, la marca `intentando` de un intento anterior se quedaría.
+      const { facebook, instagram, ...resto } = est;
+      await ref.set({ ...resto, titulo: v.titulo, archivo: v.archivo, actualizadoEn: new Date().toISOString() }, { merge: true });
+      await ref.update({ ...(facebook ? { facebook } : {}), ...(instagram ? { instagram } : {}) });
+      resultados.push({ id: v.id, facebook: est.facebook, instagram: est.instagram });
+    } finally {
+      if (!simular) await soltarCandado(ref);
+    }
   }
   return { resultados };
 }
@@ -198,7 +226,7 @@ export default async function handler(req: any, res: any) {
   }
   if (fase !== 'correo') {
     try {
-      salida.publicacion = await fasePublicar(db, simular);
+      salida.publicacion = await fasePublicar(db, simular, req.query?.forzar === '1');
     } catch (err: any) {
       console.error('video-diario publicar', err);
       salida.publicacion = { error: String(err?.message ?? err).slice(0, 300) };

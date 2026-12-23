@@ -1,0 +1,60 @@
+{
+  "slug": "quinua-con-leche-y-arandanos",
+  "title": "Quinua con Leche y Arándanos",
+  "excerpt": "Un desayuno cremoso y reconfortante elaborado con quinua, aroma de canela y el dulzor natural de nuestros arándanos frescos de alta montaña.",
+  "imageAlt": "Tazón de quinua con leche cremosa, servida caliente y decorada con abundantes arándanos frescos y canela en polvo.",
+  "category": "desayunos",
+  "extraCategories": [
+    "postres-saludables",
+    "snacks-meriendas"
+  ],
+  "prepMinutes": 10,
+  "cookMinutes": 25,
+  "difficulty": "Fácil",
+  "servings": 4,
+  "ingredients": [
+    {
+      "text": "1 1/2 tazas de arándanos Fresh Pick",
+      "freshPick": true
+    },
+    {
+      "text": "1 taza de quinua lavada y escurrida"
+    },
+    {
+      "text": "2 tazas de agua"
+    },
+    {
+      "text": "2 tazas de leche entera o vegetal"
+    },
+    {
+      "text": "1 astilla de canela"
+    },
+    {
+      "text": "2 cucharadas de panela rallada o miel"
+    },
+    {
+      "text": "1/2 cucharadita de esencia de vainilla"
+    },
+    {
+      "text": "1 pizca de sal"
+    }
+  ],
+  "steps": [
+    "En una olla a fuego medio, cocina la quinua lavada con las 2 tazas de agua y la pizca de sal durante 12 minutos, hasta que el grano se abra y absorba el agua.",
+    "Vertió la leche, la astilla de canela y la esencia de vainilla en la olla. Mezcla bien y deja cocinar a fuego bajo por 10 minutos, revolviendo suavemente para lograr una consistencia cremosa.",
+    "Agrega la panela rallada. Usamos la mitad del endulzante habitual porque los arándanos Fresh Pick tienen más azúcar natural que complementa perfecto el plato.",
+    "Incorpora una taza de arándanos Fresh Pick a la preparación caliente y mezcla suavemente durante 3 minutos para que liberen su jugo suavemente sin deshacerse del todo.",
+    "Retira la astilla de canela, sirve la quinua tibia en tazones y decora por encima con la media taza restante de arándanos frescos enteros."
+  ],
+  "tips": [
+    "Nuestros arándanos Fresh Pick son cultivados en la Vereda Santa Bárbara en Guasca a más de 2.800 m.s.n.m., lo que les da entre 13° y 15° Brix de dulzor natural; por eso no hace falta añadir tanto endulzante a tus recetas cocinadas.",
+    "Puedes consumir esta preparación recién hecha y tibia para las mañanas frías, o guardarla en un recipiente hermético en la nevera hasta por 3 días para disfrutarla como un snack frío."
+  ],
+  "date": "2026-12-23",
+  "publicadoEn": "2026-12-23T19:45:33.566Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/quinua-con-leche-y-arandanos.jpg"
+}

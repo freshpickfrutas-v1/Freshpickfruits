@@ -1,0 +1,57 @@
+{
+  "slug": "leche-de-avena-casera-con-arandanos",
+  "title": "Leche de Avena Casera con Arándanos",
+  "excerpt": "Aprende a preparar una cremosa leche de avena casera teñida de un hermoso color morado con arándanos Fresh Pick. Una bebida vegetal fresca, suave y delicadamente endulzada para cualquier hora del día.",
+  "imageAlt": "Vaso con leche de avena casera con arándanos de color morado suave y arándanos frescos enteros encima de la mesa.",
+  "category": "bebidas-refrescos",
+  "extraCategories": [
+    "desayunos",
+    "snacks-meriendas"
+  ],
+  "prepMinutes": 10,
+  "cookMinutes": 0,
+  "restMinutes": 15,
+  "difficulty": "Fácil",
+  "servings": 4,
+  "ingredients": [
+    {
+      "text": "1 taza de avena en hojuelas"
+    },
+    {
+      "text": "4 tazas de agua bien fría"
+    },
+    {
+      "text": "1 taza de arándanos Fresh Pick",
+      "freshPick": true
+    },
+    {
+      "text": "1 cucharada de miel de abejas o panela molida"
+    },
+    {
+      "text": "1/2 cucharadita de extracto de vainilla"
+    },
+    {
+      "text": "1 pizca de sal marina"
+    }
+  ],
+  "steps": [
+    "Coloca la avena en hojuelas en un recipiente con agua tibia y déjala reposar durante 15 minutos para ablandarla. Luego escúrrela y enjuágala muy bien con agua fría en un colador.",
+    "Lleva a la licuadora la avena enjuagada, las 4 tazas de agua helada, la esencia de vainilla y la pizca de sal.",
+    "Agrega los arándanos Fresh Pick y la miel de abejas. Usamos la mitad del endulzante habitual porque los arándanos Fresh Pick tienen más azúcar natural, cultivados con dedicado cuidado en nuestras plantas de alta montaña en Guasca.",
+    "Licúa a velocidad alta durante solo 30 a 40 segundos. Es importante no sobrelicuar para evitar que la avena tome una consistencia viscosa.",
+    "Pasa la mezcla por una bolsa para leches vegetales o un lienzo de cocina muy fino sobre una jarra, exprimiendo suavemente con las manos hasta extraer todo el líquido.",
+    "Sirve de inmediato en vasos con hielo o guarda la leche en una jarra de vidrio bien tapada en el refrigerador."
+  ],
+  "tips": [
+    "Dado que los arándanos Fresh Pick cuentan con un dulzor natural de 13° a 15° Brix, puedes usar la mitad del endulzante que pediría una leche vegetal común sin sacrificar el sabor.",
+    "Al ser una preparación 100% natural sin espesantes, es normal que la leche se separe en la nevera. Simplemente agítala bien antes de servir.",
+    "No te deshagas del bagazo de avena y arándano que queda en el lienzo; puedes guardarlo e incorporarlo a la masa de tus arepas o galletas caseras."
+  ],
+  "date": "2026-12-24",
+  "publicadoEn": "2026-12-24T19:44:28.975Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/leche-de-avena-casera-con-arandanos.jpg"
+}

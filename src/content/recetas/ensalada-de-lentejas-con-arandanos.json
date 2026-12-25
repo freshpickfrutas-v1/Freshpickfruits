@@ -1,0 +1,67 @@
+{
+  "slug": "ensalada-de-lentejas-con-arandanos",
+  "title": "Ensalada de Lentejas con Arándanos",
+  "excerpt": "Una ensalada fresca y muy nutritiva que combina la textura de las lentejas al dente con el dulzor natural de los arándanos y un toque de queso campesino.",
+  "imageAlt": "Plato de ensalada de lentejas con arándanos frescos, queso campesino desmenuzado y cilantro en una mesa de madera.",
+  "category": "ensaladas-platos-frescos",
+  "extraCategories": [
+    "snacks-meriendas"
+  ],
+  "prepMinutes": 15,
+  "cookMinutes": 20,
+  "restMinutes": 15,
+  "difficulty": "Fácil",
+  "servings": 4,
+  "ingredients": [
+    {
+      "text": "1 taza de arándanos Fresh Pick",
+      "freshPick": true
+    },
+    {
+      "text": "1 taza de lentejas pardinas o comunes"
+    },
+    {
+      "text": "3 tazas de agua"
+    },
+    {
+      "text": "1/2 taza de queso campesino o feta desmenuzado"
+    },
+    {
+      "text": "1/4 de taza de cebolla roja picada finamente"
+    },
+    {
+      "text": "1/4 de taza de cilantro fresco picado"
+    },
+    {
+      "text": "2 cucharadas de aceite de oliva extra virgen"
+    },
+    {
+      "text": "1 cucharada de jugo de limón fresco"
+    },
+    {
+      "text": "1/2 cucharadita de miel de abejas"
+    },
+    {
+      "text": "Sal y pimienta al gusto"
+    }
+  ],
+  "steps": [
+    "Cocinar las lentejas en el agua con una pizca de sal a fuego medio durante 18 a 20 minutos, hasta que estén tiernas pero firmes al dente. Escurrir bien y dejar enfriar por completo.",
+    "En un tazón pequeño, macerar suavemente la mitad de los arándanos Fresh Pick con el jugo de limón y la miel. Usamos la mitad del endulzante habitual porque los arándanos Fresh Pick tienen más azúcar natural.",
+    "Agregar el aceite de oliva, una pizca de sal y pimienta al tazón con los arándanos macerados, mezclando enérgicamente con un tenedor hasta emulsionar la vinagreta.",
+    "En un ensaladero grande, mezclar las lentejas frías, la cebolla roja picada y el cilantro fresco.",
+    "Incorporar el resto de los arándanos Fresh Pick enteros —cultivados en la alta montaña de Guasca— y el queso campesino desmenuzado.",
+    "Bañar la ensalada con la vinagreta de arándanos, mezclar con delicadeza para mantener los ingredientes intactos y dejar reposar 15 minutos en la nevera antes de servir."
+  ],
+  "tips": [
+    "Como las plantas de Fresh Pick producen frutos con un dulzor natural de 13° a 15° Brix, al macerar los arándanos para el aderezo no necesitas añadir demasiado endulzante a la vinagreta.",
+    "Para conservar los arándanos frescos sobrantes en casa, guárdalos en la nevera dentro de su empaque original sin lavarlos hasta el momento exacto en que los vayas a consumir."
+  ],
+  "date": "2026-12-25",
+  "publicadoEn": "2026-12-25T19:31:01.070Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/ensalada-de-lentejas-con-arandanos.jpg"
+}

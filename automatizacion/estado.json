@@ -1054,6 +1054,18 @@
       "tipo": "video",
       "slug": "7Kcz_PhkOTA",
       "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-25",
+      "tipo": "receta",
+      "slug": "ensalada-de-lentejas-con-arandanos",
+      "modo": "automatico"
+    },
+    {
+      "fecha": "2026-12-25",
+      "tipo": "video",
+      "slug": "UdSeIHFYksk",
+      "modo": "revision"
     }
   ]
 }

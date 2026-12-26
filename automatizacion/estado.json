@@ -86,7 +86,8 @@
     "https://pubmed.ncbi.nlm.nih.gov/43208313/",
     "https://pubmed.ncbi.nlm.nih.gov/43206430/",
     "https://pubmed.ncbi.nlm.nih.gov/43217661/",
-    "https://pubmed.ncbi.nlm.nih.gov/43227630/"
+    "https://pubmed.ncbi.nlm.nih.gov/43227630/",
+    "https://www.eurekalert.org/news-releases/1156418"
   ],
   "historial": [
     {
@@ -1065,6 +1066,18 @@
       "fecha": "2026-12-25",
       "tipo": "video",
       "slug": "UdSeIHFYksk",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-26",
+      "tipo": "receta",
+      "slug": "avena-horneada-con-arandanos",
+      "modo": "automatico"
+    },
+    {
+      "fecha": "2026-12-26",
+      "tipo": "video",
+      "slug": "-OtL2M4c20k",
       "modo": "revision"
     }
   ]

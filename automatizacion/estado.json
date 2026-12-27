@@ -1079,6 +1079,18 @@
       "tipo": "video",
       "slug": "-OtL2M4c20k",
       "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-27",
+      "tipo": "receta",
+      "slug": "crema-batida-de-arandanos",
+      "modo": "automatico"
+    },
+    {
+      "fecha": "2026-12-27",
+      "tipo": "video",
+      "slug": "bMjpSbs23OI",
+      "modo": "revision"
     }
   ]
 }

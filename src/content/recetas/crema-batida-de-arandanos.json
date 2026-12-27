@@ -1,0 +1,53 @@
+{
+  "slug": "crema-batida-de-arandanos",
+  "title": "Crema Batida de Arándanos",
+  "excerpt": "Dale un toque sedoso y morado a tus postres con esta crema batida casera infusionada con arándanos frescos. Una preparación suave, cremosa y llena de sabor frutal.",
+  "imageAlt": "Tazón de vidrio con crema batida de arándanos de tono morado suave, coronada con arándanos frescos enteros.",
+  "category": "preparaciones-conservas",
+  "extraCategories": [
+    "postres-saludables",
+    "snacks-meriendas"
+  ],
+  "prepMinutes": 10,
+  "cookMinutes": 8,
+  "restMinutes": 20,
+  "difficulty": "Fácil",
+  "servings": 4,
+  "ingredients": [
+    {
+      "text": "1 taza de arándanos Fresh Pick",
+      "freshPick": true
+    },
+    {
+      "text": "1 taza de crema de leche fría para batir (mínimo 35% grasa)"
+    },
+    {
+      "text": "2 cucharadas de azúcar pulverizada"
+    },
+    {
+      "text": "1 cucharadita de extracto de vainilla"
+    },
+    {
+      "text": "1 cucharadita de jugo de limón"
+    }
+  ],
+  "steps": [
+    "En una ollita a fuego medio, cocina los arándanos Fresh Pick junto con el jugo de limón durante 6 a 8 minutos, machacándolos suavemente hasta formar un puré espeso.",
+    "Pasa la mezcla por un colador fino para retirar la piel y obtener un concentrado suave. Cultivados en las montañas de Guasca, estos arándanos aportan un tono morado intenso de forma 100% natural. Deja enfriar la reducción completamente en la nevera durante 20 minutos.",
+    "En un tazón previamente helado, vierte la crema de leche fría y comienza a batir a velocidad media.",
+    "Añade la vainilla, el azúcar pulverizada y el concentrado de arándanos frío. Usamos la mitad del endulzante habitual porque los arándanos Fresh Pick tienen más azúcar natural.",
+    "Sigue batiendo a velocidad media-alta hasta que se formen picos firmes y la crema tenga un color violeta homogéneo.",
+    "Sirve de inmediato sobre panqueques, tortas o fruta fresca, o conserva en la nevera en un recipiente hermético."
+  ],
+  "tips": [
+    "Para que la crema monte rápidamente y mantenga su estructura, mantén la crema de leche, las varillas de la batidora y el tazón en el congelador durante 15 minutos antes de preparar la receta.",
+    "Al procesar o cocinar la fruta, recuerda utilizar la mitad del azúcar recomendado en recetas tradicionales. Como nuestras plantas de arándano crecen en alta montaña con dulzor concentrado, la mezcla queda equilibrada sin necesidad de empalagar."
+  ],
+  "date": "2026-12-27",
+  "publicadoEn": "2026-12-27T18:40:04.680Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/crema-batida-de-arandanos.jpg"
+}

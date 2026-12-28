@@ -1,0 +1,51 @@
+{
+  "slug": "granizado-de-arandanos",
+  "title": "Granizado de Arándanos",
+  "excerpt": "Refréscate en cualquier momento con este irresistible granizado de arándanos casero. Una opción súper fácil, natural y llena de intenso sabor frutal.",
+  "imageAlt": "Vaso de cristal con granizado violeta de arándanos, decorado con arándanos frescos enteros por encima.",
+  "category": "bebidas-refrescos",
+  "extraCategories": [
+    "postres-saludables",
+    "snacks-meriendas"
+  ],
+  "prepMinutes": 10,
+  "cookMinutes": 0,
+  "difficulty": "Fácil",
+  "servings": 2,
+  "ingredients": [
+    {
+      "text": "1 1/2 tazas de arándanos Fresh Pick",
+      "freshPick": true
+    },
+    {
+      "text": "2 tazas de hielo en cubos"
+    },
+    {
+      "text": "1 cucharada de miel de abejas o panela molida"
+    },
+    {
+      "text": "1/2 taza de agua fría"
+    },
+    {
+      "text": "1 cucharadita de jugo de limón"
+    }
+  ],
+  "steps": [
+    "Lava suavemente los arándanos Fresh Pick con agua fría. Cosechados en la alta montaña de Guasca, llegan a tu mesa frescos y con toda su jugosidad intacta.",
+    "Añade en el vaso de la licuadora los arándanos Fresh Pick, la media taza de agua fría y el jugo de limón.",
+    "Agrega 1 cucharada de miel de abejas. Usamos la mitad del endulzante habitual porque los arándanos Fresh Pick tienen más azúcar natural.",
+    "Incorpora los cubos de hielo y licúa dando pequeñas pulsaciones hasta triturar el hielo por completo y lograr una textura suave y granizada.",
+    "Sirve de inmediato en dos vasos altos y disfruta bien frío con un pitillo."
+  ],
+  "tips": [
+    "Nuestros arándanos Fresh Pick crecen en plantas cuidadas con agua de manantial a más de 2.800 m.s.n.m. y poseen un dulzor natural entre 13° y 15° Brix, lo que te permite usar la mitad de azúcar o miel sin restar riqueza al sabor.",
+    "Para una textura aún más cremosa y firme, puedes congelar previamente los arándanos Fresh Pick en una bandeja antes de licuarlos."
+  ],
+  "date": "2026-12-28",
+  "publicadoEn": "2026-12-28T23:36:30.839Z",
+  "estado": "publicado",
+  "modo": "automatico",
+  "imagenTipo": "generada",
+  "imagenCredit": "Imagen ilustrativa generada con IA",
+  "image": "/img/generadas/granizado-de-arandanos.jpg"
+}

@@ -726,9 +726,10 @@
     "titulo": "Quinua con Leche y Arándanos",
     "categoria": "desayunos",
     "modo": "automatico",
-    "estado": "pendiente",
+    "estado": "publicado",
     "intentos": 1,
-    "ultimoError": "usa otras frutas como ingrediente: naranja"
+    "ultimoError": "usa otras frutas como ingrediente: naranja",
+    "fechaPublicacion": "2026-12-23"
   },
   {
     "orden": 81,
@@ -745,7 +746,8 @@
     "titulo": "Leche de Avena Casera con Arándanos",
     "categoria": "bebidas-refrescos",
     "modo": "automatico",
-    "estado": "pendiente"
+    "estado": "publicado",
+    "fechaPublicacion": "2026-12-24"
   },
   {
     "orden": 83,
@@ -753,7 +755,8 @@
     "titulo": "Ensalada de Lentejas con Arándanos",
     "categoria": "ensaladas-platos-frescos",
     "modo": "automatico",
-    "estado": "pendiente"
+    "estado": "publicado",
+    "fechaPublicacion": "2026-12-25"
   },
   {
     "orden": 84,
@@ -761,7 +764,8 @@
     "titulo": "Avena Horneada con Arándanos (Baked Oats)",
     "categoria": "desayunos",
     "modo": "automatico",
-    "estado": "pendiente"
+    "estado": "publicado",
+    "fechaPublicacion": "2026-12-26"
   },
   {
     "orden": 85,
@@ -769,7 +773,8 @@
     "titulo": "Crema Batida de Arándanos",
     "categoria": "preparaciones-conservas",
     "modo": "automatico",
-    "estado": "pendiente"
+    "estado": "publicado",
+    "fechaPublicacion": "2026-12-27"
   },
   {
     "orden": 86,
@@ -777,7 +782,9 @@
     "titulo": "Brochetas de Arándanos y Queso Campesino",
     "categoria": "snacks-meriendas",
     "modo": "automatico",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "intentos": 1,
+    "ultimoError": "no se consiguió una imagen aprobada: intento 1: rechazada: La imagen presenta incoherencias físicas en las brochetas, mostrando palillos unidos a tapas decorativas que no atraviesan los ingredientes de manera realista. | intento 2: rechazada: La imagen presenta inconsistencias físicas en los palillos de madera, apareciendo duplicados, flotando o atravesando los ingredientes de manera no realista. | intento 3: rechazada: Los palillos de madera presentan incoherencias físicas, estando aglomerados de forma confusa en la parte posterior sin formar brochetas bien definidas."
   },
   {
     "orden": 87,

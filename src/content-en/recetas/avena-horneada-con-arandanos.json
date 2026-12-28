@@ -1,0 +1,48 @@
+{
+  "title": "Baked Oatmeal with Blueberries (Baked Oats)",
+  "excerpt": "Enjoy a warm, comforting breakfast with this fluffy baked oatmeal, loaded with the natural sweetness of freshly baked Fresh Pick blueberries.",
+  "imageAlt": "Serving of baked oats served in a ramekin with warm, golden Fresh Pick blueberries on top.",
+  "ingredients": [
+    {
+      "text": "1 cup rolled oats"
+    },
+    {
+      "text": "1 cup milk or plant-based drink"
+    },
+    {
+      "text": "1 large egg"
+    },
+    {
+      "text": "1 tablespoon honey"
+    },
+    {
+      "text": "1 teaspoon baking powder"
+    },
+    {
+      "text": "1/2 teaspoon vanilla extract"
+    },
+    {
+      "text": "1 pinch ground cinnamon"
+    },
+    {
+      "text": "1 pinch salt"
+    },
+    {
+      "text": "Fresh Pick blueberries",
+      "freshPick": true
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 180 °C (350 °F) and lightly grease a small baking dish or two individual ramekins.",
+    "In a blender, combine the rolled oats, milk, egg, baking powder, vanilla extract, cinnamon, and salt. Blend until smooth and homogeneous.",
+    "Add the honey to the mixture. We use half the usual sweetener because Fresh Pick blueberries have more natural sugar. Blend for 5 more seconds to combine.",
+    "Gently fold half of the Fresh Pick blueberries into the mixture using a spatula. These high-altitude blueberries, grown in Guasca, add an incredible juicy contrast when baked.",
+    "Pour the mixture into the prepared molds and place the rest of the blueberries on top to garnish the dish.",
+    "Bake for 22 to 25 minutes, until the center is firm to the touch and the edges are golden brown. Let rest for 5 minutes before serving."
+  ],
+  "tips": [
+    "Thanks to the fact that our blueberry plants in Guasca produce fruit with a natural sweetness between 13° and 15° Brix, you can reduce added sweeteners in your baked recipes without losing flavor.",
+    "To keep the bloom or natural wax coating of Fresh Pick blueberries intact, store them in the refrigerator as they come and wash them only right before adding them to the oats."
+  ],
+  "imagenCredit": "Illustrative AI-generated image"
+}

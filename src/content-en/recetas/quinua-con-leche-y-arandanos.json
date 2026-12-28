@@ -1,0 +1,44 @@
+{
+  "title": "Quinoa Pudding with Blueberries",
+  "excerpt": "A creamy, comforting breakfast made with quinoa, a hint of cinnamon, and the natural sweetness of our high-altitude fresh blueberries.",
+  "imageAlt": "Bowl of creamy quinoa pudding, served warm and garnished with abundant fresh blueberries and ground cinnamon.",
+  "ingredients": [
+    {
+      "text": "1 1/2 cups Fresh Pick blueberries",
+      "freshPick": true
+    },
+    {
+      "text": "1 cup rinsed and drained quinoa"
+    },
+    {
+      "text": "2 cups water"
+    },
+    {
+      "text": "2 cups whole or plant-based milk"
+    },
+    {
+      "text": "1 cinnamon stick"
+    },
+    {
+      "text": "2 tablespoons grated panela (unrefined cane sugar) or honey"
+    },
+    {
+      "text": "1/2 teaspoon vanilla extract"
+    },
+    {
+      "text": "1 pinch of salt"
+    }
+  ],
+  "steps": [
+    "In a pot over medium heat, cook the rinsed quinoa with the 2 cups of water and the pinch of salt for 12 minutes, until the grain opens up and absorbs the water.",
+    "Pour the milk, cinnamon stick, and vanilla extract into the pot. Mix well and let cook over low heat for 10 minutes, stirring gently to achieve a creamy consistency.",
+    "Add the grated panela. We use half the usual sweetener because Fresh Pick blueberries have more natural sugar that perfectly complements the dish.",
+    "Stir one cup of Fresh Pick blueberries into the warm mixture and mix gently for 3 minutes so they release their juice without breaking apart completely.",
+    "Remove the cinnamon stick, serve the warm quinoa in bowls, and top with the remaining half cup of whole fresh blueberries."
+  ],
+  "tips": [
+    "Our Fresh Pick blueberries are grown in Vereda Santa Bárbara in Guasca at over 2,800 meters above sea level, giving them between 13° and 15° Brix of natural sweetness; that is why you do not need to add as much sweetener to your cooked recipes.",
+    "You can enjoy this dish fresh and warm on cold mornings, or store it in an airtight container in the refrigerator for up to 3 days to enjoy as a cold snack."
+  ],
+  "imagenCredit": "Illustrative AI-generated image"
+}

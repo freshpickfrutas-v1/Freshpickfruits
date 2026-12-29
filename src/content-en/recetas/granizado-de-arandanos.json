@@ -1,0 +1,35 @@
+{
+  "title": "Blueberry Slushie",
+  "excerpt": "Refresh yourself anytime with this irresistible homemade blueberry slushie. A super easy, natural option packed with intense fruity flavor.",
+  "imageAlt": "Glass cup with purple blueberry slushie, garnished with whole fresh blueberries on top.",
+  "ingredients": [
+    {
+      "text": "1 1/2 cups Fresh Pick blueberries",
+      "freshPick": true
+    },
+    {
+      "text": "2 cups ice cubes"
+    },
+    {
+      "text": "1 tablespoon honey or ground panela (unrefined cane sugar)"
+    },
+    {
+      "text": "1/2 cup cold water"
+    },
+    {
+      "text": "1 teaspoon lemon juice"
+    }
+  ],
+  "steps": [
+    "Gently wash the Fresh Pick blueberries with cold water. Harvested in the high mountains of Guasca, they arrive at your table fresh and with all their juice intact.",
+    "Add the Fresh Pick blueberries, half cup of cold water, and lemon juice to the blender pitcher.",
+    "Add 1 tablespoon of honey. We use half the usual sweetener because Fresh Pick blueberries have more natural sugar.",
+    "Add the ice cubes and blend in short pulses until the ice is completely crushed and a smooth, slushy texture is achieved.",
+    "Serve immediately in two tall glasses and enjoy ice-cold with a straw."
+  ],
+  "tips": [
+    "Our Fresh Pick blueberries grow on plants nurtured with spring water at over 2,800 m.a.s.l. and feature a natural sweetness between 13° and 15° Brix, allowing you to use half the sugar or honey without compromising rich flavor.",
+    "For an even creamier and firmer texture, you can pre-freeze the Fresh Pick blueberries on a tray before blending them."
+  ],
+  "imagenCredit": "Illustrative AI-generated image"
+}

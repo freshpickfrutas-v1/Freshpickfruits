@@ -783,8 +783,8 @@
     "categoria": "snacks-meriendas",
     "modo": "automatico",
     "estado": "pendiente",
-    "intentos": 1,
-    "ultimoError": "no se consiguió una imagen aprobada: intento 1: rechazada: La imagen presenta incoherencias físicas en las brochetas, mostrando palillos unidos a tapas decorativas que no atraviesan los ingredientes de manera realista. | intento 2: rechazada: La imagen presenta inconsistencias físicas en los palillos de madera, apareciendo duplicados, flotando o atravesando los ingredientes de manera no realista. | intento 3: rechazada: Los palillos de madera presentan incoherencias físicas, estando aglomerados de forma confusa en la parte posterior sin formar brochetas bien definidas."
+    "intentos": 2,
+    "ultimoError": "no se consiguió una imagen aprobada: intento 1: rechazada: La imagen presenta inconsistencias en la integración de los palitos de madera y artefactos visuales característicos de la inteligencia artificial. | intento 2: rechazada: La imagen presenta incoherencias físicas en la zona posterior del plato, donde los palillos de madera aparecen duplicados, mal posicionados y con ángulos de inserción no naturales. | intento 3: rechazada: La imagen presenta inconsistencias visuales e irrealismo en los palitos, los cuales atraviesan los arándanos de forma poco natural."
   },
   {
     "orden": 87,
@@ -800,7 +800,9 @@
     "titulo": "Bowl de Arroz Integral, Pollo y Arándanos",
     "categoria": "ensaladas-platos-frescos",
     "modo": "automatico",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "intentos": 1,
+    "ultimoError": "usa otras frutas como ingrediente: manzana"
   },
   {
     "orden": 89,

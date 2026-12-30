@@ -782,9 +782,9 @@
     "titulo": "Brochetas de Arándanos y Queso Campesino",
     "categoria": "snacks-meriendas",
     "modo": "automatico",
-    "estado": "pendiente",
-    "intentos": 2,
-    "ultimoError": "no se consiguió una imagen aprobada: intento 1: rechazada: La imagen presenta inconsistencias en la integración de los palitos de madera y artefactos visuales característicos de la inteligencia artificial. | intento 2: rechazada: La imagen presenta incoherencias físicas en la zona posterior del plato, donde los palillos de madera aparecen duplicados, mal posicionados y con ángulos de inserción no naturales. | intento 3: rechazada: La imagen presenta inconsistencias visuales e irrealismo en los palitos, los cuales atraviesan los arándanos de forma poco natural."
+    "estado": "borrador",
+    "intentos": 3,
+    "ultimoError": "no se consiguió una imagen aprobada: intento 1: rechazada: La imagen presenta incoherencias físicas en los palillos de madera, los cuales aparecen duplicados, cruzados de forma poco natural y desconectados de las brochetas. | intento 2: rechazada: Presenta inconsistencias físicas propias de la generación por IA, como palitos colocados de forma incoherente en los cubos de queso y elementos mal alineados en la composición. | intento 3: rechazada: La imagen presenta incoherencias físicas en los palillos de madera, los cuales aparecen colocados de forma poco natural y duplicada detrás del queso."
   },
   {
     "orden": 87,
@@ -792,7 +792,8 @@
     "titulo": "Granizado de Arándanos",
     "categoria": "bebidas-refrescos",
     "modo": "automatico",
-    "estado": "pendiente"
+    "estado": "publicado",
+    "fechaPublicacion": "2026-12-28"
   },
   {
     "orden": 88,
@@ -801,7 +802,7 @@
     "categoria": "ensaladas-platos-frescos",
     "modo": "automatico",
     "estado": "pendiente",
-    "intentos": 1,
+    "intentos": 2,
     "ultimoError": "usa otras frutas como ingrediente: manzana"
   },
   {

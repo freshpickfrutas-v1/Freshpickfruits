@@ -87,7 +87,8 @@
     "https://pubmed.ncbi.nlm.nih.gov/43206430/",
     "https://pubmed.ncbi.nlm.nih.gov/43217661/",
     "https://pubmed.ncbi.nlm.nih.gov/43227630/",
-    "https://www.eurekalert.org/news-releases/1156418"
+    "https://www.eurekalert.org/news-releases/1156418",
+    "https://pubmed.ncbi.nlm.nih.gov/43254188/"
   ],
   "historial": [
     {
@@ -1114,6 +1115,18 @@
       "fecha": "2026-12-30",
       "tipo": "video",
       "slug": "8eySPZACPds",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2026-12-31",
+      "tipo": "receta",
+      "slug": "bowl-de-arroz-integral-pollo-y-arandanos",
+      "modo": "automatico"
+    },
+    {
+      "fecha": "2026-12-31",
+      "tipo": "video",
+      "slug": "rCiVvgGJpeE",
       "modo": "revision"
     }
   ]

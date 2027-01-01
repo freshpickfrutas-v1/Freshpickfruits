@@ -88,7 +88,8 @@
     "https://pubmed.ncbi.nlm.nih.gov/43217661/",
     "https://pubmed.ncbi.nlm.nih.gov/43227630/",
     "https://www.eurekalert.org/news-releases/1156418",
-    "https://pubmed.ncbi.nlm.nih.gov/43254188/"
+    "https://pubmed.ncbi.nlm.nih.gov/43254188/",
+    "https://pubmed.ncbi.nlm.nih.gov/43262402/"
   ],
   "historial": [
     {
@@ -1127,6 +1128,18 @@
       "fecha": "2026-12-31",
       "tipo": "video",
       "slug": "rCiVvgGJpeE",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2027-01-01",
+      "tipo": "noticia",
+      "slug": "colorantes-naturales-de-arandanos-para-helados-avance-cientifico",
+      "modo": "revision"
+    },
+    {
+      "fecha": "2027-01-01",
+      "tipo": "video",
+      "slug": "V4_jz57vwu8",
       "modo": "revision"
     }
   ]

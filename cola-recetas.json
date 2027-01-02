@@ -801,9 +801,10 @@
     "titulo": "Bowl de Arroz Integral, Pollo y Arándanos",
     "categoria": "ensaladas-platos-frescos",
     "modo": "automatico",
-    "estado": "pendiente",
+    "estado": "publicado",
     "intentos": 2,
-    "ultimoError": "usa otras frutas como ingrediente: manzana"
+    "ultimoError": "usa otras frutas como ingrediente: manzana",
+    "fechaPublicacion": "2026-12-31"
   },
   {
     "orden": 89,
@@ -812,7 +813,7 @@
     "categoria": "preparaciones-conservas",
     "modo": "automatico",
     "estado": "pendiente",
-    "intentos": 1,
+    "intentos": 2,
     "ultimoError": "usa otras frutas como ingrediente: manzana"
   },
   {
@@ -822,8 +823,8 @@
     "categoria": "snacks-meriendas",
     "modo": "automatico",
     "estado": "pendiente",
-    "intentos": 1,
-    "ultimoError": "no se consiguió una imagen aprobada: intento 1: rechazada: La imagen presenta incoherencias visuales, como palitos de madera integrados de manera irreal en las galletas y semillas con una textura poco natural por la generación de IA. | intento 2: rechazada: La imagen presenta artefactos visuales de IA, mostrando galletas fusionadas e incoherencias en la integración de las bayas sobre la masa. | intento 3: rechazada: La imagen presenta elementos físicamente incoherentes, como palitos de madera fuera de lugar en las galletas y pequeños trazos que simulan texto."
+    "intentos": 2,
+    "ultimoError": "no se consiguió una imagen aprobada: intento 1: rechazada: La imagen presenta palitos de madera integrados de forma incoherente entre los crackers, mostrando fallos de composición típicos de la IA. | intento 2: rechazada: La imagen incluye un palito de madera incoherente sobresaliendo de una galleta, afectando su realismo. | intento 3: rechazada: La imagen presenta inconsistencias visuales en los detalles, como la colocación poco natural de los palitos en las galletas y elementos incoherentes en la escena."
   },
   {
     "orden": 91,

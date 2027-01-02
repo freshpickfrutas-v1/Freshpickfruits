@@ -59,7 +59,7 @@ export default function ArandanosBogotaPage() {
     {
       name: t('Directo del productor', 'Straight from the grower'),
       good: t('Sin intermediarios: sabes de qué finca viene y quién la cosechó. Así vendemos en Fresh Pick, desde Guasca.', 'No middlemen: you know which farm it comes from and who picked it. This is how we sell at Fresh Pick, from Guasca.'),
-      watch: t('Se pide con anticipación: la primera fecha de entrega es 8 días después del pedido.', 'You order ahead: the first delivery date is 8 days after the order.')
+      watch: t('Se pide con anticipación: cosechamos el día de tu entrega y la primera fecha es 8 días después del pedido.', 'You order ahead: we pick on your delivery day and the first date is 8 days after the order.')
     }
   ];
 

@@ -64,7 +64,7 @@ export default function BogotaPage() {
     {
       icon: <CalendarDays className="w-5 h-5" />,
       label: t('Cuándo llega', 'When it arrives'),
-      value: t('Entregamos miércoles y jueves de 8:00 a.m. a 3:00 p.m. La primera fecha disponible es 8 días después de hacer el pedido, según tu dirección y la ruta del domiciliario.', 'We deliver on Wednesdays and Thursdays from 8:00 a.m. to 3:00 p.m. The first available date is 8 days after placing the order, depending on your address and the courier route.')
+      value: t('Entregamos miércoles y jueves de 8:00 a.m. a 3:00 p.m. Cosechamos tus arándanos el día de tu entrega. La primera fecha disponible es 8 días después de hacer el pedido, según tu dirección y la ruta del domiciliario.', 'We deliver on Wednesdays and Thursdays from 8:00 a.m. to 3:00 p.m. We pick your blueberries on your delivery day. The first available date is 8 days after placing the order, depending on your address and the courier route.')
     },
     {
       icon: <MapPin className="w-5 h-5" />,
@@ -80,7 +80,7 @@ export default function BogotaPage() {
     },
     {
       q: t('¿Cuánto tardan en llegar?', 'How long does delivery take?'),
-      a: t('La primera fecha disponible es 8 días después de hacer el pedido; llega el miércoles o jueves que corresponda a tu dirección. No hacemos entregas el mismo día.', 'The first available date is 8 days after you place the order; it arrives on the Wednesday or Thursday that fits your address. We do not offer same-day delivery.')
+      a: t('La primera fecha disponible es 8 días después de hacer el pedido; llega el miércoles o jueves que corresponda a tu dirección. Cosechamos tus arándanos el día de tu entrega, así que la fruta llega horas después de cortada. No hacemos entregas el mismo día del pedido.', 'The first available date is 8 days after you place the order; it arrives on the Wednesday or Thursday that fits your address. We pick your blueberries on your delivery day, so the fruit arrives hours after it is picked. We do not offer same-day delivery.')
     },
     {
       q: t('¿Cuánto cuesta el kilo de arándanos?', 'How much is a kilo of blueberries?'),
@@ -226,6 +226,16 @@ export default function BogotaPage() {
                 <li>{t('Si la fruta no cumple el estándar al recibirla, la reemplazamos o te devolvemos el dinero.', 'If the fruit does not meet our standard on arrival, we replace it or refund you.')}</li>
               </ul>
             </div>
+          </div>
+
+          <div className="rounded-2xl bg-white border border-[#EADBEE] p-6">
+            <h2 className="text-xl font-black font-display text-[#2F183C]">{t('Por qué el pedido se entrega desde 8 días después', 'Why delivery starts 8 days after you order')}</h2>
+            <p className="mt-2 text-sm text-stone-700 leading-relaxed">
+              {t(
+                'Haces tu pedido hoy, lo cosechamos en la finca el día de tu entrega y sale directo a Bogotá. Cosechamos solo lo que ya está pedido y entregamos dos días a la semana, los miércoles y jueves, para que cada ruta salga completa y tu fruta llegue horas después de cortada.',
+                'You order today, we pick on the farm on your delivery day and it goes straight to Bogotá. We only pick what has already been ordered and deliver two days a week, Wednesdays and Thursdays, so that every route goes out full and your fruit arrives hours after it is picked.'
+              )}
+            </p>
           </div>
 
           <div>

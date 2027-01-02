@@ -62,7 +62,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           <div className="hidden sm:flex items-center gap-2 truncate">
             <span className="inline-flex items-center justify-center w-2 h-2 rounded-full bg-[#DDA83A] animate-pulse"></span>
             <span className="font-medium">{t('Arándanos frescos listos para pedidos', 'Fresh blueberries ready to order')}</span>
-            <span className="hidden sm:inline text-[#DFCEE6]">{t('· Cosecha del día en Guasca, Cundinamarca', '· Picked today in Guasca, Cundinamarca')}</span>
+            <span className="hidden sm:inline text-[#DFCEE6]">{t('· Cosechados el día de tu entrega en Guasca, Cundinamarca', '· Picked on your delivery day in Guasca, Cundinamarca')}</span>
           </div>
           <div className="flex items-center gap-4 text-xs shrink-0">
             <span className="hidden md:inline text-[#DFCEE6]">{t('🌱 Cuidamos tu alimento, a quien lo cultiva y nuestro planeta', '🌱 We care for your food, the people who grow it and our planet')}</span>

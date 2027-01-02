@@ -46,6 +46,17 @@ export const Hero: React.FC<HeroProps> = ({ onGoToCustomOrder, onExploreFruits }
               100% natural pollination, free of artificial waxes, with no chemical residues and
               hand-picked at exactly the right moment of ripeness.</>)}
             </p>
+
+            {/* Cómo llega la fruta: se cosecha el día de la entrega, no 8 días antes. */}
+            <div className="rounded-2xl border border-[#EADBEE] bg-white/80 px-4 py-3 max-w-2xl">
+              <p className="font-bold text-[#2F183C]">{t('Cosechados a mano el mismo día que llegan a tu casa.', 'Hand-picked the same day they reach your door.')}</p>
+              <p className="mt-1 text-sm text-stone-700 leading-relaxed">
+                {t(
+                  'Haces tu pedido hoy, lo cosechamos en la finca el día de tu entrega y sale directo a Bogotá. Entregamos miércoles y jueves, desde 8 días después de tu pedido.',
+                  'You order today, we pick on the farm on your delivery day and it goes straight to Bogotá. We deliver on Wednesdays and Thursdays, starting 8 days after your order.'
+                )}
+              </p>
+            </div>
           </div>
 
           {/* Visual Showcase */}

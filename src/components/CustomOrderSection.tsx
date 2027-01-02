@@ -956,7 +956,13 @@ export const CustomOrderSection: React.FC<CustomOrderSectionProps> = ({
                 {formErrors.billingCity && <p className="text-xs text-red-600">{formErrors.billingCity}</p>}
               </div>
               <p className="rounded-xl bg-[#FAF7F0] border border-[#EADBEE] p-3 text-xs text-stone-700 leading-relaxed">
-                {t(<>Despachamos solo los <strong>miércoles y jueves</strong> (8:00 a.m. – 3:00 p.m.). La primera fecha disponible es 8 días después de hacer el pedido, de acuerdo a la dirección que usted nos haya dado y la ruta del domiciliario.</>, <>We dispatch only on <strong>Wednesdays and Thursdays</strong> (8:00 a.m. – 3:00 p.m.). The first available date is 8 days after placing the order, depending on the address you gave us and the courier's route.</>)}
+                {t(<>Tu fecha de entrega: <strong className="capitalize">{formatDeliveryDay(deliveryDate, lang)}</strong>. Ese día cosechamos tus arándanos y salen directo para tu casa, entre las 8:00 a.m. y las 3:00 p.m. Despachamos solo los <strong>miércoles y jueves</strong>; la fecha puede ajustarse según la dirección que nos hayas dado y la ruta del domiciliario.</>, <>Your delivery date: <strong className="capitalize">{formatDeliveryDay(deliveryDate, lang)}</strong>. On that day we pick your blueberries and they go straight to your door, between 8:00 a.m. and 3:00 p.m. We dispatch only on <strong>Wednesdays and Thursdays</strong>; the date may be adjusted depending on the address you gave us and the courier's route.</>)}
+              </p>
+              <p className="rounded-xl bg-[#FAF7F0] border border-[#EADBEE] p-3 text-xs text-stone-700 leading-relaxed">
+                {t(
+                  'Cosechamos solo lo que ya está pedido y entregamos dos días a la semana para que cada ruta salga completa y tu fruta llegue horas después de cortada. Por eso el plazo mínimo es de 8 días.',
+                  'We only pick what has already been ordered and deliver two days a week so that every route goes out full and your fruit arrives hours after it is picked. That is why the minimum lead time is 8 days.'
+                )}
               </p>
             </div>
           </div>
